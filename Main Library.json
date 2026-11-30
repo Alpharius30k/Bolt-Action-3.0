@@ -1108,7 +1108,8 @@
         "description": "This **unit**/**model** does not **move** or **shoot** but instead if an **enemy model** moves withing range this **unit**/**model** can shoot them in your opponents **activation** or if this unit is being shot and this has not shot yet you can replace this with the **Down Order**",
         "hidden": false
       },
-      {"name": "Down Order", "id": "9ecf-a8b5-6e0d-830e", "description": "This **Unit**/**Model** gains a **5+ Save** or **2+** while in cover", "hidden": false}
+      {"name": "Down Order", "id": "9ecf-a8b5-6e0d-830e", "description": "This **Unit**/**Model** gains a **5+ Save** or **2+** while in cover", "hidden": false},
+      {"name": "Recce", "id": "1332-278c-5579-62e6", "hidden": false}
     ],
     "sharedSelectionEntries": [
       {
@@ -3525,6 +3526,65 @@
               {"name": "Shots", "$text": "2", "typeId": "1cc9-8c67-baf2-87e7"},
               {"name": "Pens", "$text": "+3", "typeId": "b7fa-50ee-7ecf-7f80"},
               {"name": "Special", "$text": "Rear Arc, HE(1\")", "typeId": "facf-631c-0026-5956"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Turret-mounted LMG",
+        "id": "662c-3417-0194-3fa4",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "360° Arc", "id": "b49a-6b26-f003-efd0", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+        "modifiers": [
+          {
+            "affects": "profiles.Ranged Weapon",
+            "field": "1cc9-8c67-baf2-87e7",
+            "type": "divide",
+            "value": "2",
+            "conditions": [{"childId": "a827-3f5a-6588-bf47", "childName": "Vehicles", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "LMG",
+            "id": "a196-6174-7d45-3064",
+            "hidden": false,
+            "typeId": "e8ea-235b-e27c-4d69",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "36\"", "typeId": "48fb-dbbf-ed34-5b90"},
+              {"name": "Shots", "$text": "4", "typeId": "1cc9-8c67-baf2-87e7"},
+              {"name": "Pens", "$text": "-", "typeId": "b7fa-50ee-7ecf-7f80"},
+              {"name": "Special", "$text": "360° Arc", "typeId": "facf-631c-0026-5956"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Forward-facing Anti-Tank Rifle",
+        "id": "78f8-dfeb-2416-94cd",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Anti-Tank", "id": "723c-4b43-2264-1b05", "hidden": false, "targetId": "6445-ff51-9edd-1269", "type": "rule"},
+          {"name": "Team", "id": "778d-926e-dcd0-87ce", "hidden": false, "targetId": "7836-2556-8c6d-07c4", "type": "rule"},
+          {"name": "Front Arc", "id": "8905-3606-f48d-6a26", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Anti-Tank Rifle",
+            "id": "4f23-1284-927c-78ed",
+            "hidden": false,
+            "typeId": "e8ea-235b-e27c-4d69",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "48\"", "typeId": "48fb-dbbf-ed34-5b90"},
+              {"name": "Shots", "$text": "1", "typeId": "1cc9-8c67-baf2-87e7"},
+              {"name": "Pens", "$text": "+2", "typeId": "b7fa-50ee-7ecf-7f80"},
+              {"name": "Special", "$text": "Team, Anti-Tank, Front Arc", "typeId": "facf-631c-0026-5956"}
             ]
           }
         ]

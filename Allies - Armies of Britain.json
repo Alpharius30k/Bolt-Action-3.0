@@ -77,7 +77,14 @@
       {"name": "Polesten AA Truck", "id": "57dc-3874-8b23-754b", "hidden": false},
       {"name": "Crusader III AA MK I and MK II", "id": "2ed6-bd1d-8b71-763f", "hidden": false},
       {"name": "Staghound AA", "id": "1618-894a-d710-dd7f", "hidden": false},
-      {"name": "Armadillo", "id": "0773-662c-25e6-c264", "hidden": false}
+      {"name": "Armadillo", "id": "0773-662c-25e6-c264", "hidden": false},
+      {"name": "Rolls Royce Armoured Car", "id": "0ad9-000d-ca62-1dff", "hidden": false},
+      {"name": "Early War motorcycle and Sidecar", "id": "141f-81bc-cfe8-a520", "hidden": false},
+      {"name": "Lanchester 6x4 Armoured Car", "id": "0cfd-55c1-f5f8-05eb", "hidden": false},
+      {"name": "Marmon Herrington Armoured Car Mark I - IV", "id": "5b26-e88e-bac6-0985", "hidden": false},
+      {"name": "Humber Armoured Car Mark II and IV", "id": "554d-9e3b-d892-4f9c", "hidden": false},
+      {"name": "Daimler Armoured Car", "id": "1744-86fd-7245-84cc", "hidden": false},
+      {"name": "Humber Light Reconnaissance Car", "id": "d52a-8aa5-eb44-ae50", "hidden": false}
     ],
     "entryLinks": [
       {"name": "Chaplin", "id": "7d04-8cc4-e814-e607", "hidden": false, "import": true, "targetId": "77b9-fb0e-7e86-b046", "type": "selectionEntry"},
@@ -11068,7 +11075,7 @@
         ],
         "infoLinks": [
           {"name": "Run Order", "id": "227f-9118-f472-7193", "hidden": false, "targetId": "2f97-6717-5b1b-84ee", "type": "rule"},
-          {"name": "Advance order", "id": "363c-b32f-347a-793d", "hidden": false, "targetId": "7af5-cb29-3ef1-f4de", "type": "rule"},
+          {"name": "Advance Order", "id": "363c-b32f-347a-793d", "hidden": false, "targetId": "7af5-cb29-3ef1-f4de", "type": "rule"},
           {"name": "Fire Order", "id": "214c-7fd6-9e00-dfe7", "hidden": false, "targetId": "7772-290e-91c0-945e", "type": "rule"},
           {"name": "Ambush Order", "id": "33d2-989c-40b8-c7ad", "hidden": false, "targetId": "f4d3-4d0d-2c0f-232e", "type": "rule"},
           {"name": "Rally Order", "id": "ca61-9031-358d-13a6", "hidden": false, "targetId": "07ba-f912-a2f0-afae", "type": "rule"},
@@ -11448,6 +11455,849 @@
               {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
               {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rolls Royce Armoured Car",
+        "id": "c57a-5c6f-c787-1ee7",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Vehicles", "id": "6a06-e9ce-be8e-1f5d", "hidden": false, "primary": true, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Armoured Car", "id": "3ed8-4671-9e58-529d", "hidden": false, "primary": false, "targetId": "22de-78ae-5389-f4e8"},
+          {"name": "Wheeled Vehicle", "id": "4c07-9857-35ae-284a", "hidden": false, "primary": false, "targetId": "64fb-3b58-38d2-b495"},
+          {"name": "Rolls Royce Armoured Car", "id": "97bb-9508-8f3c-5f50", "hidden": false, "primary": false, "targetId": "0ad9-000d-ca62-1dff"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "e7e5-f6c2-7d1a-26b6",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [{"name": "Recce", "id": "3689-562e-7b69-daae", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 56,
+            "conditions": [{"childId": "7d03-bd00-3f70-aece", "childName": "Inexpirence", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 70,
+            "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 84,
+            "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Rolls Royce Armoured Car",
+            "id": "cb1c-eeb6-10db-7a0b",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "12\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "7+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "144f-2dcb-a7f2-7ce8",
+            "hidden": false,
+            "constraints": [
+              {"id": "c215-65cc-d517-6ee3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "4909-e131-00c5-7161", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "entryLinks": [{"name": "MMG", "id": "b819-d4b8-f715-d70f", "hidden": false, "import": true, "targetId": "efe4-2b12-599d-93fb", "type": "selectionEntry"}],
+            "selectionEntries": [
+              {
+                "name": "Boys anti-tank rifle and LMG",
+                "id": "f48c-4ada-8750-86d9",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "entryLinks": [
+                  {
+                    "name": "Anti-Tank Rifle",
+                    "id": "7b77-05eb-ca63-45fe",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "f520-7555-708c-36e3",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "5beb-6ac7-a2c8-9398", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "aee1-bc23-cc5e-3d64", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  },
+                  {
+                    "name": "LMG",
+                    "id": "4fa9-f632-17d5-4962",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "c809-caf2-cd20-ab0b",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "1725-5ab8-29e9-9ab8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "36e1-d149-f851-c069", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ],
+                "infoLinks": [{"name": "Open Topped", "id": "91c9-07c7-5fe5-e56e", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Early War motorcycle and Sidecar",
+        "id": "3785-18b9-aa7f-5ef9",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Vehicles", "id": "0c53-e404-1ab4-06aa", "hidden": false, "primary": true, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "soft-skin", "id": "196c-2391-fc53-f18b", "hidden": false, "primary": false, "targetId": "5e17-930e-4c26-269d"},
+          {"name": "Wheeled Vehicle", "id": "9a69-848d-3896-b527", "hidden": false, "primary": false, "targetId": "64fb-3b58-38d2-b495"},
+          {"name": "Early War motorcycle and Sidecar", "id": "08fe-3020-7e71-fedd", "hidden": false, "primary": false, "targetId": "141f-81bc-cfe8-a520"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "e9f4-0902-327e-c7b0",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup",
+            "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          }
+        ],
+        "infoLinks": [{"name": "Fix Bayonets", "id": "e261-a3b9-fa1d-c395", "hidden": false, "targetId": "1a9c-1cde-877c-1dd4", "type": "rule"}],
+        "selectionEntries": [
+          {
+            "name": "Motocycle with Sidcar",
+            "id": "d94c-a1f7-ef12-994b",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "fa15-47d0-e87e-517c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "cf83-018b-a85f-5a48", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 3}
+            ],
+            "infoLinks": [
+              {"name": "Turn on the spot", "id": "19a8-37af-1258-5e82", "hidden": false, "targetId": "8f35-62e5-9375-8216", "type": "rule"},
+              {"name": "Recce", "id": "a474-7f76-ed29-9e28", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"},
+              {"name": "Stationary Firing Platform", "id": "7c59-b28e-292e-14d9", "hidden": false, "targetId": "a7a9-b6eb-05df-257e", "type": "profile"}
+            ],
+            "modifiers": [
+              {
+                "field": "cf06-9113-0bb3-480a",
+                "type": "set",
+                "value": 28,
+                "conditions": [{"childId": "7d03-bd00-3f70-aece", "childName": "Inexpirence", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+              },
+              {
+                "field": "cf06-9113-0bb3-480a",
+                "type": "set",
+                "value": 35,
+                "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Weapon",
+                "id": "e361-c2d4-6ad5-283e",
+                "defaultSelectionEntryId": "e305-1795-73e4-611b",
+                "hidden": false,
+                "constraints": [
+                  {"id": "4ad0-dec5-edf3-1552", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "b529-0aca-200f-1f32", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "LMG", "id": "e305-1795-73e4-611b", "hidden": false, "import": true, "targetId": "c809-caf2-cd20-ab0b", "type": "selectionEntry"},
+                  {
+                    "name": "Anti-Tank Rifle",
+                    "id": "b635-44a6-aeca-5e35",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "f520-7555-708c-36e3",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "640e-864e-4c5f-be70", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 1}]
+                  },
+                  {
+                    "name": "Light Mortar",
+                    "id": "0b27-7988-6699-07a1",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "9900-602d-0995-d4c9",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "814c-1a2f-f03c-f01b", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 1}]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lanchester 6x4 Armoured Car",
+        "id": "7051-7d88-9ec5-c858",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Vehicles", "id": "208c-9e3d-fa4d-2841", "hidden": false, "primary": true, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Armoured Car", "id": "3836-c84e-c2c7-7c7a", "hidden": false, "primary": false, "targetId": "22de-78ae-5389-f4e8"},
+          {"name": "Wheeled Vehicle", "id": "6306-991a-e145-be65", "hidden": false, "primary": false, "targetId": "64fb-3b58-38d2-b495"},
+          {"name": "Lanchester 6x4 Armoured Car", "id": "15d8-fdec-7227-4bf1", "hidden": false, "primary": false, "targetId": "0cfd-55c1-f5f8-05eb"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "beda-9b50-ac97-6d46",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Turret-mounted MMG",
+            "id": "5ae8-36f2-2723-d98b",
+            "hidden": false,
+            "import": true,
+            "targetId": "6731-d142-0a34-d251",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "7724-4715-03f6-25dd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+              {"id": "54b5-6705-49da-dc86", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+            ]
+          }
+        ],
+        "infoLinks": [{"name": "Recce", "id": "f7e1-487b-89cf-bcba", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 64,
+            "conditions": [
+              {
+                "childId": "7d03-bd00-3f70-aece",
+                "childName": "Inexpirence",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 80,
+            "conditions": [
+              {
+                "childId": "8066-4eb9-90e7-203a",
+                "childName": "Regular",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 96,
+            "conditions": [
+              {
+                "childId": "a930-4c61-71a3-c8f5",
+                "childName": "Veteran",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Lanchester 6x4 Armoured Car",
+            "id": "6ad5-87ad-5ae9-455c",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "12\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "7+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Marmon Herrington Armoured Car Mark I - IV",
+        "id": "5a23-a594-b91d-10c7",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Vehicles", "id": "3767-3237-f60e-47ad", "hidden": false, "primary": true, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Armoured Car", "id": "81dc-68fe-9095-7c99", "hidden": false, "primary": false, "targetId": "22de-78ae-5389-f4e8"},
+          {"name": "Wheeled Vehicle", "id": "6dba-fad5-1b35-106a", "hidden": false, "primary": false, "targetId": "64fb-3b58-38d2-b495"},
+          {"name": "Marmon Herrington Armoured Car Mark I - IV", "id": "886c-7056-2d39-99f9", "hidden": false, "primary": false, "targetId": "5b26-e88e-bac6-0985"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "f23d-9352-c59b-6b25",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 64,
+            "conditions": [{"childId": "7d03-bd00-3f70-aece", "childName": "Inexpirence", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 80,
+            "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 96,
+            "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Marmon Herrington Armoured Car Mark I - IV",
+            "id": "844b-2ed3-fc83-ee37",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "12\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "6+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Turret-mounted weapon",
+            "id": "a3a1-695d-9298-8d92",
+            "defaultSelectionEntryId": "7ebe-9121-f6f9-b439",
+            "hidden": false,
+            "constraints": [
+              {"id": "36a1-e19b-988a-7cdc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "15e3-25de-8e38-e514", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "entryLinks": [
+              {
+                "name": "Turret-mounted Light Anti-Tank Gun",
+                "id": "3ffc-cce4-77dd-ccc1",
+                "hidden": false,
+                "import": true,
+                "targetId": "deb0-fce1-cfef-b8a7",
+                "type": "selectionEntry",
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 30}]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Duel Turrent-mounted MMG",
+                "id": "7ebe-9121-f6f9-b439",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "entryLinks": [
+                  {
+                    "name": "Turret-mounted MMG",
+                    "id": "1f2f-ef2b-0234-f652",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "6731-d142-0a34-d251",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "d2ea-9783-120e-6bb8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                      {"id": "3fcf-e456-0b82-5fc5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Humber Armoured Car Mark II and IV",
+        "id": "c74b-5857-1236-80c3",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Vehicles", "id": "a91c-5d90-aa7e-5abd", "hidden": false, "primary": true, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Armoured Car", "id": "5f24-809a-e021-ab83", "hidden": false, "primary": false, "targetId": "22de-78ae-5389-f4e8"},
+          {"name": "Wheeled Vehicle", "id": "e3e6-f0ef-0490-8ba4", "hidden": false, "primary": false, "targetId": "64fb-3b58-38d2-b495"},
+          {"name": "Humber Armoured Car Mark II and IV", "id": "44dd-3a23-eef0-5f5a", "hidden": false, "primary": false, "targetId": "554d-9e3b-d892-4f9c"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "9605-5493-a039-4fd0",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup",
+            "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          }
+        ],
+        "infoLinks": [{"name": "Recce", "id": "4f9e-9e1e-ada5-5f17", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 88,
+            "conditions": [
+              {
+                "childId": "7d03-bd00-3f70-aece",
+                "childName": "Inexpirence",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 110,
+            "conditions": [
+              {
+                "childId": "8066-4eb9-90e7-203a",
+                "childName": "Regular",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 132,
+            "conditions": [
+              {
+                "childId": "a930-4c61-71a3-c8f5",
+                "childName": "Veteran",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Humber Armoured Car Mark II and IV",
+            "id": "3477-e34a-8f2f-6887",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "12\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "7+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapon",
+            "id": "8ab1-0ac6-5f74-a7e4",
+            "defaultSelectionEntryId": "6720-94d0-a4b7-ea81",
+            "hidden": false,
+            "constraints": [
+              {"id": "8581-e5fc-2199-2bb4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "9c3d-9411-d3bf-5366", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "entryLinks": [
+              {
+                "name": "Turret-mounted Light Automatic Cannon",
+                "id": "6720-94d0-a4b7-ea81",
+                "hidden": false,
+                "import": true,
+                "targetId": "6849-3e0f-8711-ab54",
+                "type": "selectionEntry"
+              },
+              {
+                "name": "Turret-mounted Light Anti-Tank Gun",
+                "id": "e6bd-e596-904b-bef3",
+                "hidden": false,
+                "import": true,
+                "targetId": "deb0-fce1-cfef-b8a7",
+                "type": "selectionEntry",
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 20}]
+              },
+              {
+                "name": "Turret-Mounted HMG",
+                "id": "5290-8258-4d33-6549",
+                "hidden": false,
+                "import": true,
+                "targetId": "dc25-9339-8774-484c",
+                "type": "selectionEntry",
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": -10}]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Daimler Armoured Car",
+        "id": "c1d7-15cb-2e73-d6e7",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Vehicles", "id": "d7e8-8421-be7b-446d", "hidden": false, "primary": true, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Armoured Car", "id": "e7d5-cb35-ffc6-33fe", "hidden": false, "primary": false, "targetId": "22de-78ae-5389-f4e8"},
+          {"name": "Wheeled Vehicle", "id": "704b-6940-91f4-2ab3", "hidden": false, "primary": false, "targetId": "64fb-3b58-38d2-b495"},
+          {"name": "Daimler Armoured Car", "id": "a8f9-3245-10a3-7faf", "hidden": false, "primary": false, "targetId": "1744-86fd-7245-84cc"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "7ed9-cb72-0201-4c22",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Turret-mounted Light Anti-Tank Gun",
+            "id": "4c3d-f4d4-aaa1-4413",
+            "hidden": false,
+            "import": true,
+            "targetId": "deb0-fce1-cfef-b8a7",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "08d5-336f-6277-7eb0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "1d76-0a66-a531-49d6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          },
+          {
+            "name": "Co-axial MMG",
+            "id": "1b97-6d30-5cd6-6605",
+            "hidden": false,
+            "import": true,
+            "targetId": "6e7f-ff8d-410e-b885",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "e3a0-0cfa-f667-ff60", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "2d85-e152-87bc-d621", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [{"name": "Recce", "id": "2924-f6ae-ba2f-1aa3", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 92,
+            "conditions": [{"childId": "7d03-bd00-3f70-aece", "childName": "Inexpirence", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 115,
+            "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 138,
+            "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Daimler Armoured Car",
+            "id": "e9f4-e2aa-8ea5-1b05",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "12\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "7+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Humber Light Reconnaissance Car",
+        "id": "e7a9-7e9a-ec9a-bef5",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Vehicles", "id": "81df-afe3-1463-adef", "hidden": false, "primary": true, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Armoured Car", "id": "8541-eff7-5f37-ef9b", "hidden": false, "primary": false, "targetId": "22de-78ae-5389-f4e8"},
+          {"name": "Wheeled Vehicle", "id": "ed26-cca2-bd24-39d7", "hidden": false, "primary": false, "targetId": "64fb-3b58-38d2-b495"},
+          {"name": "Humber Light Reconnaissance Car", "id": "eeff-9a2b-116d-487c", "hidden": false, "primary": false, "targetId": "d52a-8aa5-eb44-ae50"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Turret-mounted LMG",
+            "id": "af5a-3a94-d533-fdb2",
+            "hidden": false,
+            "import": true,
+            "targetId": "662c-3417-0194-3fa4",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "5fa6-0feb-3ff3-3632", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "4fff-8598-497f-9e8a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "infoLinks": [{"name": "Flak", "id": "ddd8-79a1-078d-722f", "hidden": false, "targetId": "9c73-bd8d-0be9-fd6f", "type": "rule"}],
+            "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "Flak"}]
+          },
+          {
+            "name": "Expirence",
+            "id": "5eef-1ed5-ed70-ccd9",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup",
+            "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Open Topped", "id": "0849-f263-fc83-49c9", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"},
+          {"name": "Recce", "id": "0071-4c52-a5a7-d150", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 48,
+            "conditions": [
+              {
+                "childId": "7d03-bd00-3f70-aece",
+                "childName": "Inexpirence",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 60,
+            "conditions": [
+              {
+                "childId": "8066-4eb9-90e7-203a",
+                "childName": "Regular",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 72,
+            "conditions": [
+              {
+                "childId": "a930-4c61-71a3-c8f5",
+                "childName": "Veteran",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Humber Light Reconnaissance Car",
+            "id": "2b89-b0f2-da42-5fec",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "12\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "7+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Morris Light Reconnaissance Car",
+        "id": "f02b-ff57-54d8-1fcb",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "de74-624d-b294-b846",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {"name": "Open Topped", "id": "abba-7ec7-123f-337d", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"},
+          {"name": "Recce", "id": "29f6-2a40-117e-ca32", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 52,
+            "conditions": [{"childId": "7d03-bd00-3f70-aece", "childName": "Inexpirence", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 65,
+            "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 78,
+            "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Morris Light Reconnaissance Car",
+            "id": "8efe-7fed-c93f-d902",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "12\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "7+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "b388-4941-e173-5f62",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Forward-facing Anti-Tank Rifle",
+                "id": "fc4a-12b8-9648-b730",
+                "hidden": false,
+                "import": true,
+                "targetId": "78f8-dfeb-2416-94cd",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "51f9-5350-77d0-0303", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "7a69-c68e-a398-9bec", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Turret-mounted LMG",
+                "id": "9ad9-9730-ca56-ca65",
+                "hidden": false,
+                "import": true,
+                "targetId": "662c-3417-0194-3fa4",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "cc65-ea28-4179-15b9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "ec55-58eb-db64-b1e6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
             ]
           }
         ]
