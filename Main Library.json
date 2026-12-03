@@ -3588,6 +3588,64 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Turret-mounted Anti-Tank Rifle",
+        "id": "d7dc-f5e9-ec8b-e309",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Anti-Tank", "id": "1a42-af65-6e0b-3ab1", "hidden": false, "targetId": "6445-ff51-9edd-1269", "type": "rule"},
+          {"name": "360° Arc", "id": "0e77-5c21-826a-d12e", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Anti-Tank Rifle",
+            "id": "f535-c9ef-3e16-c2d9",
+            "hidden": false,
+            "typeId": "e8ea-235b-e27c-4d69",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "48\"", "typeId": "48fb-dbbf-ed34-5b90"},
+              {"name": "Shots", "$text": "1", "typeId": "1cc9-8c67-baf2-87e7"},
+              {"name": "Pens", "$text": "+2", "typeId": "b7fa-50ee-7ecf-7f80"},
+              {"name": "Special", "$text": "360° Arc, Anti-Tank", "typeId": "facf-631c-0026-5956"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Co-axial LMG",
+        "id": "6c81-d93f-f216-c27a",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Co-axial", "id": "5c00-ee8e-215b-4ed4", "hidden": false, "targetId": "5183-5187-25d8-8529", "type": "rule"}],
+        "modifiers": [
+          {
+            "affects": "profiles.Ranged Weapon",
+            "field": "1cc9-8c67-baf2-87e7",
+            "type": "divide",
+            "value": "2",
+            "conditions": [{"childId": "a827-3f5a-6588-bf47", "childName": "Vehicles", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "LMG",
+            "id": "8ac2-f11f-2f3e-c373",
+            "hidden": false,
+            "typeId": "e8ea-235b-e27c-4d69",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "36\"", "typeId": "48fb-dbbf-ed34-5b90"},
+              {"name": "Shots", "$text": "4", "typeId": "1cc9-8c67-baf2-87e7"},
+              {"name": "Pens", "$text": "-", "typeId": "b7fa-50ee-7ecf-7f80"},
+              {"name": "Special", "$text": "Co-axial", "typeId": "facf-631c-0026-5956"}
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
