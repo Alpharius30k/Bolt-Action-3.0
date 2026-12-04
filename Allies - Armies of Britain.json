@@ -4860,7 +4860,7 @@
             "id": "a437-23db-b936-12ac",
             "hidden": false,
             "import": true,
-            "type": "upgrade",
+            "type": "model",
             "constraints": [
               {"id": "4271-a795-0e8d-7672", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
               {"id": "c164-b9c4-27f2-c3a8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
@@ -4918,6 +4918,20 @@
                     ]
                   }
                 ]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "cf06-9113-0bb3-480a",
+                "type": "set",
+                "value": 26,
+                "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+              },
+              {
+                "field": "cf06-9113-0bb3-480a",
+                "type": "set",
+                "value": 33.5,
+                "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
               }
             ]
           }
@@ -5117,7 +5131,7 @@
             "id": "6207-3621-b013-00f8",
             "hidden": false,
             "import": true,
-            "type": "upgrade",
+            "type": "model",
             "constraints": [
               {"id": "5615-3a47-b9d2-3028", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
               {"id": "eff1-e60c-dacc-56b7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 3}
@@ -5474,7 +5488,7 @@
             "id": "de63-aa26-08a8-41ad",
             "hidden": false,
             "import": true,
-            "type": "upgrade",
+            "type": "model",
             "constraints": [
               {"id": "1017-3953-2dc3-e988", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
               {"id": "dcb7-f875-50ba-541d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 3}
@@ -5740,6 +5754,18 @@
               {"id": "3cc6-76f3-5ca4-343c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "39c0-bf4d-5a38-7b2a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ]
+          },
+          {
+            "name": "Light Anti-Tank Gun",
+            "id": "fdba-2d4d-fe51-e51b",
+            "hidden": false,
+            "import": true,
+            "targetId": "b7b4-2e65-f595-5cd6",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "70f1-66e0-3014-3a97", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "05cb-b25a-8cf9-6c1b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
           }
         ],
         "infoLinks": [{"name": "Fix Bayonets", "id": "333d-cfdf-b35e-bd54", "hidden": false, "targetId": "1a9c-1cde-877c-1dd4", "type": "rule"}],
@@ -5803,7 +5829,7 @@
             "hidden": false,
             "typeId": "2133-190a-94b8-c4f5",
             "typeName": "Abilities",
-            "characteristics": [{"name": "Description", "$text": "When shooting **directly** this unit can give its **light howitzer Anti-Tank**.", "typeId": "855b-a61a-569c-a804"}]
+            "characteristics": [{"name": "Description", "$text": "When shooting **directly** this unit can give its **light  Anti-Tank Gun**.", "typeId": "855b-a61a-569c-a804"}]
           }
         ],
         "selectionEntries": [
