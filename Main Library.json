@@ -3646,6 +3646,182 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Front Facing LMG",
+        "id": "4513-682c-35f5-c307",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Front Arc", "id": "e6d5-2912-4176-2fa6", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"}],
+        "modifiers": [
+          {
+            "affects": "profiles.Ranged Weapon",
+            "field": "1cc9-8c67-baf2-87e7",
+            "type": "divide",
+            "value": "2",
+            "conditions": [{"childId": "a827-3f5a-6588-bf47", "childName": "Vehicles", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "LMG",
+            "id": "2b67-fde3-ac46-c2c1",
+            "hidden": false,
+            "typeId": "e8ea-235b-e27c-4d69",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "36\"", "typeId": "48fb-dbbf-ed34-5b90"},
+              {"name": "Shots", "$text": "4", "typeId": "1cc9-8c67-baf2-87e7"},
+              {"name": "Pens", "$text": "-", "typeId": "b7fa-50ee-7ecf-7f80"},
+              {"name": "Special", "$text": "Front Arc", "typeId": "facf-631c-0026-5956"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "360° MMG",
+        "id": "2812-da0a-41b2-f061",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "360° Arc", "id": "b5e5-9aad-1ca2-53cc", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+        "modifiers": [
+          {
+            "affects": "profiles.Ranged Weapon",
+            "field": "1cc9-8c67-baf2-87e7",
+            "type": "divide",
+            "value": "2",
+            "conditions": [{"childId": "a827-3f5a-6588-bf47", "childName": "Vehicles", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "MMG",
+            "id": "c4e5-a059-5af8-cf61",
+            "hidden": false,
+            "typeId": "e8ea-235b-e27c-4d69",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "36\"", "typeId": "48fb-dbbf-ed34-5b90"},
+              {"name": "Shots", "$text": "6", "typeId": "1cc9-8c67-baf2-87e7"},
+              {"name": "Pens", "$text": "-", "typeId": "b7fa-50ee-7ecf-7f80"},
+              {"name": "Special", "$text": "360° Arc", "typeId": "facf-631c-0026-5956"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "360° Anti-Tank Rifle",
+        "id": "569c-918b-aae3-93a6",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Anti-Tank", "id": "8a7d-300e-207b-1e0b", "hidden": false, "targetId": "6445-ff51-9edd-1269", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Anti-Tank Rifle",
+            "id": "4228-11cd-0adb-a391",
+            "hidden": false,
+            "typeId": "e8ea-235b-e27c-4d69",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "48\"", "typeId": "48fb-dbbf-ed34-5b90"},
+              {"name": "Shots", "$text": "1", "typeId": "1cc9-8c67-baf2-87e7"},
+              {"name": "Pens", "$text": "+2", "typeId": "b7fa-50ee-7ecf-7f80"},
+              {"name": "Special", "$text": "360° Arc, Anti-Tank", "typeId": "facf-631c-0026-5956"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rear Facing Light Anti-Tank Gun",
+        "id": "b662-bb02-0d76-2d8c",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "HE(X\")",
+            "id": "b315-7a59-d027-aa22",
+            "hidden": false,
+            "targetId": "47c0-c90b-acff-3e23",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}, {"arg": "X", "field": "description", "type": "replace", "value": "1"}]
+          },
+          {"name": "Rear Arc", "id": "0f60-30f3-4943-c907", "hidden": false, "targetId": "5ef2-cf41-e953-3052", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Light Anti-Tank Gun",
+            "id": "a2a7-b9aa-2d6e-815e",
+            "hidden": false,
+            "typeId": "e8ea-235b-e27c-4d69",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "48\"", "typeId": "48fb-dbbf-ed34-5b90"},
+              {"name": "Shots", "$text": "1", "typeId": "1cc9-8c67-baf2-87e7"},
+              {"name": "Pens", "$text": "+4", "typeId": "b7fa-50ee-7ecf-7f80"},
+              {"name": "Special", "$text": "Rear Arc, HE(1\")", "typeId": "facf-631c-0026-5956"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rear Facung Light Automatic Cannon",
+        "id": "3d9c-6679-c516-3a09",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Rear Arc", "id": "9188-4229-4898-46bd", "hidden": false, "targetId": "5ef2-cf41-e953-3052", "type": "rule"},
+          {
+            "name": "HE(X\")",
+            "id": "6c28-cd94-72d8-2e73",
+            "hidden": false,
+            "targetId": "47c0-c90b-acff-3e23",
+            "type": "rule",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}, {"arg": "X", "field": "description", "type": "replace", "value": "1"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Light Automatic Cannon",
+            "id": "0179-c792-ab86-3ba5",
+            "hidden": false,
+            "typeId": "e8ea-235b-e27c-4d69",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "48\"", "typeId": "48fb-dbbf-ed34-5b90"},
+              {"name": "Shots", "$text": "2", "typeId": "1cc9-8c67-baf2-87e7"},
+              {"name": "Pens", "$text": "+2", "typeId": "b7fa-50ee-7ecf-7f80"},
+              {"name": "Special", "$text": "Rear Arc, He(1\")", "typeId": "facf-631c-0026-5956"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Frontal Armour Plating",
+        "id": "fae9-8415-45de-8c88",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Frontal Armour Plating",
+            "id": "f1a0-2675-4511-fd6f",
+            "hidden": false,
+            "typeId": "2133-190a-94b8-c4f5",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "This **vehicle** cannot be **damaged** by **small arms fire** hits from the **front Arc** but still takes **pins**",
+                "typeId": "855b-a61a-569c-a804"
+              }
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
