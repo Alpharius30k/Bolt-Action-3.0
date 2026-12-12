@@ -86,7 +86,9 @@
       {"name": "Daimler Armoured Car", "id": "1744-86fd-7245-84cc", "hidden": false},
       {"name": "Humber Light Reconnaissance Car", "id": "d52a-8aa5-eb44-ae50", "hidden": false},
       {"name": "Morris CS9 Armoured Car", "id": "5392-9c59-05cc-a438", "hidden": false},
-      {"name": "Daimler Dingo", "id": "42cd-3ac5-376a-7825", "hidden": false}
+      {"name": "Daimler Dingo", "id": "42cd-3ac5-376a-7825", "hidden": false},
+      {"name": "Humber Scout Car", "id": "41ab-4284-f644-c4bf", "hidden": false},
+      {"name": "AEC Heavy Armoured Car Mark I - III", "id": "01d0-ebc6-c839-bb0a", "hidden": false}
     ],
     "entryLinks": [
       {"name": "Chaplin", "id": "7d04-8cc4-e814-e607", "hidden": false, "import": true, "targetId": "77b9-fb0e-7e86-b046", "type": "selectionEntry"},
@@ -378,6 +380,15 @@
         "hidden": false,
         "import": true,
         "targetId": "3785-18b9-aa7f-5ef9",
+        "type": "selectionEntry"
+      },
+      {"name": "Humber Scout Car", "id": "9f7b-4cdd-337b-27e0", "hidden": false, "import": true, "targetId": "096f-3c15-4e82-3cd2", "type": "selectionEntry"},
+      {
+        "name": "AEC Heavy Armoured Car Mark I - III",
+        "id": "ccdc-cc11-e815-d202",
+        "hidden": false,
+        "import": true,
+        "targetId": "eafb-27dd-3474-7fdc",
         "type": "selectionEntry"
       }
     ],
@@ -12566,6 +12577,128 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Humber Scout Car",
+        "id": "096f-3c15-4e82-3cd2",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Vehicles", "id": "510f-b5c4-6ddf-f617", "hidden": false, "primary": true, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Light Tank", "id": "bf16-00b9-4f38-cfe6", "hidden": false, "primary": false, "targetId": "422c-f7f9-65a3-412d"},
+          {"name": "Half-tracked", "id": "e5e5-66e3-9e58-c821", "hidden": false, "primary": false, "targetId": "faa5-8735-0c7d-2c9b"},
+          {"name": "Humber Scout Car", "id": "dc13-1649-1462-0d12", "hidden": false, "primary": false, "targetId": "41ab-4284-f644-c4bf"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "04a7-174b-ff45-0c35",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup",
+            "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "360° LMG",
+            "id": "ec9d-e159-d90f-471a",
+            "hidden": false,
+            "import": true,
+            "targetId": "8b42-42a7-e2d6-02c8",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "319a-911f-fe6e-0b7c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "2cc0-c829-bc5b-1a91", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [{"name": "Recce", "id": "b2e4-225f-ea75-94a3", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 72,
+            "conditions": [
+              {
+                "childId": "7d03-bd00-3f70-aece",
+                "childName": "Inexpirence",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 90,
+            "conditions": [
+              {
+                "childId": "8066-4eb9-90e7-203a",
+                "childName": "Regular",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 108,
+            "conditions": [
+              {
+                "childId": "a930-4c61-71a3-c8f5",
+                "childName": "Veteran",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Humber Scout Car",
+            "id": "b068-3963-94ca-9d61",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "9\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "8+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "AEC Heavy Armoured Car Mark I - III",
+        "id": "eafb-27dd-3474-7fdc",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Vehicles", "id": "59d0-ef53-7657-2568", "hidden": false, "primary": true, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Light Tank", "id": "d60c-5088-6117-8976", "hidden": false, "primary": false, "targetId": "422c-f7f9-65a3-412d"},
+          {"name": "Track Vehicle", "id": "b1d4-241a-44e7-8902", "hidden": false, "primary": false, "targetId": "20b9-afcb-dc06-90bd"},
+          {"name": "AEC Heavy Armoured Car Mark I - III", "id": "0224-bc27-f468-57ba", "hidden": false, "primary": false, "targetId": "01d0-ebc6-c839-bb0a"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}]
       }
     ],
     "sharedSelectionEntryGroups": [
