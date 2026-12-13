@@ -96,7 +96,8 @@
       {"name": "SAS Jeep - North Africa", "id": "fb6d-1a71-5ffc-2070", "hidden": false},
       {"name": "SAS Jeep - Europe", "id": "b865-3933-8887-7c66", "hidden": false},
       {"name": "British Airborne Recce Jeep", "id": "f4ac-f4b7-9ad3-bfa9", "hidden": false},
-      {"name": "Recce Carrier", "id": "70e1-feab-2816-100c", "hidden": false}
+      {"name": "Recce Carrier", "id": "70e1-feab-2816-100c", "hidden": false},
+      {"name": "WASP Flamethrower Carrier", "id": "74d1-a958-48fd-f6da", "hidden": false}
     ],
     "entryLinks": [
       {"name": "Chaplin", "id": "7d04-8cc4-e814-e607", "hidden": false, "import": true, "targetId": "77b9-fb0e-7e86-b046", "type": "selectionEntry"},
@@ -442,7 +443,9 @@
         "import": true,
         "targetId": "68e3-c3d8-5553-fd16",
         "type": "selectionEntry"
-      }
+      },
+      {"name": "WASP Flamethrower Carrier", "id": "421b-e2c2-9cef-d4e1", "hidden": false, "import": true, "targetId": "d197-0bff-7ae3-8e47", "type": "selectionEntry"},
+      {"name": "M8 Greyhound", "id": "2825-c1ff-0356-0189", "hidden": false, "import": true, "targetId": "6b0e-cc9d-108a-1d73", "type": "selectionEntry"}
     ],
     "sharedProfiles": [
       {
@@ -12353,6 +12356,7 @@
         "hidden": false,
         "import": true,
         "type": "model",
+        "categoryLinks": [{"name": "Vehicles", "id": "37c8-c2de-ad14-d81c", "hidden": false, "primary": true, "targetId": "a827-3f5a-6588-bf47"}],
         "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
         "entryLinks": [
           {
@@ -13874,6 +13878,42 @@
           {"name": "Recce Carrier", "id": "438a-111e-f3ad-6dc2", "hidden": false, "primary": false, "targetId": "70e1-feab-2816-100c"}
         ],
         "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "ffed-fb7a-3e20-f617",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {"name": "Turn on the spot", "id": "2471-e05f-b504-3c0f", "hidden": false, "targetId": "8f35-62e5-9375-8216", "type": "rule"},
+          {"name": "Recce", "id": "a366-d68e-2398-8489", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"},
+          {"name": "Open Topped", "id": "4aeb-defb-11dc-b294", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 36,
+            "conditions": [{"childId": "7d03-bd00-3f70-aece", "childName": "Inexpirence", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 45,
+            "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 54,
+            "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
         "profiles": [
           {
             "name": "Recce Carrier",
@@ -13887,6 +13927,179 @@
               {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
               {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "2f96-3a81-17ee-6a02",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Front Facing Pintle Mounted LMG",
+                "id": "3ffa-51fc-d5d7-ff4e",
+                "hidden": false,
+                "import": true,
+                "targetId": "5cee-d024-697c-a9f5",
+                "type": "selectionEntry",
+                "constraints": [{"id": "0b18-ca74-f3a6-090a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 10}]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Hull-mounted",
+                "id": "de88-8d47-87b1-7bf7",
+                "defaultSelectionEntryId": "e624-005c-23e4-37c1",
+                "hidden": false,
+                "constraints": [
+                  {"id": "82f2-1f75-a2df-28ee", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "67b7-3112-0e12-09f8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Front Facing LMG", "id": "e624-005c-23e4-37c1", "hidden": false, "import": true, "targetId": "4513-682c-35f5-c307", "type": "selectionEntry"},
+                  {
+                    "name": "Forward-facing Anti-Tank Rifle",
+                    "id": "e6a8-bba4-87d0-6147",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "78f8-dfeb-2416-94cd",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 10}]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "WASP Flamethrower Carrier",
+        "id": "d197-0bff-7ae3-8e47",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Vehicles", "id": "2221-87f8-07ba-1161", "hidden": false, "primary": true, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Track Vehicle", "id": "890e-0c57-98a9-3d8c", "hidden": false, "primary": false, "targetId": "20b9-afcb-dc06-90bd"},
+          {"name": "Armoured carrier", "id": "8754-821a-19f0-ffb2", "hidden": false, "primary": false, "targetId": "f5a1-0952-e19d-2a2d"},
+          {"name": "WASP Flamethrower Carrier", "id": "f069-7561-a354-dbd1", "hidden": false, "primary": false, "targetId": "74d1-a958-48fd-f6da"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "1596-089a-4b0f-9194",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {"name": "Turn on the spot", "id": "bd45-0f58-c19b-78ab", "hidden": false, "targetId": "8f35-62e5-9375-8216", "type": "rule"},
+          {"name": "Open Topped", "id": "0a0b-5d80-8169-5863", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 60,
+            "conditions": [
+              {
+                "childId": "7d03-bd00-3f70-aece",
+                "childName": "Inexpirence",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 75,
+            "conditions": [
+              {
+                "childId": "8066-4eb9-90e7-203a",
+                "childName": "Regular",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 90,
+            "conditions": [
+              {
+                "childId": "a930-4c61-71a3-c8f5",
+                "childName": "Veteran",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "ce12-03de-df5d-e99a",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Front Facing Pintle Mounted LMG",
+                "id": "ea70-be74-8911-a3b4",
+                "hidden": false,
+                "import": true,
+                "targetId": "5cee-d024-697c-a9f5",
+                "type": "selectionEntry",
+                "constraints": [{"id": "9b25-0ef9-e20b-ddc7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 10}]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Forward Facing Flamethrower",
+                "id": "1749-3581-741b-b398",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "90b0-4c18-ff28-040a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "e4a2-14d7-da57-dfd2", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Flamethrower (Infantry)",
+                    "id": "d995-e4fa-8537-e664",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "ef76-ffba-a70a-9fb9",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "7bbc-ca9f-4680-3bd2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "6c9e-23d4-e6cb-3332", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ],
+                "infoLinks": [{"name": "Front Arc", "id": "3706-8918-e491-fddd", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "Front Arc"}]
+              }
             ]
           }
         ]
