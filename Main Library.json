@@ -40,7 +40,13 @@
       {"name": "Mortar Team", "id": "9dde-4b82-cb29-ce20", "hidden": false},
       {"name": "Lord of War", "id": "367d-3c92-fe6c-db3e", "hidden": false},
       {"name": "Train carried", "id": "51e0-0086-9ad4-d4f5", "hidden": false},
-      {"name": "Custom Made", "id": "d46b-6df6-4e8f-6135", "hidden": false}
+      {"name": "Custom Made", "id": "d46b-6df6-4e8f-6135", "hidden": false},
+      {"name": "Armoured Car", "id": "22de-78ae-5389-f4e8", "hidden": false},
+      {"name": "Armoured carrier", "id": "f5a1-0952-e19d-2a2d", "hidden": false},
+      {"name": "Light Tank", "id": "422c-f7f9-65a3-412d", "hidden": false},
+      {"name": "Medium Tank", "id": "6aaf-3503-eafe-ea2e", "hidden": false},
+      {"name": "soft-skin", "id": "5e17-930e-4c26-269d", "hidden": false},
+      {"name": "Super-heavy Tank", "id": "5d3f-7530-b477-12c0", "hidden": false}
     ],
     "costTypes": [{"name": "Points", "id": "cf06-9113-0bb3-480a", "defaultCostLimit": -1}, {"name": "Dice", "id": "bc13-1fcd-379a-6b9c", "defaultCostLimit": -1}],
     "forceEntries": [
@@ -2015,7 +2021,7 @@
             "hidden": false,
             "targetId": "47c0-c90b-acff-3e23",
             "type": "rule",
-            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "3"}]
           },
           {
             "name": "Team",
@@ -3243,8 +3249,8 @@
         ],
         "infoLinks": [{"name": "Front Arc", "id": "db5c-f314-15b6-9442", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"}],
         "modifiers": [
-          {"affects": "self.entries.recursive", "field": "name", "type": "append", "value": "Forward Facing"},
-          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "append", "value": "Forward Facing"},
+          {"affects": "entries.recursive", "field": "name", "type": "prepend", "value": "Forward Facing"},
+          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "prepend", "value": "Forward Facing"},
           {
             "affects": "self.entries.recursive.profiles.Ranged Weapon",
             "arg": "Fixed",
@@ -8110,8 +8116,8 @@
         ],
         "infoLinks": [{"name": "360° Arc", "id": "3b87-696b-90eb-9ead", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
         "modifiers": [
-          {"affects": "self.entries.recursive", "field": "name", "type": "append", "value": "Turret"},
-          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "append", "value": "Pintle-Mounted"},
+          {"affects": "self.entries.recursive", "field": "name", "type": "prepend", "value": "Turret"},
+          {"affects": "entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "prepend", "value": "Turret"},
           {
             "affects": "self.entries.recursive.profiles.Ranged Weapon",
             "arg": "Fixed",
@@ -8196,8 +8202,8 @@
         ],
         "infoLinks": [{"name": "360° Arc", "id": "1546-142d-a500-a514", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
         "modifiers": [
-          {"affects": "self.entries.recursive", "field": "name", "type": "append", "value": "Turret"},
-          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "append", "value": "Pintle-Mounted"},
+          {"affects": "entries.recursive", "field": "name", "type": "prepend", "value": "Turret"},
+          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "prepend", "value": "Turret"},
           {
             "affects": "self.entries.recursive.profiles.Ranged Weapon",
             "arg": "Fixed",
@@ -8239,7 +8245,7 @@
         ],
         "infoLinks": [{"name": "360° Arc", "id": "0ad3-eb63-bcc5-adee", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
         "modifiers": [
-          {"affects": "self.entries.recursive", "field": "name", "type": "prepend", "value": "Turret"},
+          {"affects": "entries.recursive", "field": "name", "type": "prepend", "value": "Turret"},
           {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "prepend", "value": "Turret"},
           {
             "affects": "self.entries.recursive.profiles.Ranged Weapon",
@@ -8282,8 +8288,8 @@
         ],
         "infoLinks": [{"name": "360° Arc", "id": "3258-9835-d317-d683", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
         "modifiers": [
-          {"affects": "self.entries.recursive", "field": "name", "type": "append", "value": "Turret"},
-          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "append", "value": "Pintle-Mounted"},
+          {"affects": "self.entries.recursive", "field": "name", "type": "prepend", "value": "Turret"},
+          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "prepend", "value": "Turret"},
           {
             "affects": "self.entries.recursive.profiles.Ranged Weapon",
             "arg": "Fixed",
@@ -8325,8 +8331,8 @@
         ],
         "infoLinks": [{"name": "360° Arc", "id": "f392-c9d1-85e2-45d8", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
         "modifiers": [
-          {"affects": "self.entries.recursive", "field": "name", "type": "append", "value": "Turret"},
-          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "append", "value": "Pintle-Mounted"},
+          {"affects": "entries.recursive", "field": "name", "type": "prepend", "value": "Turret"},
+          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "prepend", "value": "Pintle-Mounted"},
           {
             "affects": "self.entries.recursive.profiles.Ranged Weapon",
             "arg": "Fixed",
@@ -8497,8 +8503,8 @@
         ],
         "infoLinks": [{"name": "360° Arc", "id": "6e01-2e32-4fc6-f9c2", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
         "modifiers": [
-          {"affects": "self.entries.recursive", "field": "name", "type": "append", "value": "Turret"},
-          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "append", "value": "Pintle-Mounted"},
+          {"affects": "entries.recursive", "field": "name", "type": "prepend", "value": "Turret"},
+          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "prepend", "value": "Turret"},
           {
             "affects": "self.entries.recursive.profiles.Ranged Weapon",
             "arg": "Fixed",
@@ -8583,8 +8589,8 @@
         ],
         "infoLinks": [{"name": "360° Arc", "id": "b423-1288-58cb-3c4e", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
         "modifiers": [
-          {"affects": "self.entries.recursive", "field": "name", "type": "append", "value": "Turret"},
-          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "append", "value": "Pintle-Mounted"},
+          {"affects": "entries.recursive", "field": "name", "type": "prepend", "value": "Turret"},
+          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "prepend", "value": "Turret"},
           {
             "affects": "self.entries.recursive.profiles.Ranged Weapon",
             "arg": "Fixed",
@@ -8970,6 +8976,40 @@
         "constraints": [{"id": "ea26-157e-dfc1-82a6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 5}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 0}],
         "infoLinks": [{"name": "Gun Shield", "id": "b276-1b1e-7e56-348e", "hidden": false, "targetId": "887c-8421-b3b1-4a62", "type": "profile"}]
+      },
+      {
+        "name": "Co-axil MMG",
+        "id": "4889-d1fb-23dd-6d78",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Medium Machine Gun (MMG)",
+            "id": "7736-1027-65a5-99f7",
+            "hidden": false,
+            "import": true,
+            "targetId": "dc40-8949-0255-5191",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "b912-b66d-665a-6b87", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "1e07-0b30-e84a-3c49", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [{"name": "Co-axial", "id": "8565-bb44-bb48-da8d", "hidden": false, "targetId": "5183-5187-25d8-8529", "type": "rule"}],
+        "modifiers": [
+          {"affects": "entries.recursive", "field": "name", "join": " ", "type": "prepend", "value": "Co-axial"},
+          {"affects": "entries.recursive.profiles.Ranged Weapon", "field": "name", "join": " ", "type": "prepend", "value": "Co-axial"},
+          {
+            "affects": "entries.recursive.profiles.Ranged Weapon",
+            "field": "facf-631c-0026-5956",
+            "join": " , ",
+            "skipIfPresent": "Co-axial",
+            "type": "append",
+            "value": "Co-axial"
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [

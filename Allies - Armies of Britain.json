@@ -30,20 +30,17 @@
       {"name": "Light Mortar Team", "id": "d2ba-d316-a087-473e", "hidden": false},
       {"name": "Medium Mortar Team", "id": "8a70-ac6a-c09c-e1e6", "hidden": false},
       {"name": "20mm Oerlikon/Polsten Cannon", "id": "75b8-c92f-8906-5d5d", "hidden": false},
-      {"name": "Armoured Car", "id": "22de-78ae-5389-f4e8", "hidden": false},
       {"name": "Light Tank MK II-VIB", "id": "6a02-b5a3-2f16-36f7", "hidden": false},
       {"name": "Light Tank MK VIC", "id": "012d-18f8-7e53-b208", "hidden": false},
       {"name": "Vickers 6-Ton Light Tank", "id": "d648-3c41-1edb-6fa9", "hidden": false},
       {"name": "Light Tank MK VII Tetrarch", "id": "0cab-710c-1785-7ab5", "hidden": false},
       {"name": "A9 Cruiser Tank MK I and MK ICS", "id": "aa80-9824-0862-7785", "hidden": false},
-      {"name": "Light Tank", "id": "422c-f7f9-65a3-412d", "hidden": false},
       {"name": "A10 Cruiser Tank MK II, IIA, IICS", "id": "343a-51f4-fdf2-158f", "hidden": false},
       {"name": "Cruiser Tank MK V Covenater", "id": "be0d-d94e-8b94-0e81", "hidden": false},
       {"name": "A13 Cruiser Tank MK III", "id": "a94f-4dc8-5033-10b9", "hidden": false},
       {"name": "Cruiser Tank MK VI Crusader I and ICS", "id": "5acb-1d4a-8f7c-a0b1", "hidden": false},
       {"name": "A13 MK II, Cruiser Tank MK IV and IVA", "id": "1f78-105b-4eea-e4e5", "hidden": false},
       {"name": "ruiser Tank MK VI Crusader III", "id": "1b55-02f9-8174-7798", "hidden": false},
-      {"name": "Medium Tank", "id": "6aaf-3503-eafe-ea2e", "hidden": false},
       {"name": "Cruiser Tank MK VIII Cromwell", "id": "c113-7fba-2cbc-aefd", "hidden": false},
       {"name": "Cruiser Tank MK VIII Centaur CS", "id": "9ca8-f53a-f283-c8aa", "hidden": false},
       {"name": "Cruiser Tank MK VI Crusader II and IICS", "id": "b5d5-79b4-e786-4635", "hidden": false},
@@ -55,9 +52,7 @@
       {"name": "Infantry Tank MK III Valentine VIII - X", "id": "7e68-6a71-3a6a-31fe", "hidden": false},
       {"name": "Heavy Tank", "id": "5ba8-1d8e-d8b9-a80a", "hidden": false},
       {"name": "Infantry Tank MK IV Churchill I-VI and IICS", "id": "7efc-c348-bb4f-9635", "hidden": false},
-      {"name": "soft-skin", "id": "5e17-930e-4c26-269d", "hidden": false},
       {"name": "2-PDR Portee", "id": "6cdd-285f-4610-64b0", "hidden": false},
-      {"name": "Armoured carrier", "id": "f5a1-0952-e19d-2a2d", "hidden": false},
       {"name": "Deacon", "id": "5505-91db-f5da-cb40", "hidden": false},
       {"name": "Half-tracked", "id": "faa5-8735-0c7d-2c9b", "hidden": false},
       {"name": "57mm SP autocar", "id": "4ee1-3817-769f-9f48", "hidden": false},
@@ -98,7 +93,10 @@
       {"name": "British Airborne Recce Jeep", "id": "f4ac-f4b7-9ad3-bfa9", "hidden": false},
       {"name": "Recce Carrier", "id": "70e1-feab-2816-100c", "hidden": false},
       {"name": "WASP Flamethrower Carrier", "id": "74d1-a958-48fd-f6da", "hidden": false},
-      {"name": "Jeep", "id": "e038-a290-56a0-c462", "hidden": false}
+      {"name": "Jeep", "id": "e038-a290-56a0-c462", "hidden": false},
+      {"name": "Infantry Tank MK IV Churchill VII - VIII", "id": "f287-52ef-9ff8-e9bd", "hidden": false},
+      {"name": "Churchill Avre", "id": "eebe-870d-2166-1e9e", "hidden": false},
+      {"name": "Infantry Tank MK IV Churchill Crocodile", "id": "8e5c-6ecc-1d13-14a3", "hidden": false}
     ],
     "entryLinks": [
       {"name": "Chaplin", "id": "7d04-8cc4-e814-e607", "hidden": false, "import": true, "targetId": "77b9-fb0e-7e86-b046", "type": "selectionEntry"},
@@ -446,7 +444,26 @@
         "type": "selectionEntry"
       },
       {"name": "WASP Flamethrower Carrier", "id": "421b-e2c2-9cef-d4e1", "hidden": false, "import": true, "targetId": "d197-0bff-7ae3-8e47", "type": "selectionEntry"},
-      {"name": "M8 Greyhound", "id": "2825-c1ff-0356-0189", "hidden": false, "import": true, "targetId": "6b0e-cc9d-108a-1d73", "type": "selectionEntry"}
+      {"name": "M8 Greyhound", "id": "2825-c1ff-0356-0189", "hidden": false, "import": true, "targetId": "6b0e-cc9d-108a-1d73", "type": "selectionEntry"},
+      {"name": "Churchill Avre", "id": "4a6f-322c-9a43-a705", "hidden": false, "import": true, "targetId": "ac28-bbf5-d9c5-c5ee", "type": "selectionEntry"},
+      {"name": "Bren Carrier", "id": "cbb4-87ce-d2a8-337f", "hidden": false, "import": true, "targetId": "adc4-2947-fd0f-5f65", "type": "selectionEntry"},
+      {
+        "name": "Infantry Tank MK IV Churchill Crocodile",
+        "id": "6ee2-cd64-4d26-ce3f",
+        "hidden": false,
+        "import": true,
+        "targetId": "fa0a-da74-d5a0-968d",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Infantry Tank MK IV Churchill VII - VIII",
+        "id": "90dd-9422-890a-8dd9",
+        "hidden": false,
+        "import": true,
+        "targetId": "0769-4b1e-6662-0708",
+        "type": "selectionEntry"
+      },
+      {"name": "Jeep", "id": "fac3-93ea-8fca-ca0e", "hidden": false, "import": true, "targetId": "fe17-e706-4980-0cd2", "type": "selectionEntry"}
     ],
     "sharedProfiles": [
       {
@@ -7072,6 +7089,39 @@
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "09cb-d70d-4c14-364b",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Turret HMG",
+                "id": "35c2-4209-bd21-b410",
+                "hidden": false,
+                "import": true,
+                "targetId": "a75a-2f69-376d-fbcd",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "f6ac-1bc0-fbfe-eabe", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "bef1-372b-3112-2fba", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Co-axil",
+                "id": "6a56-e10e-3527-14c4",
+                "hidden": false,
+                "import": true,
+                "targetId": "4889-d1fb-23dd-6d78",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "7e7d-4922-f2f7-53b9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "1e0a-ef51-79ee-c680", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -7148,6 +7198,39 @@
               {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
               {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "3c07-bf6f-1555-95e7",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Turret Light Automatic Cannon",
+                "id": "0770-51ba-6ccb-dc48",
+                "hidden": false,
+                "import": true,
+                "targetId": "f88a-3599-06f7-4775",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "d70d-d3ca-2ccc-e8f1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "79ea-6e3b-4c9c-53ef", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Co-axil MMG",
+                "id": "7fac-ec0a-d6c6-0fde",
+                "hidden": false,
+                "import": true,
+                "targetId": "4889-d1fb-23dd-6d78",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "89ba-7f4e-1a1b-a47a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "2c26-8796-ffd7-bdd4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
             ]
           }
         ]
@@ -7228,6 +7311,99 @@
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "f390-bfc4-5206-fc59",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Turret MMG",
+                "id": "7513-1334-6f60-9d68",
+                "hidden": false,
+                "import": true,
+                "targetId": "5f19-0403-0ff7-9b1a",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "e3c1-4e04-3920-5364",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "f390-bfc4-5206-fc59",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  },
+                  {
+                    "id": "acd1-ea2a-5538-9c08",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "f390-bfc4-5206-fc59",
+                    "shared": false,
+                    "type": "min",
+                    "value": 1
+                  }
+                ],
+                "infoLinks": [
+                  {"name": "Rear Arc", "id": "aee0-6880-b748-3856", "hidden": false, "targetId": "5ef2-cf41-e953-3052", "type": "rule"},
+                  {"name": "Front Arc", "id": "6c2d-ce9e-17ed-bdfe", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"},
+                  {"name": "Right Arc", "id": "dcd5-fa97-183b-e51d", "hidden": false, "targetId": "9624-5275-579e-5fd6", "type": "rule"}
+                ],
+                "modifiers": [
+                  {
+                    "affects": "self.entries.recursive.profiles.Ranged Weapon",
+                    "arg": "360° Arc",
+                    "field": "facf-631c-0026-5956",
+                    "type": "replace",
+                    "value": "Front Arc, Right Arc, Rear Arc"
+                  }
+                ]
+              },
+              {
+                "name": "Turret MMG",
+                "id": "01a0-a227-10ba-d2f2",
+                "hidden": false,
+                "import": true,
+                "targetId": "5f19-0403-0ff7-9b1a",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "6029-637b-9a21-f184",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "f390-bfc4-5206-fc59",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  },
+                  {
+                    "id": "1cb7-eb23-5a2d-9870",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "f390-bfc4-5206-fc59",
+                    "shared": false,
+                    "type": "min",
+                    "value": 1
+                  }
+                ],
+                "infoLinks": [
+                  {"name": "Front Arc", "id": "97f9-4083-d0aa-5f8a", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"},
+                  {"name": "Left Arc", "id": "a0d6-568b-cee6-d0a6", "hidden": false, "targetId": "7cff-3595-a759-21e1", "type": "rule"},
+                  {"name": "Rear Arc", "id": "bc39-0ede-8f90-ba3d", "hidden": false, "targetId": "5ef2-cf41-e953-3052", "type": "rule"}
+                ],
+                "modifiers": [
+                  {
+                    "affects": "self.entries.recursive.profiles.Ranged Weapon",
+                    "arg": "360° Arc",
+                    "field": "facf-631c-0026-5956",
+                    "type": "replace",
+                    "value": "Front Arc, Left Arc, Rear Arc"
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -7271,6 +7447,39 @@
               {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
               {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "9884-de78-495b-dbdc",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Turret Light AT Gun",
+                "id": "7e51-3609-b908-9f77",
+                "hidden": false,
+                "import": true,
+                "targetId": "5d22-2456-90c0-3eaa",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "a745-7daf-6520-138c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "70ed-911a-d7c5-fa67", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Co-axil MMG",
+                "id": "63d0-04d5-16ab-ffc8",
+                "hidden": false,
+                "import": true,
+                "targetId": "4889-d1fb-23dd-6d78",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "08ac-f268-c61c-e811", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "d1c5-2895-063a-3067", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
             ]
           }
         ]
@@ -7351,6 +7560,141 @@
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "6342-a774-7095-1e96",
+            "hidden": false,
+            "selectionEntryGroups": [
+              {
+                "name": "Main Turret",
+                "id": "8bae-1dbe-6e37-adfe",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Co-axil MMG",
+                    "id": "5044-67a6-4aaf-479b",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "4889-d1fb-23dd-6d78",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "a868-4e4b-9369-581a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "0282-1518-2e8e-8dc7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Main Gun",
+                    "id": "5712-9149-f408-6304",
+                    "defaultSelectionEntryId": "e9bb-d647-0dbd-3b50",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "2a17-4ad6-856a-4c79", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "ad4d-b2a6-66b5-42dd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {"name": "Turret Light AT Gun", "id": "e9bb-d647-0dbd-3b50", "hidden": false, "import": true, "targetId": "5d22-2456-90c0-3eaa", "type": "selectionEntry"},
+                      {"name": "Turret Light Howitzer", "id": "a05d-66ec-8f9c-2e70", "hidden": false, "import": true, "targetId": "daef-6432-e67c-3e78", "type": "selectionEntry"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Side Turrets",
+                "id": "1a94-b22e-3532-e0bb",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Turret MMG",
+                    "id": "93fa-3aa5-29db-7d80",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "5f19-0403-0ff7-9b1a",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "fb0d-24ff-308e-f394",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "1a94-b22e-3532-e0bb",
+                        "shared": false,
+                        "type": "max",
+                        "value": 1
+                      },
+                      {
+                        "id": "25fe-cf73-c47b-2d44",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "1a94-b22e-3532-e0bb",
+                        "shared": false,
+                        "type": "min",
+                        "value": 1
+                      }
+                    ],
+                    "infoLinks": [
+                      {"name": "Rear Arc", "id": "d32d-ed01-939b-2710", "hidden": false, "targetId": "5ef2-cf41-e953-3052", "type": "rule"},
+                      {"name": "Front Arc", "id": "61da-2955-8f2d-0beb", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"},
+                      {"name": "Right Arc", "id": "a07f-6454-097c-9a09", "hidden": false, "targetId": "9624-5275-579e-5fd6", "type": "rule"}
+                    ],
+                    "modifiers": [
+                      {
+                        "affects": "self.entries.recursive.profiles.Ranged Weapon",
+                        "arg": "360° Arc",
+                        "field": "facf-631c-0026-5956",
+                        "type": "replace",
+                        "value": "Front Arc, Right Arc, Rear Arc"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Turret MMG",
+                    "id": "4c1e-8335-2cae-8b9a",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "5f19-0403-0ff7-9b1a",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "ecdf-fb03-3f83-55e2",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "1a94-b22e-3532-e0bb",
+                        "shared": false,
+                        "type": "max",
+                        "value": 1
+                      },
+                      {
+                        "id": "f94b-a0ce-d1bf-fbde",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "1a94-b22e-3532-e0bb",
+                        "shared": false,
+                        "type": "min",
+                        "value": 1
+                      }
+                    ],
+                    "infoLinks": [
+                      {"name": "Front Arc", "id": "6d59-bad1-f3ec-301e", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"},
+                      {"name": "Left Arc", "id": "aea4-379a-ed88-b25f", "hidden": false, "targetId": "7cff-3595-a759-21e1", "type": "rule"},
+                      {"name": "Rear Arc", "id": "27f3-1882-d1dc-6172", "hidden": false, "targetId": "5ef2-cf41-e953-3052", "type": "rule"}
+                    ],
+                    "modifiers": [
+                      {
+                        "affects": "self.entries.recursive.profiles.Ranged Weapon",
+                        "arg": "360° Arc",
+                        "field": "facf-631c-0026-5956",
+                        "type": "replace",
+                        "value": "Front Arc, Left Arc, Rear Arc"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -7427,6 +7771,96 @@
               {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
               {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "28cf-bd85-b1b9-7e74",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Forward Facing MMG",
+                "id": "a93e-4e8e-756b-9139",
+                "hidden": false,
+                "import": true,
+                "targetId": "aa41-e0a6-1f05-0445",
+                "type": "selectionEntry",
+                "constraints": [{"id": "d1ed-06fd-361e-49b6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 10}],
+                "modifiers": [{"field": "name", "type": "prepend", "value": "Hull-mounted"}]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Turret",
+                "id": "a5ce-499a-1384-ec36",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Co-axil MMG",
+                    "id": "ca1d-d56c-a2d0-aff9",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "4889-d1fb-23dd-6d78",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "495b-2cdc-5be3-c3db", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "d2eb-12df-ceb8-cbb5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Main Gun",
+                    "id": "1143-4983-fc0e-e176",
+                    "defaultSelectionEntryId": "b6a3-d21b-4e2c-17ff",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "ffdb-82a9-9055-2b45", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "4647-9490-ce26-bd6f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [{"name": "Turret Light AT Gun", "id": "b6a3-d21b-4e2c-17ff", "hidden": false, "import": true, "targetId": "5d22-2456-90c0-3eaa", "type": "selectionEntry"}],
+                    "selectionEntries": [
+                      {
+                        "name": "Light Howitzer and and MMG",
+                        "id": "15cd-d709-30b0-f107",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "entryLinks": [
+                          {
+                            "name": "Forward Facing MMG",
+                            "id": "63f1-1b8b-db15-a3a6",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "aa41-e0a6-1f05-0445",
+                            "type": "selectionEntry",
+                            "constraints": [
+                              {"id": "ee69-a72e-dade-a07e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                              {"id": "7ebd-bf2a-3b3d-1f15", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                            ],
+                            "modifiers": [{"field": "name", "type": "prepend", "value": "Hull-mounted"}]
+                          },
+                          {
+                            "name": "Turret Light Howitzer",
+                            "id": "98c4-8fde-e469-4fd0",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "daef-6432-e67c-3e78",
+                            "type": "selectionEntry",
+                            "constraints": [
+                              {"id": "e449-7d76-d1fc-d3eb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                              {"id": "02b0-ea3a-af00-fdaa", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
             ]
           }
         ]
@@ -7507,6 +7941,43 @@
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "d688-a0e8-6eb9-f5ef",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Co-axil MMG",
+                "id": "c4fc-c464-59f3-6c2d",
+                "hidden": false,
+                "import": true,
+                "targetId": "4889-d1fb-23dd-6d78",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "6e7f-34f9-afc0-3fa9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "c99a-33f5-9f29-2cc9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Turret",
+                "id": "44c5-5c37-36b1-daad",
+                "defaultSelectionEntryId": "37c8-6143-3196-4112",
+                "hidden": false,
+                "constraints": [
+                  {"id": "27d1-38df-c587-d016", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "3e2e-16c1-5330-7aad", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Turret Light AT Gun", "id": "37c8-6143-3196-4112", "hidden": false, "import": true, "targetId": "5d22-2456-90c0-3eaa", "type": "selectionEntry"},
+                  {"name": "Turret Light Howitzer", "id": "1163-7677-4330-18ee", "hidden": false, "import": true, "targetId": "daef-6432-e67c-3e78", "type": "selectionEntry"}
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -7550,6 +8021,43 @@
               {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
               {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "ea6a-06cd-2ef4-d721",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Co-axil MMG",
+                "id": "cbfe-47fe-cd2c-ba9c",
+                "hidden": false,
+                "import": true,
+                "targetId": "4889-d1fb-23dd-6d78",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "46e1-75cf-c1d6-7ccb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "342c-4992-0964-6b40", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Turret",
+                "id": "f811-8e56-bff0-86a1",
+                "defaultSelectionEntryId": "37c8-6143-3196-4112",
+                "hidden": false,
+                "constraints": [
+                  {"id": "b9a1-6560-155d-d847", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "f0f4-1005-1fa8-f55c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Turret Light AT Gun", "id": "c1eb-f8fb-0130-426c", "hidden": false, "import": true, "targetId": "5d22-2456-90c0-3eaa", "type": "selectionEntry"},
+                  {"name": "Turret Light Howitzer", "id": "dfe6-615f-a7bf-eda0", "hidden": false, "import": true, "targetId": "daef-6432-e67c-3e78", "type": "selectionEntry"}
+                ]
+              }
             ]
           }
         ]
@@ -7611,6 +8119,55 @@
               {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
               {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "5354-7d8a-0c8c-c938",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Co-axil MMG",
+                "id": "9424-e2b2-e9cd-3f94",
+                "hidden": false,
+                "import": true,
+                "targetId": "4889-d1fb-23dd-6d78",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "b072-6f89-edce-fab8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "6e80-eddd-e420-83dc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Forward Facing MMG",
+                "id": "9942-c084-2831-c907",
+                "hidden": false,
+                "import": true,
+                "targetId": "aa41-e0a6-1f05-0445",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "4918-f967-187e-2756", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "e0c2-adb0-73cb-86f3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Turret",
+                "id": "fc4b-d543-5f1e-8134",
+                "defaultSelectionEntryId": "37c8-6143-3196-4112",
+                "hidden": false,
+                "constraints": [
+                  {"id": "9c92-02c1-fd42-c67c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "3646-4b71-cb5b-1f6e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Turret Light AT Gun", "id": "ef59-62d8-2824-256f", "hidden": false, "import": true, "targetId": "5d22-2456-90c0-3eaa", "type": "selectionEntry"},
+                  {"name": "Turret Light Howitzer", "id": "eb3a-3fd3-0f6b-aea2", "hidden": false, "import": true, "targetId": "daef-6432-e67c-3e78", "type": "selectionEntry"}
+                ]
+              }
             ]
           }
         ]
@@ -7691,6 +8248,43 @@
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "89fb-0c76-5e7d-462d",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Co-axil MMG",
+                "id": "85eb-6c26-98d8-2587",
+                "hidden": false,
+                "import": true,
+                "targetId": "4889-d1fb-23dd-6d78",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "99f1-8ded-2751-10f4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "ffbd-50d3-45ea-8995", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Turret",
+                "id": "7f85-c976-f625-ee7b",
+                "defaultSelectionEntryId": "37c8-6143-3196-4112",
+                "hidden": false,
+                "constraints": [
+                  {"id": "7f88-f495-7b8c-ff1d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "3693-31a8-65fb-10c8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Turret Light AT Gun", "id": "4815-3357-d292-7b7e", "hidden": false, "import": true, "targetId": "5d22-2456-90c0-3eaa", "type": "selectionEntry"},
+                  {"name": "Turret Light Howitzer", "id": "08dc-23ee-ef69-804f", "hidden": false, "import": true, "targetId": "daef-6432-e67c-3e78", "type": "selectionEntry"}
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -7752,6 +8346,43 @@
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "ef90-1640-4e60-258e",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Co-axil MMG",
+                "id": "5343-0634-7518-17d6",
+                "hidden": false,
+                "import": true,
+                "targetId": "4889-d1fb-23dd-6d78",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "c5e8-5dcf-88be-2c88", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "d5a6-0bf9-685e-c74c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Turret",
+                "id": "35ad-3b9e-6678-1e53",
+                "defaultSelectionEntryId": "37c8-6143-3196-4112",
+                "hidden": false,
+                "constraints": [
+                  {"id": "f1ea-cd47-4d4e-95a9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "e9f8-63f1-caae-6bd0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Turret Light AT Gun", "id": "d431-08d6-9fa3-0078", "hidden": false, "import": true, "targetId": "5d22-2456-90c0-3eaa", "type": "selectionEntry"},
+                  {"name": "Turret Light Howitzer", "id": "bb40-2fd0-bbc4-a39b", "hidden": false, "import": true, "targetId": "daef-6432-e67c-3e78", "type": "selectionEntry"}
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -7811,6 +8442,39 @@
               {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
               {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "b939-1b6e-1444-1c99",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Co-axil MMG",
+                "id": "f0a3-fa27-a270-cc82",
+                "hidden": false,
+                "import": true,
+                "targetId": "4889-d1fb-23dd-6d78",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "8b64-db70-5c9d-77f5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "c220-8313-1287-93a7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Turret Medium AT Gun",
+                "id": "46d8-20b0-4bfb-2693",
+                "hidden": false,
+                "import": true,
+                "targetId": "d408-3856-2ed1-bd22",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "045e-e805-e718-631b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "128a-1ff8-cff6-bfd5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
             ]
           }
         ]
@@ -7875,6 +8539,100 @@
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "6200-dde8-1537-5649",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Forward Facing MMG",
+                "id": "4879-7262-8aa3-9cd6",
+                "hidden": false,
+                "import": true,
+                "targetId": "aa41-e0a6-1f05-0445",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "4b86-309f-61d4-2526", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "4f60-1343-f832-5a09", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "modifiers": [{"field": "name", "type": "prepend", "value": "Hull-mounted"}]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Turret",
+                "id": "d9c2-3cc4-793a-86dc",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Co-axil MMG",
+                    "id": "f555-0647-5838-da83",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "4889-d1fb-23dd-6d78",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "a7af-15dc-05fb-d7d5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "4e83-e4f0-4c4e-c9b6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Main Gun",
+                    "id": "e2cb-e09b-1f49-a61c",
+                    "defaultSelectionEntryId": "3960-ebb8-f27c-b150",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "302d-94d6-6407-4464", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "3a93-873f-3a74-5993", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Turret Medium AT Gun",
+                        "id": "3960-ebb8-f27c-b150",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "d408-3856-2ed1-bd22",
+                        "type": "selectionEntry",
+                        "infoLinks": [
+                          {
+                            "name": "Improved HE",
+                            "id": "c134-cc62-4350-08e3",
+                            "hidden": false,
+                            "targetId": "5570-5dea-4d83-63d2",
+                            "type": "profile",
+                            "modifiers": [{"arg": "WEAPON", "field": "855b-a61a-569c-a804", "type": "replace", "value": "75mm medium AT gun"}]
+                          }
+                        ],
+                        "modifiers": [{"field": "name", "type": "set", "value": "75mm medium AT gun"}]
+                      },
+                      {
+                        "name": "Turret Medium AT Gun",
+                        "id": "ffbb-376f-3e25-7bc6",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "d408-3856-2ed1-bd22",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": -15}]
+                      },
+                      {
+                        "name": "Turret Medium Howitzer",
+                        "id": "f418-11ac-1cf0-f39a",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "68da-93da-d242-3356",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 5}]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -7920,6 +8678,39 @@
             "value": 258,
             "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "5135-95b1-1b8a-f35f",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Forward Facing MMG",
+                "id": "3911-7379-aab6-0b07",
+                "hidden": false,
+                "import": true,
+                "targetId": "aa41-e0a6-1f05-0445",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "520c-3040-64e7-7541", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "3ee9-5388-7f94-b09b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "modifiers": [{"field": "name", "type": "prepend", "value": "Hull-mounted"}]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Turret",
+                "id": "11e1-bc1e-c17d-4043",
+                "hidden": false,
+                "entryLinks": [
+                  {"name": "Co-axil MMG", "id": "fafe-c7c9-502c-5e7c", "hidden": false, "import": true, "targetId": "4889-d1fb-23dd-6d78", "type": "selectionEntry"},
+                  {"name": "Turret Medium Howitzer", "id": "69ad-2a20-7d72-305d", "hidden": false, "import": true, "targetId": "68da-93da-d242-3356", "type": "selectionEntry"}
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -7946,7 +8737,6 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "infoLinks": [{"name": "Light HE", "id": "a3de-3dfb-5062-b289", "hidden": false, "targetId": "c18c-45a0-1b92-ed3d", "type": "profile"}],
         "modifiers": [
           {
             "field": "cf06-9113-0bb3-480a",
@@ -7965,6 +8755,40 @@
             "type": "set",
             "value": 258,
             "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "c61f-d92c-a28c-8293",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Turret Super-Heavy AT Gun",
+                "id": "8829-8065-bd34-7f29",
+                "hidden": false,
+                "import": true,
+                "targetId": "a61a-6cfd-7c70-a5c2",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "ac8c-e7f6-a13b-8555", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "52dd-1b2b-0abe-1adc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "infoLinks": [{"name": "Light HE", "id": "a3de-3dfb-5062-b289", "hidden": false, "targetId": "c18c-45a0-1b92-ed3d", "type": "profile"}]
+              },
+              {
+                "name": "Co-axil MMG",
+                "id": "3995-8f04-9a70-02fb",
+                "hidden": false,
+                "import": true,
+                "targetId": "4889-d1fb-23dd-6d78",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "a94d-cf5b-f705-4452", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "645b-d845-3acf-7090", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
           }
         ]
       },
@@ -8026,6 +8850,62 @@
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "49bc-3a77-fa18-7998",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Forward Facing MMG",
+                "id": "be50-a07d-cb79-8acc",
+                "hidden": false,
+                "import": true,
+                "targetId": "aa41-e0a6-1f05-0445",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "cf1a-1ab8-ef4d-f209", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "b112-1d7d-4267-cc7b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "modifiers": [{"field": "name", "type": "prepend", "value": "Hull-mounted"}]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Turret",
+                "id": "ed1a-4ec8-9ac3-2c9e",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Co-axil MMG",
+                    "id": "659a-f3cd-e3a2-3b30",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "4889-d1fb-23dd-6d78",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "ad99-2731-cf09-7340", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "7743-b6ac-734d-7dcb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  },
+                  {
+                    "name": "Turret Super-Heavy AT Gun",
+                    "id": "3944-8c72-3841-93f2",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "a61a-6cfd-7c70-a5c2",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "aab9-8e4b-b4b1-658d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "84fa-5211-a41b-a3f8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "infoLinks": [{"name": "Light HE", "id": "4095-5e55-68b8-aa9e", "hidden": false, "targetId": "c18c-45a0-1b92-ed3d", "type": "profile"}]
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -8051,6 +8931,18 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Turret HMG",
+            "id": "2608-4f4a-5057-3302",
+            "hidden": false,
+            "import": true,
+            "targetId": "a75a-2f69-376d-fbcd",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "b80f-4903-a42a-7d86", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "baae-3eff-cdb5-3774", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
           }
         ],
         "infoLinks": [{"name": "Slow", "id": "6203-feac-ef6a-16b5", "hidden": false, "targetId": "6383-df3d-fef2-e594", "type": "rule"}],
@@ -8145,6 +9037,43 @@
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Turret",
+            "id": "46d0-fe6c-d136-9b9f",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Co-axil MMG",
+                "id": "46ea-b1b0-e291-6580",
+                "hidden": false,
+                "import": true,
+                "targetId": "4889-d1fb-23dd-6d78",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "df77-0b53-9c14-31ce", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "20d7-36ef-2263-b486", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Main Gun",
+                "id": "17fe-0bd2-65c4-6c98",
+                "defaultSelectionEntryId": "b0b3-98f9-7392-c810",
+                "hidden": false,
+                "constraints": [
+                  {"id": "f732-7572-dc5f-f2e9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "060b-0b9d-7cd2-79b9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Turret Light AT Gun", "id": "b0b3-98f9-7392-c810", "hidden": false, "import": true, "targetId": "5d22-2456-90c0-3eaa", "type": "selectionEntry"},
+                  {"name": "Turret Light Howitzer", "id": "7adf-1db3-0d10-0b32", "hidden": false, "import": true, "targetId": "daef-6432-e67c-3e78", "type": "selectionEntry"}
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -8224,6 +9153,39 @@
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Turret",
+            "id": "65f5-cc48-17ac-7c40",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Co-axil MMG",
+                "id": "a2b1-c3b4-3b00-e683",
+                "hidden": false,
+                "import": true,
+                "targetId": "4889-d1fb-23dd-6d78",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "9d55-48b4-74dc-bd90", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "d2b7-dd9d-9a0c-8bb1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Turret Light AT Gun",
+                "id": "f3ca-334a-ac99-f76e",
+                "hidden": false,
+                "import": true,
+                "targetId": "5d22-2456-90c0-3eaa",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "df25-cdfc-00e6-6827", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "7352-e64f-94dc-c46d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -8286,6 +9248,37 @@
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Turret",
+            "id": "73c9-389e-bcab-3a00",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Co-axil MMG",
+                "id": "198d-35e3-6010-45b1",
+                "hidden": false,
+                "import": true,
+                "targetId": "4889-d1fb-23dd-6d78",
+                "type": "selectionEntry",
+                "constraints": [{"id": "e300-bcd6-190d-e806", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 5}]
+              },
+              {
+                "name": "Turret Light AT Gun",
+                "id": "dded-2cab-46cd-70d0",
+                "hidden": false,
+                "import": true,
+                "targetId": "5d22-2456-90c0-3eaa",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "a9e5-556f-924c-9268", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "7335-2774-aa4c-55e9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -8326,6 +9319,50 @@
             "type": "set",
             "value": 228,
             "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Turret",
+            "id": "506b-27e6-383a-c915",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Co-axil MMG",
+                "id": "30b5-08e4-e4e3-3260",
+                "hidden": false,
+                "import": true,
+                "targetId": "4889-d1fb-23dd-6d78",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "af83-e939-1ed5-7561", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "7380-0a23-9eed-e72b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Turret Medium AT Gun",
+                "id": "f5a2-e772-e534-21d0",
+                "hidden": false,
+                "import": true,
+                "targetId": "d408-3856-2ed1-bd22",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "add3-94fb-8cfb-a7c4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "f293-2fef-d488-23d9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Improved HE",
+                    "id": "0364-66f0-5c4b-a9f6",
+                    "hidden": false,
+                    "targetId": "5570-5dea-4d83-63d2",
+                    "type": "profile",
+                    "modifiers": [{"arg": "WEAPON", "field": "855b-a61a-569c-a804", "type": "replace", "value": "75mm medium AT gun"}]
+                  }
+                ],
+                "modifiers": [{"field": "name", "type": "set", "value": "75mm medium AT gun"}]
+              }
+            ]
           }
         ]
       },
@@ -8387,6 +9424,156 @@
               {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
               {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapon",
+            "id": "79ad-9b16-5f01-8572",
+            "hidden": false,
+            "selectionEntryGroups": [
+              {
+                "id": "158f-ba06-6fe2-7720",
+                "defaultSelectionEntryId": "ebda-f2f7-d457-d956",
+                "hidden": false,
+                "constraints": [
+                  {"id": "be5d-2b02-1fe1-0ec4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "6a97-fd64-b680-2d66", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Forward Facing MMG", "id": "ebda-f2f7-d457-d956", "hidden": false, "import": true, "targetId": "aa41-e0a6-1f05-0445", "type": "selectionEntry"},
+                  {
+                    "name": "Forward Facing Light Howitzer",
+                    "id": "1f70-322a-1a81-ed71",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "ca2b-2c7c-87c0-8f24",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 40}],
+                    "modifiers": [
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": true,
+                        "conditions": [
+                          {
+                            "childId": "5d22-2456-90c0-3eaa",
+                            "childName": "Turret Light AT Gun",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "model-self",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Forward Facing Light AT Gun",
+                    "id": "13e1-d8bc-9fb6-c240",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "b38f-788e-945d-7671",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 40}],
+                    "modifiers": [
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": true,
+                        "conditions": [
+                          {
+                            "childId": "daef-6432-e67c-3e78",
+                            "childName": "Turret Light Howitzer",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "model-self",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "modifiers": [{"affects": "self.entries.recursive", "field": "name", "type": "prepend", "value": "Hull-mounted"}]
+              },
+              {
+                "name": "Turret",
+                "id": "615f-668d-125d-80f8",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Co-axil MMG",
+                    "id": "c172-f03f-80ed-2a80",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "4889-d1fb-23dd-6d78",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "3274-6bfb-b482-068a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "f00b-1f82-4dfa-53f7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Main Weapon",
+                    "id": "d954-4e02-884f-6c0f",
+                    "defaultSelectionEntryId": "6b4f-527a-8bfd-9dc5",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "6cf1-fe30-ef2a-6750", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "65d7-919d-8d29-ea24", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {"name": "Turret Medium AT Gun", "id": "6b4f-527a-8bfd-9dc5", "hidden": false, "import": true, "targetId": "d408-3856-2ed1-bd22", "type": "selectionEntry"},
+                      {
+                        "name": "Turret Light AT Gun",
+                        "id": "74c0-5c09-1644-a13c",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "5d22-2456-90c0-3eaa",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": -20}]
+                      },
+                      {
+                        "name": "Turret Light Howitzer",
+                        "id": "e523-6038-c16c-6b34",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "daef-6432-e67c-3e78",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": -20}]
+                      },
+                      {
+                        "name": "Turret Medium AT Gun",
+                        "id": "79bf-5d3c-fea0-b24d",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "d408-3856-2ed1-bd22",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 15}],
+                        "infoLinks": [
+                          {
+                            "name": "Improved HE",
+                            "id": "c8fc-6491-fcaa-7b3d",
+                            "hidden": false,
+                            "targetId": "5570-5dea-4d83-63d2",
+                            "type": "profile",
+                            "modifiers": [{"arg": "WEAPON", "field": "855b-a61a-569c-a804", "type": "replace", "value": "75mm medium AT gun"}]
+                          }
+                        ],
+                        "modifiers": [{"field": "name", "type": "set", "value": "75mm medium AT gun"}]
+                      }
+                    ]
+                  }
+                ]
+              }
             ]
           }
         ]
@@ -11587,6 +12774,404 @@
             "constraints": [{"id": "bb0b-85b7-2d15-9f8a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": -5}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 0}],
             "modifiers": [{"affects": "self.entries.recursive.profiles.Unit (Vehicle)", "field": "724f-91db-8d2d-f080", "scope": "parent", "type": "set", "value": "0"}]
+          }
+        ]
+      },
+      {
+        "name": "Infantry Tank MK IV Churchill VII - VIII",
+        "id": "0769-4b1e-6662-0708",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Vehicles", "id": "8493-ab34-2bd2-4fd0", "hidden": false, "primary": true, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Super-heavy Tank", "id": "a7e7-2c7b-08f8-5e90", "hidden": false, "primary": false, "targetId": "5d3f-7530-b477-12c0"},
+          {"name": "Track Vehicle", "id": "bf98-02eb-77f0-d240", "hidden": false, "primary": false, "targetId": "20b9-afcb-dc06-90bd"},
+          {"name": "Infantry Tank MK IV Churchill VII - VIII", "id": "e914-689c-ae0b-8ffd", "hidden": false, "primary": false, "targetId": "f287-52ef-9ff8-e9bd"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "ee3c-bd16-60d6-9a2c",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [{"name": "Slow", "id": "a9b7-ef00-a897-4bbe", "hidden": false, "targetId": "6383-df3d-fef2-e594", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 300,
+            "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 375,
+            "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 450,
+            "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Infantry Tank MK IV Churchill VII - VIII",
+            "id": "a74e-985e-30bc-ef38",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "9\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "11+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "40cd-e3f0-1a45-fd35",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Forward Facing MMG",
+                "id": "62c2-4362-0a0d-7206",
+                "hidden": false,
+                "import": true,
+                "targetId": "aa41-e0a6-1f05-0445",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "13e5-94cb-23b6-c595", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "ec57-0cbe-f5d1-df9e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "modifiers": [{"field": "name", "type": "prepend", "value": "Hull-mounted"}]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Turret",
+                "id": "9d83-5e73-fb9e-2715",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Co-axil MMG",
+                    "id": "7c0c-a8c8-79e7-3320",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "4889-d1fb-23dd-6d78",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "c6a8-c646-fdce-5240", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "b9e0-ac62-5822-8c1f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Main Gun",
+                    "id": "8e2c-17df-0d83-60d0",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "0bb4-f479-8bb7-6d54", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "2870-dc72-5f0a-10b4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Turret Medium AT Gun",
+                        "id": "6f00-cd72-3448-09de",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "d408-3856-2ed1-bd22",
+                        "type": "selectionEntry",
+                        "infoLinks": [
+                          {
+                            "name": "Improved HE",
+                            "id": "bc4f-0572-efab-24e5",
+                            "hidden": false,
+                            "targetId": "5570-5dea-4d83-63d2",
+                            "type": "profile",
+                            "modifiers": [{"arg": "WEAPON", "field": "855b-a61a-569c-a804", "type": "replace", "value": "75mm medium AT gun"}]
+                          }
+                        ],
+                        "modifiers": [{"field": "name", "type": "set", "value": "75mm medium AT gun"}]
+                      },
+                      {
+                        "name": "Turret Light Howitzer",
+                        "id": "19ad-d443-b4e5-3035",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "daef-6432-e67c-3e78",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": -35}]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Churchill Avre",
+        "id": "ac28-bbf5-d9c5-c5ee",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Vehicles", "id": "ad8d-c707-9699-069e", "hidden": false, "primary": true, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Heavy Tank", "id": "0a35-2e2a-cbae-71f9", "hidden": false, "primary": false, "targetId": "5ba8-1d8e-d8b9-a80a"},
+          {"name": "Track Vehicle", "id": "7986-90a0-ad4d-3dc0", "hidden": false, "primary": false, "targetId": "20b9-afcb-dc06-90bd"},
+          {"name": "Churchill Avre", "id": "9256-ba54-e859-cfc3", "hidden": false, "primary": false, "targetId": "eebe-870d-2166-1e9e"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "0c7f-30f1-32ed-c712",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup",
+            "modifiers": [{"affects": "7d03-bd00-3f70-aece", "field": "hidden", "type": "set", "value": true}]
+          }
+        ],
+        "infoLinks": [{"name": "Slow", "id": "af2d-93e3-8c5b-5738", "hidden": false, "targetId": "6383-df3d-fef2-e594", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 310,
+            "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 372,
+            "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Churchill Avre",
+            "id": "3615-dff8-eaca-c06d",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "9\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "10+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "bacc-5fce-7716-f969",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Forward Facing MMG",
+                "id": "7956-b94b-efce-3080",
+                "hidden": false,
+                "import": true,
+                "targetId": "aa41-e0a6-1f05-0445",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "6c91-e6c5-0eb2-647d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "f6c2-3e8e-6caa-c951", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "modifiers": [{"field": "name", "type": "prepend", "value": "Hull-mounted"}]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Turret",
+                "id": "3615-d990-1a34-fe2d",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Co-axil MMG",
+                    "id": "600f-9055-7201-eb37",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "4889-d1fb-23dd-6d78",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "1235-e186-c0bb-609e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "ce8f-cbb6-db3d-174f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  },
+                  {
+                    "name": "Turret Heavy Howitzer",
+                    "id": "f52d-70fc-328d-a6c6",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "6a6d-0faa-7a51-7ddf",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "c987-4a5e-01b7-15d9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "5d05-b7e3-c3f5-649f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "modifiers": [
+                      {"affects": "self.entries.recursive", "field": "name", "type": "set", "value": "Petard Mortar"},
+                      {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "48fb-dbbf-ed34-5b90", "type": "divide", "value": "2"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Infantry Tank MK IV Churchill Crocodile",
+        "id": "fa0a-da74-d5a0-968d",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Vehicles", "id": "4d8f-8b00-a523-7c58", "hidden": false, "primary": true, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Super-heavy Tank", "id": "6b0e-2487-17e0-5ed9", "hidden": false, "primary": false, "targetId": "5d3f-7530-b477-12c0"},
+          {"name": "Track Vehicle", "id": "65d2-8749-0eb4-a384", "hidden": false, "primary": false, "targetId": "20b9-afcb-dc06-90bd"},
+          {"name": "Infantry Tank MK IV Churchill Crocodile", "id": "12d1-ddbe-6bb0-92a7", "hidden": false, "primary": false, "targetId": "8e5c-6ecc-1d13-14a3"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "1853-ca06-3a2a-750f",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [{"name": "Slow", "id": "a369-f923-bb76-5a51", "hidden": false, "targetId": "6383-df3d-fef2-e594", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 250,
+            "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 300,
+            "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Infantry Tank MK IV Churchill Crocodile",
+            "id": "7814-e93d-8f62-257a",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "9\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "11+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          },
+          {
+            "name": "Jettison Fuel Trailer",
+            "id": "ce7c-5b1e-00e0-f084",
+            "hidden": false,
+            "typeId": "2133-190a-94b8-c4f5",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "The normal bonus you get for trying to damage a **flamethrowing vehicle** does not apply to this model.",
+                "typeId": "855b-a61a-569c-a804"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "363d-3a37-4251-4faa",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Forward Facing Flamethrower",
+                "id": "3be1-3689-2eb4-0cfe",
+                "hidden": false,
+                "import": true,
+                "targetId": "cc8c-9c0c-a069-548c",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "e149-362c-2310-234e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "af4d-ac88-ea54-091f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "modifiers": [{"affects": "self.entries.recursive", "field": "name", "type": "prepend", "value": "Hull-mounted"}]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Turret",
+                "id": "83e6-ddf7-f52e-a303",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Turret Medium AT Gun",
+                    "id": "7acd-b1e4-310e-5f0d",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "d408-3856-2ed1-bd22",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "3985-dff9-5331-91f6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "cab5-1a20-a094-0e24", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Improved HE",
+                        "id": "d736-b47c-382f-fcda",
+                        "hidden": false,
+                        "targetId": "5570-5dea-4d83-63d2",
+                        "type": "profile",
+                        "modifiers": [{"arg": "WEAPON", "field": "855b-a61a-569c-a804", "type": "replace", "value": "75mm medium AT gun"}]
+                      }
+                    ],
+                    "modifiers": [{"field": "name", "type": "set", "value": "75mm medium AT gun"}]
+                  },
+                  {
+                    "name": "Co-axil MMG",
+                    "id": "74ce-a4e0-5d64-c118",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "4889-d1fb-23dd-6d78",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "d622-9243-b271-fc71", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "a016-5148-ea6b-d097", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
