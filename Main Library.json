@@ -1022,6 +1022,14 @@
         "typeId": "2133-190a-94b8-c4f5",
         "typeName": "Abilities",
         "characteristics": [{"name": "Description", "$text": "", "typeId": "855b-a61a-569c-a804"}]
+      },
+      {
+        "name": "Waterborne",
+        "id": "0cc3-4f47-dcb0-a044",
+        "hidden": false,
+        "typeId": "2133-190a-94b8-c4f5",
+        "typeName": "Abilities",
+        "characteristics": [{"name": "Description", "$text": "This model can only move in deep/shallow water.", "typeId": "855b-a61a-569c-a804"}]
       }
     ],
     "sharedRules": [
@@ -9044,6 +9052,14 @@
             "value": "Co-axial"
           }
         ]
+      },
+      {
+        "name": "Frontal Armour",
+        "id": "6da7-296a-0672-9e2f",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [{"id": "5067-ad5a-0557-d227", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
       }
     ],
     "sharedSelectionEntryGroups": [

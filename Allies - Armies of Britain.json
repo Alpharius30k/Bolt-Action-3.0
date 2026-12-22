@@ -96,7 +96,26 @@
       {"name": "Jeep", "id": "e038-a290-56a0-c462", "hidden": false},
       {"name": "Infantry Tank MK IV Churchill VII - VIII", "id": "f287-52ef-9ff8-e9bd", "hidden": false},
       {"name": "Churchill Avre", "id": "eebe-870d-2166-1e9e", "hidden": false},
-      {"name": "Infantry Tank MK IV Churchill Crocodile", "id": "8e5c-6ecc-1d13-14a3", "hidden": false}
+      {"name": "Infantry Tank MK IV Churchill Crocodile", "id": "8e5c-6ecc-1d13-14a3", "hidden": false},
+      {"name": "Bren Carrier", "id": "c2b7-3349-a80e-b4cf", "hidden": false},
+      {"name": "3-Ton Trucks", "id": "1697-05bb-b66f-edb9", "hidden": false},
+      {"name": "15CWT Trucks", "id": "bcf7-1aa4-60bc-bbe2", "hidden": false},
+      {"name": "Utility Car", "id": "4249-8d72-2de9-cee9", "hidden": false},
+      {"name": "Quad Tractors", "id": "acab-650d-9167-782d", "hidden": false},
+      {"name": "M5 Hald-track", "id": "e943-c2e5-b983-d169", "hidden": false},
+      {"name": "M3 White Scout Car", "id": "ab28-ed95-bf9f-8ce1", "hidden": false},
+      {"name": "Stuart Kangroo", "id": "670b-dc1c-4435-47b3", "hidden": false},
+      {"name": "Priest Kangroo", "id": "2703-072a-53a8-e074", "hidden": false},
+      {"name": "Sherman and Ram Kangaroom", "id": "16ed-6956-1e9d-cb00", "hidden": false},
+      {"name": "Scammell Pioneer Tractor", "id": "6124-40bd-260c-49d1", "hidden": false},
+      {"name": "Matador Artillery Tractor", "id": "1a0b-fb9f-1865-00e8", "hidden": false},
+      {"name": "LVT 4 Buffalo", "id": "e485-c5dc-5985-7b32", "hidden": false},
+      {"name": "Terrapin Amphibious Truck", "id": "04a7-161b-fb35-f037", "hidden": false},
+      {"name": "Literally-soft Skin", "id": "c726-69bc-aa50-4d99", "hidden": false},
+      {"name": "Mule Team", "id": "d6e7-5a3a-4ffb-a319", "hidden": false},
+      {"name": "Dorchester Command Truck", "id": "7809-0fb2-3ac2-adde", "hidden": false},
+      {"name": "Landing Craft, Assault", "id": "695b-33d4-20b8-244b", "hidden": false},
+      {"name": "Landing Craft, Mechanised", "id": "d385-490d-d4cc-0412", "hidden": false}
     ],
     "entryLinks": [
       {"name": "Chaplin", "id": "7d04-8cc4-e814-e607", "hidden": false, "import": true, "targetId": "77b9-fb0e-7e86-b046", "type": "selectionEntry"},
@@ -463,7 +482,25 @@
         "targetId": "0769-4b1e-6662-0708",
         "type": "selectionEntry"
       },
-      {"name": "Jeep", "id": "fac3-93ea-8fca-ca0e", "hidden": false, "import": true, "targetId": "fe17-e706-4980-0cd2", "type": "selectionEntry"}
+      {"name": "Jeep", "id": "fac3-93ea-8fca-ca0e", "hidden": false, "import": true, "targetId": "fe17-e706-4980-0cd2", "type": "selectionEntry"},
+      {"name": "M5 Hald-track", "id": "0e5e-42aa-e84a-990c", "hidden": false, "import": true, "targetId": "5e60-1f8f-df66-3be0", "type": "selectionEntry"},
+      {"name": "Utility Car", "id": "52fc-399a-2f76-5dd6", "hidden": false, "import": true, "targetId": "192f-4755-1b4b-f463", "type": "selectionEntry"},
+      {"name": "3-Ton Trucks", "id": "0ef5-b79c-82c3-e059", "hidden": false, "import": true, "targetId": "dcb3-4849-e1fa-2ace", "type": "selectionEntry"},
+      {"name": "15CWT Trucks", "id": "eef2-6f57-f323-c2a1", "hidden": false, "import": true, "targetId": "0b17-b46e-1846-754c", "type": "selectionEntry"},
+      {"name": "Armoured Field Ambulance", "id": "dd78-ed50-21ec-4cf4", "hidden": false, "import": true, "targetId": "d634-39a1-7827-2dfe", "type": "selectionEntry"},
+      {"name": "Dorchester Command Truck", "id": "bd57-fac5-29a6-2864", "hidden": false, "import": true, "targetId": "59a6-d173-24c9-01b1", "type": "selectionEntry"},
+      {"name": "Field Ambulance", "id": "b189-c275-39ae-6689", "hidden": false, "import": true, "targetId": "186a-05f2-eabc-fbc4", "type": "selectionEntry"},
+      {"name": "Landing Craft, Assault", "id": "4daa-2b05-e03b-0d66", "hidden": false, "import": true, "targetId": "104e-0c9e-a003-839a", "type": "selectionEntry"},
+      {"name": "Landing Craft, Mechanised", "id": "3cca-2e4c-eda6-b299", "hidden": false, "import": true, "targetId": "461e-93f7-1644-3329", "type": "selectionEntry"},
+      {"name": "LVT 4 Buffalo", "id": "986d-71cb-d520-3f27", "hidden": false, "import": true, "targetId": "0465-0896-b1f2-7813", "type": "selectionEntry"},
+      {"name": "M3 White Scout Car", "id": "7483-dfe4-277b-aaf1", "hidden": false, "import": true, "targetId": "e730-0405-62d6-2ba6", "type": "selectionEntry"},
+      {"name": "Matador Artillery Tractor", "id": "a6ce-5548-ca9e-4ad7", "hidden": false, "import": true, "targetId": "45ec-81bd-1243-13ad", "type": "selectionEntry"},
+      {"name": "Mule Team", "id": "13b4-db1d-e096-c7eb", "hidden": false, "import": true, "targetId": "dae9-e4e6-0465-7c94", "type": "selectionEntry"},
+      {"name": "Priest Kangroo", "id": "b4af-351a-d984-8d11", "hidden": false, "import": true, "targetId": "dac8-d328-a9af-9688", "type": "selectionEntry"},
+      {"name": "Quad Tractors", "id": "f966-2f3e-1ae3-7c9a", "hidden": false, "import": true, "targetId": "2c02-c132-89ea-e9ad", "type": "selectionEntry"},
+      {"name": "Sherman and Ram Kangaroom", "id": "55a0-d2fd-dc39-61d3", "hidden": false, "import": true, "targetId": "8448-c5a2-2fb2-9fdb", "type": "selectionEntry"},
+      {"name": "Stuart Kangroo", "id": "efe8-28af-2bd7-6d48", "hidden": false, "import": true, "targetId": "8626-c221-88a5-ca16", "type": "selectionEntry"},
+      {"name": "Terrapin Amphibious Truck", "id": "71a1-8d45-a7fc-be95", "hidden": false, "import": true, "targetId": "599d-7bcd-fa15-c911", "type": "selectionEntry"}
     ],
     "sharedProfiles": [
       {
@@ -529,7 +566,20 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "entryLinks": [{"name": "Light Machine Gun (LMG)", "id": "f020-1a33-4d57-3874", "hidden": false, "import": true, "targetId": "c23c-072f-ef90-8485", "type": "selectionEntry"}],
+        "entryLinks": [
+          {
+            "name": "Light Machine Gun (LMG)",
+            "id": "f020-1a33-4d57-3874",
+            "hidden": false,
+            "import": true,
+            "targetId": "c23c-072f-ef90-8485",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "421d-9b13-8a98-d787", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "791b-707a-9e5a-3585", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
         "modifiers": [
           {"affects": "self.entries.recursive", "field": "name", "type": "set", "value": "Vickers K Gun"},
           {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "set", "value": "Vickers K Gun"},
@@ -13346,6 +13396,18 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Forward Facing LMG",
+            "id": "82a8-ab4d-8f44-5135",
+            "hidden": false,
+            "import": true,
+            "targetId": "93c6-ff0e-87e7-c674",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "f280-511b-bfc5-3e42", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "3fff-d72b-6f79-2cb6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
           }
         ],
         "infoLinks": [{"name": "Open Topped", "id": "edd4-aa11-2fa2-e288", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}],
@@ -13424,6 +13486,61 @@
             "value": 174,
             "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "46bc-8592-53e7-9825",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Forward Facing MMG",
+                "id": "5546-9c2f-a744-5151",
+                "hidden": false,
+                "import": true,
+                "targetId": "aa41-e0a6-1f05-0445",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "ef28-bcc5-4b32-1fa7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "1977-5882-1eab-bdd6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "modifiers": [{"field": "name", "type": "prepend", "value": "Hull-mounted"}]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Turret",
+                "id": "46d5-7eca-051e-b566",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Turret Light AT Gun",
+                    "id": "a648-4ab8-5a90-0ba6",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "5d22-2456-90c0-3eaa",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "1a3e-c61a-c2ea-387a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "9e51-28ec-8591-0274", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  },
+                  {
+                    "name": "Co-axil MMG",
+                    "id": "346c-88fb-8457-bc7a",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "4889-d1fb-23dd-6d78",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "b958-85d1-e6e8-4d9d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "f806-10a0-cb2e-8567", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -13472,6 +13589,60 @@
             "type": "set",
             "value": 126,
             "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "64f0-3af4-ba42-3a6f",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Pintle-Mounted HMG",
+                "id": "6848-0abf-6d47-7ed7",
+                "hidden": false,
+                "import": true,
+                "targetId": "c714-6d5a-0767-f78d",
+                "type": "selectionEntry",
+                "constraints": [{"id": "53a3-8c9b-3da0-1c6b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 25}],
+                "infoLinks": [{"name": "360° Arc", "id": "5eeb-e906-3a5d-c42d", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Turret",
+                "id": "ec52-1d01-05d8-ac87",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Turret Light AT Gun",
+                    "id": "fce7-c403-81fa-273f",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "5d22-2456-90c0-3eaa",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "6583-b8b5-c341-2fa2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "631c-c8e0-f05f-7a10", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  },
+                  {
+                    "name": "Co-axil MMG",
+                    "id": "9288-27e7-e058-ef30",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "4889-d1fb-23dd-6d78",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "83aa-5f9e-e5e6-d41d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "7da7-e75c-a91e-b52d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -13536,6 +13707,170 @@
               }
             ]
           }
+        ],
+        "profiles": [
+          {
+            "name": "LRDG Armed Trucks",
+            "id": "d079-0736-1a15-1f33",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "12\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "6+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "109e-44e8-4ebc-4de3",
+            "hidden": false,
+            "selectionEntryGroups": [
+              {
+                "name": "Pintle forward",
+                "id": "e763-3e64-9f7e-2e5b",
+                "defaultSelectionEntryId": "98e6-d5de-5661-9ce8",
+                "hidden": false,
+                "constraints": [
+                  {"id": "c435-7688-79f7-c180", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "ef17-f938-f1ce-8c6e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Pintle-Mounted LMG",
+                    "id": "98e6-d5de-5661-9ce8",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "aa48-418e-13ce-cb47",
+                    "type": "selectionEntry",
+                    "infoLinks": [{"name": "Front Arc", "id": "6134-ca06-b0e8-f36a", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"}],
+                    "modifiers": [{"affects": "profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "Front Arc"}]
+                  },
+                  {
+                    "name": "Pintle-Mounted MMG",
+                    "id": "28d8-83d2-f9e1-daa8",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "31d0-6d61-4153-d342",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 5}],
+                    "infoLinks": [{"name": "Front Arc", "id": "fc48-6041-0d43-468d", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"}],
+                    "modifiers": [{"affects": "profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "Front Arc"}]
+                  },
+                  {
+                    "name": "Pintle-Mounted Vicker K Gun",
+                    "id": "4a63-9c4e-14d0-c104",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "9a6b-7cda-f809-6e4e",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 5}],
+                    "infoLinks": [{"name": "Front Arc", "id": "dcc3-bd48-e1b7-aa89", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"}],
+                    "modifiers": [{"affects": "profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "Front Arc"}]
+                  },
+                  {
+                    "name": "Pintle-Mounted HMG",
+                    "id": "50af-fc59-47ea-54db",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "c714-6d5a-0767-f78d",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 15}],
+                    "infoLinks": [{"name": "Front Arc", "id": "94d8-c444-d40b-7d58", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"}],
+                    "modifiers": [{"affects": "profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "Front Arc"}]
+                  }
+                ]
+              },
+              {
+                "name": "Pintle 360° Arc",
+                "id": "d585-917e-af60-70f3",
+                "defaultSelectionEntryId": "a2d6-f46a-1fc2-0fca",
+                "hidden": false,
+                "constraints": [
+                  {"id": "5bc0-d4e1-d4dc-f2c2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "265c-99fb-043a-86ff", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Pintle-Mounted MMG",
+                    "id": "1854-6ea2-5605-1ad4",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "31d0-6d61-4153-d342",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 5}],
+                    "infoLinks": [{"name": "360° Arc", "id": "0963-c7da-1ce2-a33c", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                    "modifiers": [{"affects": "profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+                  },
+                  {
+                    "name": "Pintle-Mounted LMG",
+                    "id": "a2d6-f46a-1fc2-0fca",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "aa48-418e-13ce-cb47",
+                    "type": "selectionEntry",
+                    "infoLinks": [{"name": "360° Arc", "id": "9fa8-48ab-7e7d-7c76", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                    "modifiers": [{"affects": "profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+                  },
+                  {
+                    "name": "Pintle-Mounted Vicker K Gun",
+                    "id": "05d5-82d5-ddb3-5fbc",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "9a6b-7cda-f809-6e4e",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 5}],
+                    "infoLinks": [{"name": "360° Arc", "id": "0486-c91c-0dcf-d44d", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                    "modifiers": [{"affects": "profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+                  },
+                  {
+                    "name": "Pintle-Mounted HMG",
+                    "id": "1ef4-b1b8-6442-e49c",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "c714-6d5a-0767-f78d",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 15}],
+                    "infoLinks": [{"name": "360° Arc", "id": "ebb2-d5d1-eb28-ea9b", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                    "modifiers": [{"affects": "profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+                  },
+                  {
+                    "name": "Pintle-Mounted AT Rifle",
+                    "id": "9ddf-1b54-5615-b744",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "d855-a3b8-9106-19d5",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 10}],
+                    "infoLinks": [{"name": "360° Arc", "id": "e55c-d4b2-a260-49c4", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                    "modifiers": [{"affects": "profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+                  },
+                  {
+                    "name": "Rear Facing Light Autmomatic Cannon",
+                    "id": "70e1-db8a-0337-e4c1",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "1199-b35a-8575-cb3b",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 20}]
+                  },
+                  {
+                    "name": "Rear Facing Light AT Gun",
+                    "id": "c5d0-0ba3-cf39-9200",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "8f3f-e682-8a8e-c837",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 40}]
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -13582,6 +13917,151 @@
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "5229-9928-1dd5-4ca2",
+            "hidden": false,
+            "selectionEntryGroups": [
+              {
+                "name": "Duel Forward Mount",
+                "id": "8c87-2574-5734-3ced",
+                "defaultSelectionEntryId": "508f-6310-052a-4820",
+                "hidden": false,
+                "constraints": [
+                  {"id": "10a6-8d66-b43e-f77b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "f4b5-4821-82a8-1855", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Forward Facing HMG",
+                    "id": "c1bc-4beb-bfa2-1e3a",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "61d3-beaf-1973-2f66",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 10}]
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": " 2 LMGs",
+                    "id": "508f-6310-052a-4820",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Forward Facing LMG",
+                        "id": "dcc3-41b9-16b8-ed6a",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "93c6-ff0e-87e7-c674",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "d397-4b59-4a9b-f49c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                          {"id": "deb2-37a3-1570-3767", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": " 2 Vickers",
+                    "id": "1a68-ce8d-5ba4-966e",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 10}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 0}],
+                    "entryLinks": [
+                      {
+                        "name": "Vicker K Gun",
+                        "id": "95c9-fc7f-ffc6-5baf",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2eec-f3de-63f2-352a",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "b799-2711-9009-f473", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                          {"id": "75b4-ff98-2b5e-fd00", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Forward",
+                "id": "1d4e-d671-60f5-3e39",
+                "defaultSelectionEntryId": "b888-dc67-f174-be8f",
+                "hidden": false,
+                "constraints": [
+                  {"id": "4917-8ef3-3619-0226", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "b8e2-e522-2335-22de", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Forward Facing LMG", "id": "b888-dc67-f174-be8f", "hidden": false, "import": true, "targetId": "93c6-ff0e-87e7-c674", "type": "selectionEntry"},
+                  {
+                    "name": "Forward-facing Vicker K Gun",
+                    "id": "4c3e-02fd-db64-eb33",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "3a82-e2e6-21c2-1847",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 5}]
+                  }
+                ]
+              },
+              {
+                "name": "Pintle",
+                "id": "fd4f-90fc-f877-126b",
+                "defaultSelectionEntryId": "2a65-23f3-5e34-64bb",
+                "hidden": false,
+                "constraints": [
+                  {"id": "8eb1-51a5-53f8-dd90", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "daa4-f931-b2b7-24c6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Pintle-Mounted LMG",
+                    "id": "2a65-23f3-5e34-64bb",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "aa48-418e-13ce-cb47",
+                    "type": "selectionEntry",
+                    "infoLinks": [{"name": "360° Arc", "id": "50cc-3bc7-ad49-a1c1", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "1 - 2 Vickers",
+                    "id": "ca91-5b56-4189-a612",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Pintle-Mounted Vicker K Gun",
+                        "id": "d449-edad-0081-cefe",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "9a6b-7cda-f809-6e4e",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "a2cb-9100-0eeb-46bd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "f546-2b21-bb09-71cf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                        ],
+                        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 5}],
+                        "infoLinks": [{"name": "360° Arc", "id": "7255-9190-7a9d-5e04", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -13610,6 +14090,15 @@
               {"affects": "7d03-bd00-3f70-aece", "field": "hidden", "type": "set", "value": true},
               {"affects": "8066-4eb9-90e7-203a", "field": "hidden", "type": "set", "value": true}
             ]
+          },
+          {
+            "name": "Frontal Armour",
+            "id": "692f-5759-0a2a-b449",
+            "hidden": false,
+            "import": true,
+            "targetId": "6da7-296a-0672-9e2f",
+            "type": "selectionEntry",
+            "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 10}]
           }
         ],
         "infoLinks": [{"name": "Recce", "id": "cbc0-fc81-57c0-b8fe", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}],
@@ -13626,6 +14115,106 @@
               {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
               {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "e872-f332-4d25-719d",
+            "hidden": false,
+            "selectionEntryGroups": [
+              {
+                "name": "Duel Forward Mount",
+                "id": "f5da-59d1-e6a2-c298",
+                "defaultSelectionEntryId": "ed06-bebe-69f7-7d54",
+                "hidden": false,
+                "constraints": [
+                  {"id": "7653-c185-fb51-8a84", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "0cc1-e517-b9cd-ec7a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "entryLinks": [{"name": "Forward Facing HMG", "id": "3c7e-4b37-39bb-a24a", "hidden": false, "import": true, "targetId": "61d3-beaf-1973-2f66", "type": "selectionEntry"}],
+                "selectionEntries": [
+                  {
+                    "name": " 2 Vickers",
+                    "id": "ed06-bebe-69f7-7d54",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 0}],
+                    "entryLinks": [
+                      {
+                        "name": "Vicker K Gun",
+                        "id": "b462-a0bd-b3a6-419a",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2eec-f3de-63f2-352a",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "21fe-7469-4b4d-f771", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                          {"id": "ef10-80b7-f2a8-f4ef", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Forward",
+                "id": "bf3e-f064-9248-57e9",
+                "defaultSelectionEntryId": "2e1b-9925-3d14-516f",
+                "hidden": false,
+                "constraints": [
+                  {"id": "dd7b-c1e4-12ca-c162", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "754d-b12a-2ca6-3118", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Forward-facing Vicker K Gun",
+                    "id": "2e1b-9925-3d14-516f",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "3a82-e2e6-21c2-1847",
+                    "type": "selectionEntry"
+                  }
+                ]
+              },
+              {
+                "name": "Pintle",
+                "id": "6d00-0ef7-bed0-64d1",
+                "defaultSelectionEntryId": "fcb3-52bd-7e33-8a72",
+                "hidden": false,
+                "constraints": [
+                  {"id": "8d8d-588b-c604-8987", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "fb2e-40b0-daee-0c4a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "1 - 2 Vickers",
+                    "id": "fcb3-52bd-7e33-8a72",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Pintle-Mounted Vicker K Gun",
+                        "id": "c3b9-5c9f-5827-bb3d",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "9a6b-7cda-f809-6e4e",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "f153-1d9c-88fc-08d3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "a31b-46b9-f45a-a9af", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                        ],
+                        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 5}],
+                        "infoLinks": [{"name": "360° Arc", "id": "8499-77f8-ada4-b7ab", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+                      }
+                    ]
+                  }
+                ]
+              }
             ]
           }
         ]
@@ -13656,6 +14245,21 @@
               {"affects": "7d03-bd00-3f70-aece", "field": "hidden", "type": "set", "value": true},
               {"affects": "8066-4eb9-90e7-203a", "field": "hidden", "type": "set", "value": true}
             ]
+          },
+          {
+            "name": "Pintle-Mounted Vicker K Gun",
+            "id": "d4df-dabe-c618-71fd",
+            "hidden": false,
+            "import": true,
+            "targetId": "9a6b-7cda-f809-6e4e",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "9e0d-f902-daa5-4c1d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "7691-b6a1-a391-b2ff", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+            ],
+            "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 10}],
+            "infoLinks": [{"name": "Front Arc", "id": "2872-9301-9ce3-0d9f", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"}],
+            "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "Front Arc"}]
           }
         ],
         "infoLinks": [{"name": "Recce", "id": "3e4d-ea25-d5bf-e903", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}],
@@ -13740,6 +14344,52 @@
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "80ae-98f9-750b-9735",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Pintle-Mounted LMG",
+                "id": "6675-6839-66fd-2278",
+                "hidden": false,
+                "import": true,
+                "targetId": "aa48-418e-13ce-cb47",
+                "type": "selectionEntry",
+                "constraints": [{"id": "a14f-c9d8-5a4b-4596", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 10}],
+                "infoLinks": [{"name": "Front Arc", "id": "9d69-e154-a8f2-6124", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "Front Arc"}]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Hull-mounted",
+                "id": "6e17-4850-b12e-7306",
+                "defaultSelectionEntryId": "457a-34cf-cd49-335a",
+                "hidden": false,
+                "constraints": [
+                  {"id": "dc79-3c1b-0965-6f48", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "8bcc-9e7f-7f6b-b985", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Forward Facing LMG", "id": "457a-34cf-cd49-335a", "hidden": false, "import": true, "targetId": "93c6-ff0e-87e7-c674", "type": "selectionEntry"},
+                  {
+                    "name": "Forward Facing Light AT Gun",
+                    "id": "5103-cc55-4d42-1970",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "b38f-788e-945d-7671",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 10}]
+                  }
+                ],
+                "modifiers": [{"affects": "entries.recursive", "field": "name", "join": " ", "type": "prepend", "value": "Hull-mounted"}]
+              }
+            ]
+          }
         ]
       },
       {
@@ -13822,6 +14472,44 @@
               }
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "0ed5-6858-9630-5f15",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Flamethrower",
+                "id": "1194-648e-8baa-309f",
+                "hidden": false,
+                "import": true,
+                "targetId": "9242-b494-6146-536d",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "df32-b6fa-4fbc-627e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "c3ae-bd07-261e-a316", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "modifiers": [
+                  {"affects": "profiles.Ranged Weapon", "field": "48fb-dbbf-ed34-5b90", "type": "set", "value": "6\""},
+                  {"affects": "rules", "field": "hidden", "type": "set", "value": true}
+                ]
+              },
+              {
+                "name": "Pintle-Mounted LMG",
+                "id": "de04-4d75-1bc9-8530",
+                "hidden": false,
+                "import": true,
+                "targetId": "aa48-418e-13ce-cb47",
+                "type": "selectionEntry",
+                "constraints": [{"id": "ab57-6145-9123-e135", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 10}],
+                "infoLinks": [{"name": "Front Arc", "id": "8fc3-bd25-ecda-21f1", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "Front Arc"}]
+              }
+            ],
+            "infoLinks": [{"name": "Flamethrower (Infantry)", "id": "387a-dbc9-f510-0dba", "hidden": false, "targetId": "d572-afe3-eff5-9b7f", "type": "rule"}]
+          }
         ]
       },
       {
@@ -13870,8 +14558,78 @@
               {"name": "Movement", "$text": "12\"", "typeId": "d6f8-34fd-5990-648b"},
               {"name": "Armour Value", "$text": "6+", "typeId": "7441-e195-03da-f372"},
               {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
-              {"name": "Transport", "$text": "3 men", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Transport", "$text": "3", "typeId": "724f-91db-8d2d-f080"},
               {"name": "Tow", "$text": "Light anti-tank Gun", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "f2f3-39ad-7426-b3d8",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "name": "Weapon Carrier",
+                "id": "40ff-fbae-b942-c0d2",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "45f0-635d-de60-8f19", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 17}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 0}],
+                "modifiers": [
+                  {"affects": "profiles.Unit (Vehicle)", "field": "724f-91db-8d2d-f080", "type": "set", "value": "0"},
+                  {"field": "category", "type": "set-primary", "value": "a827-3f5a-6588-bf47"},
+                  {"field": "category", "type": "remove", "value": "dcb5-75bb-240d-01db"}
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Recce",
+                    "id": "4619-7d35-c326-b06e",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "7076-cf30-4b7f-0e0a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 10}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 0}],
+                    "infoLinks": [{"name": "Recce", "id": "219c-1581-0f71-93b7", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Weapon",
+                    "id": "4fb4-ecd6-50bb-b394",
+                    "defaultSelectionEntryId": "e06f-0e16-223c-9073",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "10a1-3b94-0697-1721", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "067d-0ced-5c1b-0fd9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Pintle-Mounted MMG",
+                        "id": "e06f-0e16-223c-9073",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "31d0-6d61-4153-d342",
+                        "type": "selectionEntry",
+                        "infoLinks": [{"name": "360° Arc", "id": "a9c1-a6ea-79fc-c6bc", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+                      },
+                      {
+                        "name": "Pintle-Mounted HMG",
+                        "id": "2982-32d7-44a3-b5fb",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "c714-6d5a-0767-f78d",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 10}],
+                        "infoLinks": [{"name": "360° Arc", "id": "d189-328b-6271-fbdc", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+                      }
+                    ]
+                  }
+                ]
+              }
             ]
           }
         ]
@@ -13882,8 +14640,25 @@
         "hidden": false,
         "import": true,
         "type": "model",
+        "categoryLinks": [
+          {"name": "Transport", "id": "3d83-2b7b-d699-7dca", "hidden": false, "primary": true, "targetId": "dcb5-75bb-240d-01db"},
+          {"name": "Vehicles", "id": "770b-465f-b690-b3a1", "hidden": false, "primary": false, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Wheeled Vehicle", "id": "9932-6d8d-668f-adf6", "hidden": false, "primary": false, "targetId": "64fb-3b58-38d2-b495"},
+          {"name": "Armoured carrier", "id": "4cb9-2d3f-63aa-990c", "hidden": false, "primary": false, "targetId": "f5a1-0952-e19d-2a2d"},
+          {"name": "Bren Carrier", "id": "4dc1-a991-be36-02fa", "hidden": false, "primary": false, "targetId": "c2b7-3349-a80e-b4cf"}
+        ],
         "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
-        "entryLinks": [{"name": "Expirence", "id": "0ba2-6e9d-b218-e71d", "hidden": false, "import": true, "targetId": "2ba1-b6c8-a30e-89b0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "0ba2-6e9d-b218-e71d",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {
             "name": "Turn on the spot",
@@ -13974,6 +14749,39 @@
             "constraints": [{"id": "bb0b-85b7-2d15-9f8a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": -5}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 0}],
             "modifiers": [{"affects": "self.entries.recursive.profiles.Unit (Vehicle)", "field": "724f-91db-8d2d-f080", "scope": "parent", "type": "set", "value": "0"}]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Pintle",
+            "id": "147a-d1d6-b8d1-7074",
+            "defaultSelectionEntryId": "none",
+            "hidden": false,
+            "constraints": [{"id": "8acf-e744-9a17-22a8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "entryLinks": [
+              {
+                "name": "Pintle-Mounted LMG",
+                "id": "cc29-5738-9d30-e572",
+                "hidden": false,
+                "import": true,
+                "targetId": "aa48-418e-13ce-cb47",
+                "type": "selectionEntry",
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 15}],
+                "infoLinks": [{"name": "360° Arc", "id": "7af8-a784-1c4d-03fd", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+              },
+              {
+                "name": "Pintle-Mounted AT Rifle",
+                "id": "b92c-9430-3847-3e07",
+                "hidden": false,
+                "import": true,
+                "targetId": "d855-a3b8-9106-19d5",
+                "type": "selectionEntry",
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 25}],
+                "infoLinks": [{"name": "360° Arc", "id": "7655-7c4a-d26c-3513", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+              }
+            ]
           }
         ]
       },
@@ -14374,6 +15182,1759 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Pintle-Mounted Vicker K Gun",
+        "id": "9a6b-7cda-f809-6e4e",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Vicker K Gun",
+            "id": "2d60-1e99-4fbb-2656",
+            "hidden": false,
+            "import": true,
+            "targetId": "2eec-f3de-63f2-352a",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "d333-f833-9826-5b29", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "64f2-05b3-6631-8b6d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Pintle", "id": "69a9-4d03-ef4b-94e7", "hidden": false, "targetId": "a605-6e46-ceb6-c71f", "type": "rule"},
+          {"name": "Flak", "id": "5218-7999-f3d3-8e97", "hidden": false, "targetId": "9c73-bd8d-0be9-fd6f", "type": "rule"}
+        ],
+        "modifiers": [
+          {"affects": "self.entries.recursive", "field": "name", "type": "append", "value": "Pintle-Mounted"},
+          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "append", "value": "Pintle-Mounted"},
+          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "Flak, Pintle"}
+        ]
+      },
+      {
+        "name": "Forward-facing Vicker K Gun",
+        "id": "3a82-e2e6-21c2-1847",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Light Machine Gun (LMG)",
+            "id": "6ca6-382a-cc69-3463",
+            "hidden": false,
+            "import": true,
+            "targetId": "c23c-072f-ef90-8485",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "520a-2206-7800-9c73", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "9f3f-bec8-7725-7fb5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "modifiers": [
+          {"affects": "self.entries.recursive", "field": "name", "type": "set", "value": "Front-mounted Vickers K Gun"},
+          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "set", "value": "Front-mounted Vickers K Gun"},
+          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "1cc9-8c67-baf2-87e7", "type": "increment", "value": 1},
+          {
+            "affects": "self.entries.recursive.profiles.Ranged Weapon",
+            "arg": "Fixed",
+            "field": "facf-631c-0026-5956",
+            "join": ", ",
+            "type": "append",
+            "value": "Front Arc"
+          }
+        ]
+      },
+      {
+        "name": "3-Ton Trucks",
+        "id": "dcb3-4849-e1fa-2ace",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Transport", "id": "e6c3-4543-63d8-813d", "hidden": false, "primary": true, "targetId": "dcb5-75bb-240d-01db"},
+          {"name": "Vehicles", "id": "fc6e-7c82-8116-10b7", "hidden": false, "primary": false, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Wheeled Vehicle", "id": "fb6d-3117-d882-a6f3", "hidden": false, "primary": false, "targetId": "64fb-3b58-38d2-b495"},
+          {"name": "soft-skin", "id": "3eb7-b35a-ddc0-1b66", "hidden": false, "primary": false, "targetId": "5e17-930e-4c26-269d"},
+          {"name": "3-Ton Trucks", "id": "3afd-9d1f-4d5a-e8b4", "hidden": false, "primary": false, "targetId": "1697-05bb-b66f-edb9"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "3eed-8ff1-fe3b-0523",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Pintle-Mounted LMG",
+            "id": "327a-da7a-2750-cc23",
+            "hidden": false,
+            "import": true,
+            "targetId": "aa48-418e-13ce-cb47",
+            "type": "selectionEntry",
+            "constraints": [{"id": "8ec9-01ee-d931-d9f8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 15}],
+            "infoLinks": [{"name": "360° Arc", "id": "6133-7f81-99cc-db7b", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+            "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 22,
+            "conditions": [{"childId": "7d03-bd00-3f70-aece", "childName": "Inexpirence", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 27,
+            "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 32,
+            "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "3-Ton Trucks",
+            "id": "4f1e-9109-ee25-7197",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "12\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "6+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "12", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "Light Howitzer, light/medium AT Gun, Light/Heavy AA Gun", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Bedford QLT",
+            "id": "d3b2-c57a-f5fa-7b9e",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "1ac9-9c75-a5b4-c98f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 17}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 0}],
+            "modifiers": [{"affects": "profiles.Unit (Vehicle)", "field": "724f-91db-8d2d-f080", "type": "increment", "value": 17}]
+          }
+        ]
+      },
+      {
+        "name": "15CWT Trucks",
+        "id": "0b17-b46e-1846-754c",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Transport", "id": "512b-fa4d-458f-b63b", "hidden": false, "primary": true, "targetId": "dcb5-75bb-240d-01db"},
+          {"name": "Vehicles", "id": "b698-25e1-eb05-a255", "hidden": false, "primary": false, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Wheeled Vehicle", "id": "be54-bdaf-8c90-0a67", "hidden": false, "primary": false, "targetId": "64fb-3b58-38d2-b495"},
+          {"name": "soft-skin", "id": "b8bd-e3de-1f8e-3b1e", "hidden": false, "primary": false, "targetId": "5e17-930e-4c26-269d"},
+          {"name": "15CWT Trucks", "id": "b636-a322-5b77-8229", "hidden": false, "primary": false, "targetId": "bcf7-1aa4-60bc-bbe2"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "1c3d-b8bf-2576-e59c",
+            "hidden": false,
+            "import": true,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup",
+            "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 18,
+            "conditions": [
+              {
+                "childId": "7d03-bd00-3f70-aece",
+                "childName": "Inexpirence",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 23,
+            "conditions": [
+              {
+                "childId": "8066-4eb9-90e7-203a",
+                "childName": "Regular",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 28,
+            "conditions": [
+              {
+                "childId": "a930-4c61-71a3-c8f5",
+                "childName": "Veteran",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "15CWT Trucks",
+            "id": "2fae-35a7-e892-a4ed",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "12\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "6+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "8", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "Light Howitzer, light/medium AT Gun, light/heavy AA Gun", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Utility Car",
+        "id": "192f-4755-1b4b-f463",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Transport", "id": "a67a-242f-370f-ff93", "hidden": false, "primary": true, "targetId": "dcb5-75bb-240d-01db"},
+          {"name": "Vehicles", "id": "2390-95b4-59a7-8c2f", "hidden": false, "primary": false, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Wheeled Vehicle", "id": "5f20-61ef-4b9e-43c3", "hidden": false, "primary": false, "targetId": "64fb-3b58-38d2-b495"},
+          {"name": "soft-skin", "id": "0214-9167-ef45-42db", "hidden": false, "primary": false, "targetId": "5e17-930e-4c26-269d"},
+          {"name": "Utility Car", "id": "f300-c38e-de93-fd32", "hidden": false, "primary": false, "targetId": "4249-8d72-2de9-cee9"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [{"name": "Expirence", "id": "014f-8761-86cd-529d", "hidden": false, "import": true, "targetId": "2ba1-b6c8-a30e-89b0", "type": "selectionEntryGroup"}],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 14,
+            "conditions": [{"childId": "7d03-bd00-3f70-aece", "childName": "Inexpirence", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 18,
+            "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 22,
+            "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Utility Car",
+            "id": "8df0-a5f5-a383-8238",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "12\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "6+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "3", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Quad Tractors",
+        "id": "2c02-c132-89ea-e9ad",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Transport", "id": "f317-8450-0c89-5951", "hidden": false, "primary": true, "targetId": "dcb5-75bb-240d-01db"},
+          {"name": "Vehicles", "id": "d836-176f-bc2a-fe5b", "hidden": false, "primary": false, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Wheeled Vehicle", "id": "3141-4809-0346-110f", "hidden": false, "primary": false, "targetId": "64fb-3b58-38d2-b495"},
+          {"name": "soft-skin", "id": "6bf8-686d-d38a-b3e8", "hidden": false, "primary": false, "targetId": "5e17-930e-4c26-269d"},
+          {"name": "Quad Tractors", "id": "a3d1-75ad-8950-045f", "hidden": false, "primary": false, "targetId": "acab-650d-9167-782d"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "7a2c-9f0c-777d-c55b",
+            "hidden": false,
+            "import": true,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup",
+            "modifiers": [{"affects": "7d03-bd00-3f70-aece", "field": "hidden", "type": "set", "value": true}]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 15,
+            "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 18,
+            "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Quad Tractors",
+            "id": "3738-2e9f-955c-f983",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "12\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "6+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "Light/Medium Howitzer, Any AT/AA Gun", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "M5 Half-track",
+        "id": "5e60-1f8f-df66-3be0",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Transport", "id": "93c3-085d-58a7-f6ce", "hidden": false, "primary": true, "targetId": "dcb5-75bb-240d-01db"},
+          {"name": "Vehicles", "id": "4870-3f48-1b04-72e5", "hidden": false, "primary": false, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Half-tracked", "id": "0cb0-b213-143a-d078", "hidden": false, "primary": false, "targetId": "faa5-8735-0c7d-2c9b"},
+          {"name": "Armoured carrier", "id": "1719-45ca-3bd5-bdae", "hidden": false, "primary": false, "targetId": "f5a1-0952-e19d-2a2d"},
+          {"name": "M5 Hald-track", "id": "c8e5-7885-0332-ac75", "hidden": false, "primary": false, "targetId": "e943-c2e5-b983-d169"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "d8b6-0955-30d9-5cad",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [{"name": "Open Topped", "id": "6415-d8d7-a4d4-78cf", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 62,
+            "conditions": [
+              {
+                "childId": "7d03-bd00-3f70-aece",
+                "childName": "Inexpirence",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 77,
+            "conditions": [
+              {
+                "childId": "8066-4eb9-90e7-203a",
+                "childName": "Regular",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 92,
+            "conditions": [
+              {
+                "childId": "a930-4c61-71a3-c8f5",
+                "childName": "Veteran",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "M5 Hald-track",
+            "id": "6456-1c2f-d224-daaf",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "9\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "7+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "12", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "Light/Medium/Heavy AT Gun, L/H AA Gun, L/M Howitzer", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "11fe-5090-bfef-9ae1",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Pintle-Mounted HMG",
+                "id": "4bd4-b169-8c5e-9eb8",
+                "hidden": false,
+                "import": true,
+                "targetId": "c714-6d5a-0767-f78d",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "58df-5ebb-2240-2855", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "d113-9ea7-9047-4271", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "infoLinks": [{"name": "360° Arc", "id": "bd83-97fd-34b0-31ac", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Side MMG's",
+                "id": "b3d1-f6d8-17dd-5944",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "entryLinks": [
+                  {
+                    "name": "Pintle-Mounted MMG",
+                    "id": "2d3c-04ed-a063-e761",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "31d0-6d61-4153-d342",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "5709-a263-05da-51d4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": false, "type": "max", "value": 1}],
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 15}],
+                    "infoLinks": [
+                      {"name": "Front Arc", "id": "f770-8424-97ad-ba9e", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"},
+                      {"name": "Rear Arc", "id": "8566-d2eb-47d2-f139", "hidden": false, "targetId": "5ef2-cf41-e953-3052", "type": "rule"},
+                      {"name": "Left Arc", "id": "69b7-5a43-74eb-18ae", "hidden": false, "targetId": "7cff-3595-a759-21e1", "type": "rule"}
+                    ],
+                    "modifiers": [
+                      {
+                        "affects": "self.entries.recursive.profiles.Ranged Weapon",
+                        "field": "facf-631c-0026-5956",
+                        "join": ", ",
+                        "type": "append",
+                        "value": "Front Arc, Left Arc, Rear Arc"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Pintle-Mounted MMG",
+                    "id": "38f9-ec15-2b27-a463",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "31d0-6d61-4153-d342",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "9add-9559-c76e-86a2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": false, "type": "max", "value": 1}],
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 15}],
+                    "infoLinks": [
+                      {"name": "Front Arc", "id": "3090-76e0-446f-a31d", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"},
+                      {"name": "Rear Arc", "id": "7e2c-cec0-8f22-e7a4", "hidden": false, "targetId": "5ef2-cf41-e953-3052", "type": "rule"},
+                      {"name": "Right Arc", "id": "f47b-bd52-5841-b380", "hidden": false, "targetId": "9624-5275-579e-5fd6", "type": "rule"}
+                    ],
+                    "modifiers": [
+                      {
+                        "affects": "self.entries.recursive.profiles.Ranged Weapon",
+                        "field": "facf-631c-0026-5956",
+                        "join": ", ",
+                        "type": "append",
+                        "value": "Front Arc, Right Arc, Rear Arc"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "M3 White Scout Car",
+        "id": "e730-0405-62d6-2ba6",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Transport", "id": "cf83-a8cc-60ad-731f", "hidden": false, "primary": true, "targetId": "dcb5-75bb-240d-01db"},
+          {"name": "Vehicles", "id": "a3e5-235b-5d00-bc39", "hidden": false, "primary": false, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Wheeled Vehicle", "id": "67b8-0727-0187-3d1a", "hidden": false, "primary": false, "targetId": "64fb-3b58-38d2-b495"},
+          {"name": "Armoured carrier", "id": "f768-f41a-e5a8-1858", "hidden": false, "primary": false, "targetId": "f5a1-0952-e19d-2a2d"},
+          {"name": "M3 White Scout Car", "id": "8776-33b8-5872-0580", "hidden": false, "primary": false, "targetId": "ab28-ed95-bf9f-8ce1"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [{"name": "Expirence", "id": "70f1-216c-fa81-3e39", "hidden": false, "import": true, "targetId": "2ba1-b6c8-a30e-89b0", "type": "selectionEntryGroup"}],
+        "infoLinks": [{"name": "Open Topped", "id": "283d-5bcb-303e-dd0c", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 54,
+            "conditions": [
+              {
+                "childId": "7d03-bd00-3f70-aece",
+                "childName": "Inexpirence",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 68,
+            "conditions": [
+              {
+                "childId": "a930-4c61-71a3-c8f5",
+                "childName": "Veteran",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 82,
+            "conditions": [
+              {
+                "childId": "a930-4c61-71a3-c8f5",
+                "childName": "Veteran",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "M3 White Scout Car",
+            "id": "6859-1a27-49bc-39bc",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "12\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "7+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "8", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "Light/Medium AT Gun, light Howitzer, Light AA Gun", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "7952-c231-87a0-544c",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Pintle-Mounted HMG",
+                "id": "fcc5-e95e-c228-c46c",
+                "hidden": false,
+                "import": true,
+                "targetId": "c714-6d5a-0767-f78d",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "453a-8332-6485-9c46", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "af9a-832b-9fd7-af79", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "infoLinks": [{"name": "360° Arc", "id": "75f9-9d2c-3dea-e310", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Side MMG's",
+                "id": "dcfe-2924-6d7f-c603",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "entryLinks": [
+                  {
+                    "name": "Pintle-Mounted MMG",
+                    "id": "91e4-997b-d4fe-6e87",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "31d0-6d61-4153-d342",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "40d4-e6e8-20e8-e727", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": false, "type": "max", "value": 1}],
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 15}],
+                    "infoLinks": [
+                      {"name": "Front Arc", "id": "bd75-fa79-8e4c-3e68", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"},
+                      {"name": "Rear Arc", "id": "717d-726f-6e36-d98c", "hidden": false, "targetId": "5ef2-cf41-e953-3052", "type": "rule"},
+                      {"name": "Left Arc", "id": "dc2d-336a-2882-eb26", "hidden": false, "targetId": "7cff-3595-a759-21e1", "type": "rule"}
+                    ],
+                    "modifiers": [
+                      {
+                        "affects": "self.entries.recursive.profiles.Ranged Weapon",
+                        "field": "facf-631c-0026-5956",
+                        "join": ", ",
+                        "type": "append",
+                        "value": "Front Arc, Left Arc, Rear Arc"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Pintle-Mounted MMG",
+                    "id": "2290-dd24-48b2-6f78",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "31d0-6d61-4153-d342",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "26f7-b210-b4bf-0a89", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": false, "type": "max", "value": 1}],
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 15}],
+                    "infoLinks": [
+                      {"name": "Front Arc", "id": "c966-ebf4-948e-490c", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"},
+                      {"name": "Rear Arc", "id": "87d6-e324-65dc-e777", "hidden": false, "targetId": "5ef2-cf41-e953-3052", "type": "rule"},
+                      {"name": "Right Arc", "id": "3200-15b3-7bbf-1686", "hidden": false, "targetId": "9624-5275-579e-5fd6", "type": "rule"}
+                    ],
+                    "modifiers": [
+                      {
+                        "affects": "self.entries.recursive.profiles.Ranged Weapon",
+                        "field": "facf-631c-0026-5956",
+                        "join": ", ",
+                        "type": "append",
+                        "value": "Front Arc, Right Arc, Rear Arc"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Stuart Kangroo",
+        "id": "8626-c221-88a5-ca16",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Transport", "id": "019d-ea3f-ddb6-54cb", "hidden": false, "primary": true, "targetId": "dcb5-75bb-240d-01db"},
+          {"name": "Vehicles", "id": "be6b-cc89-ebc8-dd2b", "hidden": false, "primary": false, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Wheeled Vehicle", "id": "910d-1042-d4df-7bfc", "hidden": false, "primary": false, "targetId": "64fb-3b58-38d2-b495"},
+          {"name": "Armoured carrier", "id": "4df4-37d8-4a7f-408e", "hidden": false, "primary": false, "targetId": "f5a1-0952-e19d-2a2d"},
+          {"name": "Stuart Kangroo", "id": "0ab8-ce56-aeec-4042", "hidden": false, "primary": false, "targetId": "670b-dc1c-4435-47b3"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [{"name": "Expirence", "id": "c065-034d-24bf-4b8f", "hidden": false, "import": true, "targetId": "2ba1-b6c8-a30e-89b0", "type": "selectionEntryGroup"}],
+        "infoLinks": [{"name": "Open Topped", "id": "6899-e7dc-c1ba-c48e", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 31,
+            "conditions": [{"childId": "7d03-bd00-3f70-aece", "childName": "Inexpirence", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 39,
+            "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 47,
+            "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Stuart Kangroo",
+            "id": "1df9-27f0-b486-4d95",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "12\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "7+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "4", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "Light/Medium AT Gun, light Howitzer, Light AA Gun", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "b608-dd6b-b50b-0419",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Forward Facing LMG",
+                "id": "1b13-a0c9-71e4-d1d5",
+                "hidden": false,
+                "import": true,
+                "targetId": "93c6-ff0e-87e7-c674",
+                "type": "selectionEntry",
+                "constraints": [{"id": "eb1d-3f18-a2ca-dcb9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 5}]
+              },
+              {
+                "name": "Pintle-Mounted HMG",
+                "id": "e3c6-c1fe-60d3-6b0a",
+                "hidden": false,
+                "import": true,
+                "targetId": "c714-6d5a-0767-f78d",
+                "type": "selectionEntry",
+                "constraints": [{"id": "46f8-9fbb-7120-83c3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 30}],
+                "infoLinks": [{"name": "360° Arc", "id": "9b56-7912-3714-a6e8", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Priest Kangroo",
+        "id": "dac8-d328-a9af-9688",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Transport", "id": "d02c-4adf-02bc-ec59", "hidden": false, "primary": true, "targetId": "dcb5-75bb-240d-01db"},
+          {"name": "Vehicles", "id": "17a6-d25c-3a7f-202f", "hidden": false, "primary": false, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Priest Kangroo", "id": "e648-8cb5-fb3c-3892", "hidden": false, "primary": false, "targetId": "2703-072a-53a8-e074"},
+          {"name": "Light Tank", "id": "484c-2bc8-ab53-1e8c", "hidden": false, "primary": false, "targetId": "422c-f7f9-65a3-412d"},
+          {"name": "Track Vehicle", "id": "0456-1416-3ef9-c7fc", "hidden": false, "primary": false, "targetId": "20b9-afcb-dc06-90bd"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [{"name": "Expirence", "id": "6958-07f1-bf50-c97f", "hidden": false, "import": true, "targetId": "2ba1-b6c8-a30e-89b0", "type": "selectionEntryGroup"}],
+        "infoLinks": [{"name": "Open Topped", "id": "05b6-2848-fc62-14b4", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 53,
+            "conditions": [{"childId": "7d03-bd00-3f70-aece", "childName": "Inexpirence", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 66,
+            "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 79,
+            "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Priest Kangroo",
+            "id": "5229-168c-fca7-336a",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "9\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "8+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "11", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "Light/Medium/Heavy AT Gun, Light/Medium Howitzer, Light/Heavy AA Gun", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "ff11-ed63-3194-f895",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Forward Facing LMG",
+                "id": "0301-3282-63a2-e011",
+                "hidden": false,
+                "import": true,
+                "targetId": "93c6-ff0e-87e7-c674",
+                "type": "selectionEntry",
+                "constraints": [{"id": "bf8d-972e-f30c-912c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 5}]
+              },
+              {
+                "name": "Pintle-Mounted HMG",
+                "id": "d6b6-97f9-304e-ac87",
+                "hidden": false,
+                "import": true,
+                "targetId": "c714-6d5a-0767-f78d",
+                "type": "selectionEntry",
+                "constraints": [{"id": "227a-4b5a-c818-3a5b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 30}],
+                "infoLinks": [{"name": "360° Arc", "id": "a6d7-bbbd-43a2-e0cf", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sherman and Ram Kangaroom",
+        "id": "8448-c5a2-2fb2-9fdb",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Transport", "id": "bbe6-1a90-586b-0ead", "hidden": false, "primary": true, "targetId": "dcb5-75bb-240d-01db"},
+          {"name": "Vehicles", "id": "56a5-32a9-9ee8-6a69", "hidden": false, "primary": false, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Medium Tank", "id": "bfa8-e773-61af-cec3", "hidden": false, "primary": false, "targetId": "6aaf-3503-eafe-ea2e"},
+          {"name": "Track Vehicle", "id": "f56a-e374-0315-7eae", "hidden": false, "primary": false, "targetId": "20b9-afcb-dc06-90bd"},
+          {"name": "Sherman and Ram Kangaroom", "id": "e006-2d2a-491a-51ec", "hidden": false, "primary": false, "targetId": "16ed-6956-1e9d-cb00"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "b6b5-16b3-186d-21e7",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [{"name": "Open Topped", "id": "00a7-11e8-f5ea-29d2", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 85,
+            "conditions": [{"childId": "7d03-bd00-3f70-aece", "childName": "Inexpirence", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 106,
+            "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 127,
+            "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Sherman and Ram Kangaroom",
+            "id": "e76d-5b46-eca3-2495",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "9\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "9+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "11", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "L/M/H AT GUN, L/M Howitzer, L/H AA Gun", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "176a-e54e-b463-6947",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Forward Facing LMG",
+                "id": "95ad-8cfb-846c-e310",
+                "hidden": false,
+                "import": true,
+                "targetId": "93c6-ff0e-87e7-c674",
+                "type": "selectionEntry",
+                "constraints": [{"id": "034d-a5bc-314f-6875", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 5}]
+              },
+              {
+                "name": "Pintle-Mounted HMG",
+                "id": "b211-3d03-aaa3-19a8",
+                "hidden": false,
+                "import": true,
+                "targetId": "c714-6d5a-0767-f78d",
+                "type": "selectionEntry",
+                "constraints": [{"id": "1a4f-417e-cfd6-a77f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 30}],
+                "infoLinks": [{"name": "360° Arc", "id": "7ae6-f138-a975-514a", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Matador Artillery Tractor",
+        "id": "45ec-81bd-1243-13ad",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Transport", "id": "a91c-4f26-6e6b-3f2b", "hidden": false, "primary": true, "targetId": "dcb5-75bb-240d-01db"},
+          {"name": "Vehicles", "id": "9a13-c50a-70ee-4bf0", "hidden": false, "primary": false, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "soft-skin", "id": "f8ca-083e-bd8b-b088", "hidden": false, "primary": false, "targetId": "5e17-930e-4c26-269d"},
+          {"name": "Wheeled Vehicle", "id": "7c86-0a61-fae7-8d94", "hidden": false, "primary": false, "targetId": "64fb-3b58-38d2-b495"},
+          {"name": "Matador Artillery Tractor", "id": "2aa5-d411-c695-f721", "hidden": false, "primary": false, "targetId": "1a0b-fb9f-1865-00e8"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "78c7-b110-c485-ec43",
+            "hidden": false,
+            "import": true,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup",
+            "modifiers": [{"affects": "7d03-bd00-3f70-aece", "field": "hidden", "type": "set", "value": true}]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 15,
+            "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 18,
+            "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Matador Artillery Tractor",
+            "id": "341c-4d95-b2ba-7430",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "12\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "6+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "Any AT/AA Gun, L/M Howitzer Gun", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scammell Pioneer Tractor",
+        "id": "f65f-7915-56d3-21d2",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Transport", "id": "69c3-4621-0d20-2e84", "hidden": false, "primary": true, "targetId": "dcb5-75bb-240d-01db"},
+          {"name": "Vehicles", "id": "a648-5886-8d8f-65b7", "hidden": false, "primary": false, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Wheeled Vehicle", "id": "b78a-f28d-5f83-ee0a", "hidden": false, "primary": false, "targetId": "64fb-3b58-38d2-b495"},
+          {"name": "soft-skin", "id": "f788-49dd-712c-defc", "hidden": false, "primary": false, "targetId": "5e17-930e-4c26-269d"},
+          {"name": "Scammell Pioneer Tractor", "id": "e111-0c4a-35da-cd2b", "hidden": false, "primary": false, "targetId": "6124-40bd-260c-49d1"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "388f-c249-ce9d-26f7",
+            "hidden": false,
+            "import": true,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup",
+            "modifiers": [{"affects": "7d03-bd00-3f70-aece", "field": "hidden", "type": "set", "value": true}]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 15,
+            "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 18,
+            "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Scammell Pioneer Tractor",
+            "id": "9f4a-6ff7-257b-dc53",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "12\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "6+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "Any AT/AA/Howitzer", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "LVT 4 Buffalo",
+        "id": "0465-0896-b1f2-7813",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Transport", "id": "cb04-bb54-e7ba-d9e2", "hidden": false, "primary": true, "targetId": "dcb5-75bb-240d-01db"},
+          {"name": "Vehicles", "id": "9049-fbdd-c3e2-f4cd", "hidden": false, "primary": false, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Wheeled Vehicle", "id": "c78e-2e1a-93ce-8fe0", "hidden": false, "primary": false, "targetId": "64fb-3b58-38d2-b495"},
+          {"name": "Armoured carrier", "id": "a6c9-2751-4801-b452", "hidden": false, "primary": false, "targetId": "f5a1-0952-e19d-2a2d"},
+          {"name": "LVT 4 Buffalo", "id": "1ecb-5d3c-a896-88ec", "hidden": false, "primary": false, "targetId": "e485-c5dc-5985-7b32"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [{"name": "Expirence", "id": "4276-b78b-a2f2-f5c0", "hidden": false, "import": true, "targetId": "2ba1-b6c8-a30e-89b0", "type": "selectionEntryGroup"}],
+        "infoLinks": [
+          {"name": "Amphibious", "id": "8fc2-ab54-e4e7-9d08", "hidden": false, "targetId": "b985-2a83-d396-67ff", "type": "rule"},
+          {"name": "Open Topped", "id": "31c1-10d1-c27f-d75a", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 75,
+            "conditions": [
+              {
+                "childId": "7d03-bd00-3f70-aece",
+                "childName": "Inexpirence",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 94,
+            "conditions": [
+              {
+                "childId": "a930-4c61-71a3-c8f5",
+                "childName": "Veteran",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 113,
+            "conditions": [
+              {
+                "childId": "a930-4c61-71a3-c8f5",
+                "childName": "Veteran",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "LVT 4 Buffalo",
+            "id": "a8a6-934c-7b98-1b7f",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "12\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "7+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "24", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "1cde-a244-ce47-abf4",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Forward Facing MMG",
+                "id": "a689-3d4e-2b6f-3117",
+                "hidden": false,
+                "import": true,
+                "targetId": "aa41-e0a6-1f05-0445",
+                "type": "selectionEntry",
+                "constraints": [{"id": "f3c7-0ec6-1135-d8c1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 10}]
+              },
+              {
+                "name": "Pintle-Mounted Light Automatic Cannon",
+                "id": "7d71-671c-82e3-df85",
+                "hidden": false,
+                "import": true,
+                "targetId": "2c00-5533-0cf2-2c68",
+                "type": "selectionEntry",
+                "constraints": [{"id": "85e5-1a5a-6649-fd23", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 35}],
+                "infoLinks": [{"name": "360° Arc", "id": "3582-66c1-906b-b3bc", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Pintle",
+                "id": "c501-053e-991f-e1c8",
+                "defaultSelectionEntryId": "edd3-747a-b591-be84",
+                "hidden": false,
+                "constraints": [
+                  {"id": "b130-0fa5-ee45-7bb8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "904e-2042-5367-a024", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "2 MMGS",
+                    "id": "edd3-747a-b591-be84",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Pintle-Mounted MMG",
+                        "id": "2a64-907a-f112-f0c7",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "31d0-6d61-4153-d342",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "3a98-31cc-a1a6-1817", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                          {"id": "cc51-ccce-cdce-e147", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                        ],
+                        "infoLinks": [{"name": "360° Arc", "id": "2380-681c-b501-fc3e", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "2 HMGS",
+                    "id": "fb52-e965-ed6c-2c3a",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 20}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 0}],
+                    "entryLinks": [
+                      {
+                        "name": "Pintle-Mounted HMG",
+                        "id": "4dae-303f-b142-1dab",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "c714-6d5a-0767-f78d",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "a5dd-1bad-610a-18e6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                          {"id": "5ce6-c339-9f29-00a1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                        ],
+                        "infoLinks": [{"name": "360° Arc", "id": "c7b0-7c4a-b6bc-6492", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                        "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Terrapin Amphibious Truck",
+        "id": "599d-7bcd-fa15-c911",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Transport", "id": "ff2e-0e3f-3f37-6cfe", "hidden": false, "primary": true, "targetId": "dcb5-75bb-240d-01db"},
+          {"name": "Vehicles", "id": "d2a4-44d1-57d3-2625", "hidden": false, "primary": false, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Track Vehicle", "id": "064d-29be-ec15-2326", "hidden": false, "primary": false, "targetId": "20b9-afcb-dc06-90bd"},
+          {"name": "soft-skin", "id": "3393-e085-3a62-fdf3", "hidden": false, "primary": false, "targetId": "5e17-930e-4c26-269d"},
+          {"name": "Terrapin Amphibious Truck", "id": "731f-6c6a-1cf7-8959", "hidden": false, "primary": false, "targetId": "04a7-161b-fb35-f037"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [{"name": "Expirence", "id": "c341-5dfb-12b5-50db", "hidden": false, "import": true, "targetId": "2ba1-b6c8-a30e-89b0", "type": "selectionEntryGroup"}],
+        "infoLinks": [{"name": "Amphibious", "id": "99f6-f2a5-5deb-2c2c", "hidden": false, "targetId": "b985-2a83-d396-67ff", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 27,
+            "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 22,
+            "conditions": [{"childId": "7d03-bd00-3f70-aece", "childName": "Inexpirence", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 32,
+            "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Terrapin Amphibious Truck",
+            "id": "05ea-23f5-35dd-0f58",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "9\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "6+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "12", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "L/M AT Gun, L/M Howitzer, L AA Gun", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mule Team",
+        "id": "dae9-e4e6-0465-7c94",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Transport", "id": "210f-3def-5141-02f1", "hidden": false, "primary": true, "targetId": "dcb5-75bb-240d-01db"},
+          {"name": "Vehicles", "id": "7deb-5b8e-aa2f-8845", "hidden": false, "primary": false, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Track Vehicle", "id": "f4b8-da5f-4bea-6b49", "hidden": false, "primary": false, "targetId": "20b9-afcb-dc06-90bd"},
+          {"name": "Literally-soft Skin", "id": "2966-2d59-7052-e90a", "hidden": false, "primary": false, "targetId": "c726-69bc-aa50-4d99"},
+          {"name": "Mule Team", "id": "8cf8-7314-a53c-5fc4", "hidden": false, "primary": false, "targetId": "d6e7-5a3a-4ffb-a319"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [{"name": "Expirence", "id": "131d-e463-1d1e-166a", "hidden": false, "import": true, "targetId": "2ba1-b6c8-a30e-89b0", "type": "selectionEntryGroup"}],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 6,
+            "conditions": [{"childId": "7d03-bd00-3f70-aece", "childName": "Inexpirence", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 8,
+            "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 10,
+            "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Mule Team",
+            "id": "ce1c-e2d2-cac2-55b6",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "9\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "3+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "L AT Gun, L Howitzer, L AA Gun", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          },
+          {
+            "name": "Stubborn",
+            "id": "d91d-9c1b-923f-1c8d",
+            "hidden": false,
+            "typeId": "2133-190a-94b8-c4f5",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When you roll 2 of the same number for a **order test** that are not 1s this gains the **Down Order** and 1 **pin**",
+                "typeId": "855b-a61a-569c-a804"
+              }
+            ]
+          },
+          {
+            "name": "Gun Assambly",
+            "id": "95b4-dd68-6177-12d8",
+            "hidden": false,
+            "typeId": "2133-190a-94b8-c4f5",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When a weapon **detaches** it gains 1 **pin**. When a weapon **attaches** this gains 1 **pin**.",
+                "typeId": "855b-a61a-569c-a804"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dorchester Command Truck",
+        "id": "59a6-d173-24c9-01b1",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Transport", "id": "a29d-38eb-e0f1-e133", "hidden": false, "primary": true, "targetId": "dcb5-75bb-240d-01db"},
+          {"name": "Command Vehicle", "id": "0405-9e7d-8f3f-d27b", "hidden": false, "primary": false, "targetId": "3a73-eadc-f42e-fe2c"},
+          {"name": "Wheeled Vehicle", "id": "7de1-2631-b6fe-0c64", "hidden": false, "primary": false, "targetId": "64fb-3b58-38d2-b495"},
+          {"name": "Armoured carrier", "id": "8693-a74c-87ab-42ad", "hidden": false, "primary": false, "targetId": "f5a1-0952-e19d-2a2d"},
+          {"name": "Dorchester Command Truck", "id": "dc2b-3570-3718-2108", "hidden": false, "primary": false, "targetId": "7809-0fb2-3ac2-adde"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "a2d8-4997-7c42-a03f",
+            "hidden": false,
+            "import": true,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup",
+            "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "3a73-eadc-f42e-fe2c",
+            "conditions": [
+              {
+                "childId": "8241-3c0a-694a-d525",
+                "childName": "Armoured Platoon",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 52,
+            "conditions": [
+              {
+                "childId": "7d03-bd00-3f70-aece",
+                "childName": "Inexpirence",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 65,
+            "conditions": [
+              {
+                "childId": "8066-4eb9-90e7-203a",
+                "childName": "Regular",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 78,
+            "conditions": [
+              {
+                "childId": "a930-4c61-71a3-c8f5",
+                "childName": "Veteran",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Dorchester Command Truck",
+            "id": "a3fd-589b-41d7-5496",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "12\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "7+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "10", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "L Howitzer, L/M AT Gun, L AA Gun", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Landing Craft, Assault",
+        "id": "104e-0c9e-a003-839a",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Transport", "id": "6ed8-8187-f9f2-bcfe", "hidden": false, "primary": true, "targetId": "dcb5-75bb-240d-01db"},
+          {"name": "Vehicles", "id": "6b39-06e3-71b5-781a", "hidden": false, "primary": false, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Track Vehicle", "id": "1454-21b2-ec42-4617", "hidden": false, "primary": false, "targetId": "20b9-afcb-dc06-90bd"},
+          {"name": "soft-skin", "id": "f5a4-ae8f-181f-4ecc", "hidden": false, "primary": false, "targetId": "5e17-930e-4c26-269d"},
+          {"name": "Landing Craft, Assault", "id": "fe31-a97d-5755-4372", "hidden": false, "primary": false, "targetId": "695b-33d4-20b8-244b"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [{"name": "Expirence", "id": "7861-2c38-6475-0c29", "hidden": false, "import": true, "targetId": "2ba1-b6c8-a30e-89b0", "type": "selectionEntryGroup"}],
+        "infoLinks": [
+          {"name": "Slow", "id": "7609-aafb-cfdb-e50e", "hidden": false, "targetId": "6383-df3d-fef2-e594", "type": "rule"},
+          {"name": "Landing Craft", "id": "ce76-c506-366a-b6b9", "hidden": false, "targetId": "8a85-9521-a4f2-9faf", "type": "rule"},
+          {"name": "Waterborne", "id": "d990-2de9-69d8-d579", "hidden": false, "targetId": "0cc3-4f47-dcb0-a044", "type": "profile"}
+        ],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 18,
+            "conditions": [
+              {
+                "childId": "7d03-bd00-3f70-aece",
+                "childName": "Inexpirence",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 23,
+            "conditions": [
+              {
+                "childId": "8066-4eb9-90e7-203a",
+                "childName": "Regular",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 28,
+            "conditions": [
+              {
+                "childId": "a930-4c61-71a3-c8f5",
+                "childName": "Veteran",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Landing Craft, Assault",
+            "id": "90bb-681f-3d42-d46e",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "9\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "6+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "36/ 1 Jeep + 16", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "1914-70bb-730f-5faf",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Light Mortar",
+                "id": "8507-c084-3668-f942",
+                "hidden": false,
+                "import": true,
+                "targetId": "6389-a018-c4e4-dd7c",
+                "type": "selectionEntry",
+                "constraints": [{"id": "fb24-0c3a-9329-6f14", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 20}]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "LMGs",
+                "id": "e5af-e27b-e96c-5b13",
+                "hidden": false,
+                "constraints": [{"id": "c768-443e-bc1d-b7bd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                "entryLinks": [
+                  {
+                    "name": "Forward Facing LMG",
+                    "id": "03b3-c76c-f358-343e",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "93c6-ff0e-87e7-c674",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 5}]
+                  },
+                  {
+                    "name": "Pintle-Mounted LMG",
+                    "id": "8472-e5ab-3b1d-ec52",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "aa48-418e-13ce-cb47",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 10}],
+                    "infoLinks": [{"name": "Front Arc", "id": "3e52-832a-c7b2-09da", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"}],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "Front Arc"}]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Landing Craft, Mechanised",
+        "id": "461e-93f7-1644-3329",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Transport", "id": "5268-c565-c082-4cc8", "hidden": false, "primary": true, "targetId": "dcb5-75bb-240d-01db"},
+          {"name": "Vehicles", "id": "c17c-c514-c0a7-f01f", "hidden": false, "primary": false, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Track Vehicle", "id": "9c3a-9511-fd4e-5c15", "hidden": false, "primary": false, "targetId": "20b9-afcb-dc06-90bd"},
+          {"name": "Armoured carrier", "id": "5999-a787-c7a7-70e9", "hidden": false, "primary": false, "targetId": "f5a1-0952-e19d-2a2d"},
+          {"name": "Landing Craft, Mechanised", "id": "73ff-0438-bb41-c949", "hidden": false, "primary": false, "targetId": "d385-490d-d4cc-0412"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [{"name": "Expirence", "id": "4a05-8757-5a06-500e", "hidden": false, "import": true, "targetId": "2ba1-b6c8-a30e-89b0", "type": "selectionEntryGroup"}],
+        "infoLinks": [
+          {"name": "Waterborne", "id": "befe-57ab-e073-59a6", "hidden": false, "targetId": "0cc3-4f47-dcb0-a044", "type": "profile"},
+          {"name": "Landing Craft", "id": "bc2d-29a9-459c-31d0", "hidden": false, "targetId": "8a85-9521-a4f2-9faf", "type": "rule"},
+          {"name": "Slow", "id": "75bd-a151-7942-5ff1", "hidden": false, "targetId": "6383-df3d-fef2-e594", "type": "rule"},
+          {"name": "Open Topped", "id": "40ee-01ce-eeb8-f3ef", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 58,
+            "conditions": [
+              {
+                "childId": "7d03-bd00-3f70-aece",
+                "childName": "Inexpirence",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 73,
+            "conditions": [
+              {
+                "childId": "8066-4eb9-90e7-203a",
+                "childName": "Regular",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "cf06-9113-0bb3-480a",
+            "type": "set",
+            "value": 88,
+            "conditions": [
+              {
+                "childId": "a930-4c61-71a3-c8f5",
+                "childName": "Veteran",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Landing Craft, Mechanised",
+            "id": "4c5b-d597-d756-8a0b",
+            "hidden": false,
+            "typeId": "ce5e-65f8-5308-4210",
+            "typeName": "Unit (Vehicle)",
+            "characteristics": [
+              {"name": "Movement", "$text": "9\"", "typeId": "d6f8-34fd-5990-648b"},
+              {"name": "Armour Value", "$text": "7+", "typeId": "7441-e195-03da-f372"},
+              {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
+              {"name": "Transport", "$text": "100 men/ 2 **soft-skin vehicles**/ 1 non-**soft skin vehicle** with a DV less then 9+", "typeId": "724f-91db-8d2d-f080"},
+              {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Field Ambulance",
+        "id": "186a-05f2-eabc-fbc4",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Transport", "id": "a56d-b9e3-e48e-fb44", "hidden": false, "primary": true, "targetId": "dcb5-75bb-240d-01db"},
+          {"name": "Vehicles", "id": "03f7-77be-0bde-b354", "hidden": false, "primary": false, "targetId": "a827-3f5a-6588-bf47"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}]
+      },
+      {
+        "name": "Armoured Field Ambulance",
+        "id": "d634-39a1-7827-2dfe",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Transport", "id": "0aaa-0abe-b289-fdc2", "hidden": false, "primary": true, "targetId": "dcb5-75bb-240d-01db"},
+          {"name": "Vehicles", "id": "6512-11da-7036-add7", "hidden": false, "primary": false, "targetId": "a827-3f5a-6588-bf47"}
+        ],
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}]
       }
     ],
     "sharedSelectionEntryGroups": [
