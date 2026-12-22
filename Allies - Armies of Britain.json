@@ -6652,20 +6652,22 @@
             "modifiers": [{"affects": "16b6-65ae-2f99-83c4", "field": "hidden", "type": "set", "value": true}]
           },
           {
-            "name": "Pintle-Mounted Light Automatic Cannon",
+            "name": "Turret Light Automatic Cannon",
             "id": "2c11-c109-0f80-9357",
             "hidden": false,
             "import": true,
-            "targetId": "2c00-5533-0cf2-2c68",
+            "targetId": "f88a-3599-06f7-4775",
             "type": "selectionEntry",
             "constraints": [
               {"id": "c3c9-2409-13eb-209e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "2cab-22ea-28f0-d0cb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 4}
             ],
             "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 30}],
+            "infoLinks": [{"name": "Flak", "id": "ba72-327b-365e-d05f", "hidden": false, "targetId": "9c73-bd8d-0be9-fd6f", "type": "rule"}],
             "modifiers": [
-              {"affects": "self.entries.recursive", "arg": "Pintle-Mounted", "field": "name", "scope": "parent", "type": "replace", "value": "Rotating"},
-              {"affects": "self.entries.recursive.profiles.Ranged Weapon", "arg": "Pintle-Mounted", "field": "name", "type": "replace", "value": "Rotating"}
+              {"affects": "self.entries.recursive", "arg": "Turret", "field": "name", "scope": "parent", "type": "replace", "value": "Rotating"},
+              {"affects": "self.entries.recursive.profiles.Ranged Weapon", "arg": "Turret", "field": "name", "type": "replace", "value": "Rotating"},
+              {"affects": "self.entries.recursive.profiles.Ranged Weapon", "arg": "Turret", "field": "facf-631c-0026-5956", "type": "append", "value": "Flak"}
             ]
           }
         ],
@@ -6780,20 +6782,21 @@
             "modifiers": [{"affects": "16b6-65ae-2f99-83c4", "field": "hidden", "type": "set", "value": true}]
           },
           {
-            "name": "Pintle-Mounted Light Automatic Cannon",
+            "name": "Turret Heavy Automatic Cannon",
             "id": "9054-b20e-21ba-87b0",
             "hidden": false,
             "import": true,
-            "targetId": "2c00-5533-0cf2-2c68",
+            "targetId": "f1ca-c049-babb-a393",
             "type": "selectionEntry",
             "constraints": [
               {"id": "76e6-965e-1f22-b91d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "65ef-2527-9bd2-4e68", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 4}
             ],
-            "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 30}],
+            "infoLinks": [{"name": "Flak", "id": "18c1-5777-1c8a-07e9", "hidden": false, "targetId": "9c73-bd8d-0be9-fd6f", "type": "rule"}],
             "modifiers": [
-              {"affects": "self.entries.recursive", "arg": "Pintle-Mounted", "field": "name", "scope": "parent", "type": "replace", "value": "Rotating"},
-              {"affects": "self.entries.recursive.profiles.Ranged Weapon", "arg": "Pintle-Mounted", "field": "name", "type": "replace", "value": "Rotating"}
+              {"affects": "self.entries.recursive", "arg": "Turret", "field": "name", "scope": "parent", "type": "replace", "value": "Rotating"},
+              {"affects": "self.entries.recursive.profiles.Ranged Weapon", "arg": "Turret", "field": "name", "type": "replace", "value": "Rotating"},
+              {"affects": "self.entries.recursive.profiles.Ranged Weapon", "arg": "Turret", "field": "facf-631c-0026-5956", "type": "append", "value": "Flak"}
             ]
           }
         ],
@@ -9671,6 +9674,43 @@
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapon",
+            "id": "e120-8765-0216-6d69",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Turret Light AT Gun",
+                "id": "2dcb-b4e1-85fd-183a",
+                "hidden": false,
+                "import": true,
+                "targetId": "5d22-2456-90c0-3eaa",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "3336-6758-5408-7f40", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "bf95-fd96-c73a-7cb7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "modifiers": [
+                  {"affects": "self.entries.recursive", "arg": "Turret", "field": "name", "type": "replace", "value": ""},
+                  {"affects": "self.entries.recursive.profiles.Ranged Weapon", "arg": "Turret", "field": "name", "type": "replace", "value": ""}
+                ]
+              },
+              {
+                "name": "Pintle-Mounted MMG",
+                "id": "5c14-0420-b47f-fe92",
+                "hidden": false,
+                "import": true,
+                "targetId": "31d0-6d61-4153-d342",
+                "type": "selectionEntry",
+                "constraints": [{"id": "d083-69bb-21b7-bbb1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 15}],
+                "infoLinks": [{"name": "Rear Arc", "id": "9c92-92f9-8718-a375", "hidden": false, "targetId": "5ef2-cf41-e953-3052", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "Rear Arc"}]
+              }
+            ]
+          }
         ]
       },
       {
@@ -9766,6 +9806,50 @@
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapon",
+            "id": "600b-d3f4-4742-f850",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Pintle-Mounted MMG",
+                "id": "f922-b835-52b2-eb25",
+                "hidden": false,
+                "import": true,
+                "targetId": "31d0-6d61-4153-d342",
+                "type": "selectionEntry",
+                "constraints": [{"id": "3cb9-0830-0e1c-1bc5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 15}],
+                "infoLinks": [{"name": "Rear Arc", "id": "b78d-b4a7-56f6-aec9", "hidden": false, "targetId": "5ef2-cf41-e953-3052", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "Rear Arc"}]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Medium AT Gun",
+                "id": "df75-ab1a-12fb-43dd",
+                "defaultSelectionEntryId": "f17b-3b7e-9da8-8d4f",
+                "hidden": false,
+                "constraints": [
+                  {"id": "0811-ee14-60e3-c8cb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "0a44-174e-32f6-9a88", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Forward Facing Medium AT Gun",
+                    "id": "f17b-3b7e-9da8-8d4f",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "738c-b5fc-0b3d-30ad",
+                    "type": "selectionEntry"
+                  },
+                  {"name": "Rear Facing Medium AT Gun", "id": "2e5e-5d6d-8b45-8aa8", "hidden": false, "import": true, "targetId": "1373-56f6-7885-097f", "type": "selectionEntry"}
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -9791,6 +9875,18 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Turret Medium AT Gun",
+            "id": "ec2e-d7ee-eca8-e661",
+            "hidden": false,
+            "import": true,
+            "targetId": "d408-3856-2ed1-bd22",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "dc6a-4255-59aa-b884", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "20f9-a69d-d183-ef9b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
           }
         ],
         "modifiers": [
@@ -9888,11 +9984,7 @@
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
           }
         ],
-        "infoLinks": [
-          {"name": "Open Topped", "id": "6215-8366-c31a-db7d", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"},
-          {"name": "Light HE", "id": "29b3-10ee-78b2-10ad", "hidden": false, "targetId": "c18c-45a0-1b92-ed3d", "type": "profile"},
-          {"name": "Crew-Carried Small Arms", "id": "4d23-8b24-f04a-c208", "hidden": false, "targetId": "dcb2-b08d-da50-e3c5", "type": "profile"}
-        ],
+        "infoLinks": [{"name": "Open Topped", "id": "6215-8366-c31a-db7d", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}],
         "modifiers": [
           {
             "field": "cf06-9113-0bb3-480a",
@@ -9959,6 +10051,41 @@
               {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
               {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "8dbf-5051-8a87-4152",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Rear Facing Super-Heavy AT Gun",
+                "id": "33c4-bda2-e559-6c6f",
+                "hidden": false,
+                "import": true,
+                "targetId": "eb9d-bd8a-2dff-020d",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "5b5f-d38b-9641-66ac", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "2afb-6df6-e06e-3a87", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "infoLinks": [{"name": "Light HE", "id": "29b3-10ee-78b2-10ad", "hidden": false, "targetId": "c18c-45a0-1b92-ed3d", "type": "profile"}]
+              },
+              {
+                "name": "Turret LMG",
+                "id": "8cf8-bbb1-6eba-e81e",
+                "hidden": false,
+                "import": true,
+                "targetId": "e237-c859-df51-3a66",
+                "type": "selectionEntry",
+                "infoLinks": [{"name": "Crew-Carried Small Arms", "id": "4d23-8b24-f04a-c208", "hidden": false, "targetId": "dcb2-b08d-da50-e3c5", "type": "profile"}],
+                "modifiers": [
+                  {"affects": "self.entries.recursive", "arg": "Turret", "field": "name", "type": "replace", "value": ""},
+                  {"affects": "self.entries.recursive.profiles.Ranged Weapon", "arg": "Turret", "field": "name", "type": "replace", "value": ""}
+                ]
+              }
             ]
           }
         ]
@@ -10057,6 +10184,36 @@
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "7ea6-9cde-4e0c-c6ba",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Forward Facing Medium AT Gun",
+                "id": "97a7-990f-dbd0-fe28",
+                "hidden": false,
+                "import": true,
+                "targetId": "738c-b5fc-0b3d-30ad",
+                "type": "selectionEntry",
+                "modifiers": [{"field": "name", "type": "prepend", "value": "Hull-mounted"}]
+              },
+              {
+                "name": "Pintle-Mounted MMG",
+                "id": "b0e5-8055-ce5e-856c",
+                "hidden": false,
+                "import": true,
+                "targetId": "31d0-6d61-4153-d342",
+                "type": "selectionEntry",
+                "constraints": [{"id": "5869-1292-9c34-01a7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 15}],
+                "infoLinks": [{"name": "Rear Arc", "id": "41eb-2037-c8a0-ef59", "hidden": false, "targetId": "5ef2-cf41-e953-3052", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "Rear Arc"}]
+              }
+            ]
+          }
         ]
       },
       {
@@ -10134,6 +10291,50 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "6af3-6698-cca6-2f6b",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Pintle-Mounted MMG",
+                "id": "8103-80ec-4a83-58b4",
+                "hidden": false,
+                "import": true,
+                "targetId": "31d0-6d61-4153-d342",
+                "type": "selectionEntry",
+                "constraints": [{"id": "a1f4-f08e-b0b8-8c55", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 15}],
+                "infoLinks": [{"name": "Rear Arc", "id": "230b-30db-12a7-d887", "hidden": false, "targetId": "5ef2-cf41-e953-3052", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "Rear Arc"}]
+              },
+              {
+                "name": "Forward Facing Medium AT Gun",
+                "id": "e0ab-d279-b7a2-8385",
+                "hidden": false,
+                "import": true,
+                "targetId": "738c-b5fc-0b3d-30ad",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "56d1-4635-d479-b91c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "77a0-9ee3-1b3d-ca8f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Improved HE",
+                    "id": "ae4f-95f7-2d09-0ff6",
+                    "hidden": false,
+                    "targetId": "5570-5dea-4d83-63d2",
+                    "type": "profile",
+                    "modifiers": [{"arg": "WEAPON", "field": "855b-a61a-569c-a804", "type": "replace", "value": "75mm medium AT gun"}]
+                  }
+                ],
+                "modifiers": [{"field": "name", "type": "set", "value": "75mm medium AT gun"}, {"field": "name", "type": "prepend", "value": "Hull-mounted"}]
               }
             ]
           }
@@ -10233,6 +10434,39 @@
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "cf17-64a7-046a-138d",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Turret Heavy AT Gun",
+                "id": "c3cb-ef77-021c-0160",
+                "hidden": false,
+                "import": true,
+                "targetId": "cadb-4c06-9e99-41b7",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "8e0d-93fe-795e-cb60", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "667e-7c1d-5f1b-8dff", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Pintle-Mounted HMG",
+                "id": "05a8-d11a-71c5-2a41",
+                "hidden": false,
+                "import": true,
+                "targetId": "c714-6d5a-0767-f78d",
+                "type": "selectionEntry",
+                "constraints": [{"id": "29ec-3403-6d96-1b19", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 25}],
+                "infoLinks": [{"name": "360° Arc", "id": "7c38-7ab4-51a6-e0bc", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+              }
+            ]
+          }
         ]
       },
       {
@@ -10313,6 +10547,40 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "e0e4-9d0b-2104-b9d5",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Turret Super-Heavy AT Gun",
+                "id": "3733-46d0-4a60-596a",
+                "hidden": false,
+                "import": true,
+                "targetId": "a61a-6cfd-7c70-a5c2",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "cbc8-1818-eb17-3a29", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "9119-18a7-c935-abee", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "infoLinks": [{"name": "Light HE", "id": "3ad5-ff00-3c05-511b", "hidden": false, "targetId": "c18c-45a0-1b92-ed3d", "type": "profile"}]
+              },
+              {
+                "name": "Pintle-Mounted HMG",
+                "id": "5aca-b5c9-6ea5-d522",
+                "hidden": false,
+                "import": true,
+                "targetId": "c714-6d5a-0767-f78d",
+                "type": "selectionEntry",
+                "constraints": [{"id": "d11d-3698-c067-2022", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 25}],
+                "infoLinks": [{"name": "360° Arc", "id": "dc9c-8e44-5f00-a213", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
               }
             ]
           }
@@ -10433,6 +10701,18 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Forward Facing MMG",
+            "id": "fd31-c360-6cbc-2a10",
+            "hidden": false,
+            "import": true,
+            "targetId": "aa41-e0a6-1f05-0445",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "167f-af1d-4869-8ff9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "bedf-6cd9-9af5-5565", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
           }
         ],
         "infoLinks": [
@@ -10498,6 +10778,18 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Turret Medium Mortar",
+            "id": "edf9-d01c-f532-1f03",
+            "hidden": false,
+            "import": true,
+            "targetId": "28a3-1a60-9ff7-5ea0",
+            "type": "selectionEntry",
+            "modifiers": [
+              {"affects": "self.entries.recursive", "arg": "Turret", "field": "name", "type": "replace", "value": ""},
+              {"affects": "self.entries.recursive.profiles.Ranged Weapon", "arg": "Turret", "field": "name", "type": "replace", "value": ""}
+            ]
           }
         ],
         "infoLinks": [
@@ -10566,6 +10858,7 @@
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
           }
         ],
+        "infoLinks": [{"name": "Slow", "id": "f610-48fd-dbe8-508c", "hidden": false, "targetId": "6383-df3d-fef2-e594", "type": "rule"}],
         "modifiers": [
           {
             "field": "cf06-9113-0bb3-480a",
@@ -10616,18 +10909,115 @@
               {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
-          },
+          }
+        ],
+        "selectionEntries": [
           {
-            "name": "25-Pdr AT Shell",
-            "id": "5e52-81b8-2736-e5ad",
+            "name": "25-pdr AT Shell",
+            "id": "bc06-32ec-3069-9093",
             "hidden": false,
-            "typeId": "2133-190a-94b8-c4f5",
-            "typeName": "Abilities",
-            "characteristics": [
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "7cc6-5191-f46e-2d80", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "0a8f-2abc-3329-6aa6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "infoLinks": [
               {
-                "name": "Description",
-                "$text": "This models **Light Howitzer** can be fired as a **light anti-tank gun**. Must declare before shooting.",
-                "typeId": "855b-a61a-569c-a804"
+                "name": "HE(X\")",
+                "id": "5ae6-3cb2-6475-6eed",
+                "hidden": false,
+                "targetId": "47c0-c90b-acff-3e23",
+                "type": "rule",
+                "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+              },
+              {"name": "Howitzer", "id": "359a-8d4d-6536-baf6", "hidden": false, "targetId": "febb-1ee1-796e-f5b1", "type": "rule"},
+              {"name": "Indirect Fire", "id": "d10f-5967-a2a9-4784", "hidden": false, "targetId": "e5b4-599d-635e-b2fa", "type": "rule"},
+              {
+                "name": "Team",
+                "id": "2b62-9ecf-7b68-ed29",
+                "hidden": false,
+                "targetId": "7836-2556-8c6d-07c4",
+                "type": "rule",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [{"childId": "a827-3f5a-6588-bf47", "childName": "Vehicles", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
+                ]
+              },
+              {"name": "Anti-Tank", "id": "a62f-8d80-aab2-5717", "hidden": false, "targetId": "6445-ff51-9edd-1269", "type": "rule"},
+              {"name": "Front Arc", "id": "bac9-64a7-081b-54c2", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"}
+            ],
+            "modifiers": [{"affects": "profiles.Ranged Weapon", "arg": "Fixed", "field": "facf-631c-0026-5956", "type": "replace", "value": "Front Arc"}],
+            "profiles": [
+              {
+                "name": "➤ Light Howitzer - Direct",
+                "id": "25ba-df05-4b45-a4af",
+                "hidden": false,
+                "typeId": "e8ea-235b-e27c-4d69",
+                "typeName": "Ranged Weapon",
+                "characteristics": [
+                  {"name": "Range", "$text": "48\"", "typeId": "48fb-dbbf-ed34-5b90"},
+                  {"name": "Shots", "$text": "1", "typeId": "1cc9-8c67-baf2-87e7"},
+                  {"name": "Pens", "$text": "HE", "typeId": "b7fa-50ee-7ecf-7f80"},
+                  {"name": "Special", "$text": "Team, Fixed, Howitzer, HE(2\")", "typeId": "facf-631c-0026-5956"}
+                ],
+                "modifiers": [
+                  {
+                    "arg": "Team",
+                    "field": "facf-631c-0026-5956",
+                    "type": "replace",
+                    "value": "",
+                    "conditions": [{"childId": "a827-3f5a-6588-bf47", "childName": "Vehicles", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
+                ]
+              },
+              {
+                "name": "➤ Light Howitzer - Indirect",
+                "id": "d4e8-98e2-ea2f-9289",
+                "hidden": false,
+                "typeId": "e8ea-235b-e27c-4d69",
+                "typeName": "Ranged Weapon",
+                "characteristics": [
+                  {"name": "Range", "$text": "30\" - 60\"", "typeId": "48fb-dbbf-ed34-5b90"},
+                  {"name": "Shots", "$text": "1", "typeId": "1cc9-8c67-baf2-87e7"},
+                  {"name": "Pens", "$text": "HE", "typeId": "b7fa-50ee-7ecf-7f80"},
+                  {"name": "Special", "$text": "Team, Fixed, Howitzer, HE(2\"), Indirect Fire", "typeId": "facf-631c-0026-5956"}
+                ],
+                "modifiers": [
+                  {
+                    "arg": "Team",
+                    "field": "facf-631c-0026-5956",
+                    "type": "replace",
+                    "value": "",
+                    "conditions": [{"childId": "a827-3f5a-6588-bf47", "childName": "Vehicles", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
+                ]
+              },
+              {
+                "name": "➤ Light Anti-Tank Gun",
+                "id": "aa26-fbaf-de5e-2594",
+                "hidden": false,
+                "typeId": "e8ea-235b-e27c-4d69",
+                "typeName": "Ranged Weapon",
+                "characteristics": [
+                  {"name": "Range", "$text": "48\"", "typeId": "48fb-dbbf-ed34-5b90"},
+                  {"name": "Shots", "$text": "1", "typeId": "1cc9-8c67-baf2-87e7"},
+                  {"name": "Pens", "$text": "+4", "typeId": "b7fa-50ee-7ecf-7f80"},
+                  {"name": "Special", "$text": "Team, Fixed, HE(1\"), Anti-Tank", "typeId": "facf-631c-0026-5956"}
+                ],
+                "modifiers": [
+                  {
+                    "arg": "Team",
+                    "field": "facf-631c-0026-5956",
+                    "type": "replace",
+                    "value": "",
+                    "conditions": [{"childId": "a827-3f5a-6588-bf47", "childName": "Vehicles", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
+                ]
               }
             ]
           }
@@ -10726,6 +11116,38 @@
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "0d3b-54f2-64c3-02a2",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Forward Facing Medium Howitzer",
+                "id": "8a87-1c10-8ab0-de77",
+                "hidden": false,
+                "import": true,
+                "targetId": "837f-6e47-e963-a7b3",
+                "type": "selectionEntry",
+                "modifiers": [{"field": "name", "type": "prepend", "value": "Hull-mounted"}]
+              },
+              {
+                "name": "Pintle-Mounted HMG",
+                "id": "8d1d-87e0-2aee-f8a3",
+                "hidden": false,
+                "import": true,
+                "targetId": "c714-6d5a-0767-f78d",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "c22d-987e-9dbc-411b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "c891-f358-5297-17cf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "infoLinks": [{"name": "360° Arc", "id": "03db-9db5-5d8f-6739", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+              }
+            ]
+          }
         ]
       },
       {
@@ -10754,25 +11176,25 @@
         ],
         "infoLinks": [
           {"name": "Open Topped", "id": "bbd1-2371-ba33-489c", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"},
-          {"name": "Crew-Carried Small Arms", "id": "7c27-dc4b-35d2-1f96", "hidden": false, "targetId": "dcb2-b08d-da50-e3c5", "type": "profile"}
+          {"name": "Slow", "id": "9fbd-5e55-b3ec-268f", "hidden": false, "targetId": "6383-df3d-fef2-e594", "type": "rule"}
         ],
         "modifiers": [
           {
             "field": "cf06-9113-0bb3-480a",
             "type": "set",
-            "value": 100,
+            "value": 95,
             "conditions": [{"childId": "7d03-bd00-3f70-aece", "childName": "Inexpirence", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
           },
           {
             "field": "cf06-9113-0bb3-480a",
             "type": "set",
-            "value": 125,
+            "value": 120,
             "conditions": [{"childId": "8066-4eb9-90e7-203a", "childName": "Regular", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
           },
           {
             "field": "cf06-9113-0bb3-480a",
             "type": "set",
-            "value": 150,
+            "value": 145,
             "conditions": [{"childId": "a930-4c61-71a3-c8f5", "childName": "Veteran", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
           }
         ],
@@ -10790,18 +11212,142 @@
               {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
-          },
+          }
+        ],
+        "selectionEntryGroups": [
           {
-            "name": "25-Pdr AT Shell",
-            "id": "7013-b0e3-51fc-27b1",
+            "name": "Weapons",
+            "id": "8723-7e7e-102b-2e87",
             "hidden": false,
-            "typeId": "2133-190a-94b8-c4f5",
-            "typeName": "Abilities",
-            "characteristics": [
+            "entryLinks": [
               {
-                "name": "Description",
-                "$text": "This models **Light Howitzer** can be fired as a **light anti-tank gun**. Must declare before shooting.",
-                "typeId": "855b-a61a-569c-a804"
+                "name": "Turret LMG",
+                "id": "8046-2335-c72b-70aa",
+                "hidden": false,
+                "import": true,
+                "targetId": "e237-c859-df51-3a66",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "675d-5e96-ffdf-ac5f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "b386-5c76-79cb-d549", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                ],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 5}],
+                "infoLinks": [{"name": "Crew-Carried Small Arms", "id": "7c27-dc4b-35d2-1f96", "hidden": false, "targetId": "dcb2-b08d-da50-e3c5", "type": "profile"}],
+                "modifiers": [
+                  {"affects": "self.entries.recursive", "arg": "Turret", "field": "name", "type": "replace", "value": ""},
+                  {"affects": "self.entries.recursive.profiles.Ranged Weapon", "arg": "Turret", "field": "name", "type": "replace", "value": ""}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Hull-mounted 25-pdr AT shell",
+                "id": "54f0-abc8-9386-b1d0",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "e057-fcea-a1aa-f0e4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "8c9c-0956-9060-ca23", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "infoLinks": [
+                  {
+                    "name": "HE(X\")",
+                    "id": "fd2e-142c-1731-67a3",
+                    "hidden": false,
+                    "targetId": "47c0-c90b-acff-3e23",
+                    "type": "rule",
+                    "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}]
+                  },
+                  {"name": "Howitzer", "id": "6327-98ba-9526-3969", "hidden": false, "targetId": "febb-1ee1-796e-f5b1", "type": "rule"},
+                  {"name": "Indirect Fire", "id": "d2c9-2837-7326-61ae", "hidden": false, "targetId": "e5b4-599d-635e-b2fa", "type": "rule"},
+                  {
+                    "name": "Team",
+                    "id": "cfd4-3cc1-92c4-43d1",
+                    "hidden": false,
+                    "targetId": "7836-2556-8c6d-07c4",
+                    "type": "rule",
+                    "modifiers": [
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": true,
+                        "conditions": [{"childId": "a827-3f5a-6588-bf47", "childName": "Vehicles", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
+                      }
+                    ]
+                  },
+                  {"name": "Anti-Tank", "id": "31ca-0d1e-a6c4-42ae", "hidden": false, "targetId": "6445-ff51-9edd-1269", "type": "rule"},
+                  {"name": "Front Arc", "id": "6c29-32e0-ed27-ace2", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"}
+                ],
+                "modifiers": [{"affects": "profiles.Ranged Weapon", "arg": "Fixed", "field": "facf-631c-0026-5956", "type": "replace", "value": "Front Arc"}],
+                "profiles": [
+                  {
+                    "name": "➤ Light Howitzer - Direct",
+                    "id": "0df6-75f0-a79a-b0c1",
+                    "hidden": false,
+                    "typeId": "e8ea-235b-e27c-4d69",
+                    "typeName": "Ranged Weapon",
+                    "characteristics": [
+                      {"name": "Range", "$text": "48\"", "typeId": "48fb-dbbf-ed34-5b90"},
+                      {"name": "Shots", "$text": "1", "typeId": "1cc9-8c67-baf2-87e7"},
+                      {"name": "Pens", "$text": "HE", "typeId": "b7fa-50ee-7ecf-7f80"},
+                      {"name": "Special", "$text": "Team, Fixed, Howitzer, HE(2\")", "typeId": "facf-631c-0026-5956"}
+                    ],
+                    "modifiers": [
+                      {
+                        "arg": "Team",
+                        "field": "facf-631c-0026-5956",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "a827-3f5a-6588-bf47", "childName": "Vehicles", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "➤ Light Howitzer - Indirect",
+                    "id": "2239-842d-f917-dab4",
+                    "hidden": false,
+                    "typeId": "e8ea-235b-e27c-4d69",
+                    "typeName": "Ranged Weapon",
+                    "characteristics": [
+                      {"name": "Range", "$text": "30\" - 60\"", "typeId": "48fb-dbbf-ed34-5b90"},
+                      {"name": "Shots", "$text": "1", "typeId": "1cc9-8c67-baf2-87e7"},
+                      {"name": "Pens", "$text": "HE", "typeId": "b7fa-50ee-7ecf-7f80"},
+                      {"name": "Special", "$text": "Team, Fixed, Howitzer, HE(2\"), Indirect Fire", "typeId": "facf-631c-0026-5956"}
+                    ],
+                    "modifiers": [
+                      {
+                        "arg": "Team",
+                        "field": "facf-631c-0026-5956",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "a827-3f5a-6588-bf47", "childName": "Vehicles", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "➤ Light Anti-Tank Gun",
+                    "id": "9fbd-d1e4-2826-5aba",
+                    "hidden": false,
+                    "typeId": "e8ea-235b-e27c-4d69",
+                    "typeName": "Ranged Weapon",
+                    "characteristics": [
+                      {"name": "Range", "$text": "48\"", "typeId": "48fb-dbbf-ed34-5b90"},
+                      {"name": "Shots", "$text": "1", "typeId": "1cc9-8c67-baf2-87e7"},
+                      {"name": "Pens", "$text": "+4", "typeId": "b7fa-50ee-7ecf-7f80"},
+                      {"name": "Special", "$text": "Team, Fixed, HE(1\"), Anti-Tank", "typeId": "facf-631c-0026-5956"}
+                    ],
+                    "modifiers": [
+                      {
+                        "arg": "Team",
+                        "field": "facf-631c-0026-5956",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "a827-3f5a-6588-bf47", "childName": "Vehicles", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -10900,6 +11446,41 @@
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "c7ba-ff4c-a6f8-7ff1",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Turret Heavy Automatic Cannon",
+                "id": "6f6e-eb37-a791-538c",
+                "hidden": false,
+                "import": true,
+                "targetId": "f1ca-c049-babb-a393",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "584f-b831-762a-ae83", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "0b2d-0528-0c95-8578", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "infoLinks": [{"name": "Flak", "id": "7b28-c9b7-2c71-000a", "hidden": false, "targetId": "9c73-bd8d-0be9-fd6f", "type": "rule"}],
+                "modifiers": [
+                  {"affects": "self.entries.recursive", "arg": "Turret", "field": "name", "type": "replace", "value": ""},
+                  {"affects": "self.entries.recursive.profiles.Ranged Weapon", "arg": "Turret", "field": "name", "type": "replace", "value": ""},
+                  {
+                    "affects": "self.entries.recursive.profiles.Ranged Weapon",
+                    "arg": "Fixed",
+                    "field": "facf-631c-0026-5956",
+                    "join": ", ",
+                    "skipIfPresent": "Flak",
+                    "type": "append",
+                    "value": "Flak"
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -10962,6 +11543,32 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Turret Light Automatic Cannon",
+            "id": "d644-f06d-3461-f035",
+            "hidden": false,
+            "import": true,
+            "targetId": "f88a-3599-06f7-4775",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "c6d7-1b4d-2b41-0ab0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "6096-b74d-e5ff-0e59", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "infoLinks": [{"name": "Flak", "id": "7cce-0ca4-e6e1-98d2", "hidden": false, "targetId": "9c73-bd8d-0be9-fd6f", "type": "rule"}],
+            "modifiers": [
+              {"affects": "self.entries.recursive", "arg": "Turret", "field": "name", "type": "replace", "value": ""},
+              {"affects": "self.entries.recursive.profiles.Ranged Weapon", "arg": "Turret", "field": "name", "type": "replace", "value": ""},
+              {
+                "affects": "self.entries.recursive.profiles.Ranged Weapon",
+                "arg": "Fixed",
+                "field": "facf-631c-0026-5956",
+                "join": ", ",
+                "skipIfPresent": "Flak",
+                "type": "append",
+                "value": "Flak"
+              }
+            ]
           }
         ],
         "infoLinks": [{"name": "Stationary Firing Platform", "id": "2ae7-b812-ee80-1370", "hidden": false, "targetId": "a7a9-b6eb-05df-257e", "type": "profile"}],
@@ -11024,6 +11631,30 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Turret Heavy Automatic Cannon",
+            "id": "3d8c-aba6-bf2b-4a67",
+            "hidden": false,
+            "import": true,
+            "targetId": "f1ca-c049-babb-a393",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "38b6-0faf-95db-64cb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "a9fa-2cc1-5c7e-93b7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "infoLinks": [{"name": "Flak", "id": "7c9b-7a1e-ba40-b631", "hidden": false, "targetId": "9c73-bd8d-0be9-fd6f", "type": "rule"}],
+            "modifiers": [
+              {
+                "affects": "self.entries.recursive.profiles.Ranged Weapon",
+                "arg": "Fixed",
+                "field": "facf-631c-0026-5956",
+                "join": ", ",
+                "skipIfPresent": "Flak",
+                "type": "append",
+                "value": "Flak"
+              }
+            ]
           }
         ],
         "infoLinks": [{"name": "Open Topped", "id": "72f9-58fe-3fe7-8862", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}],
@@ -11088,7 +11719,10 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "infoLinks": [{"name": "Open Topped", "id": "d3a7-fe96-96aa-07b0", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}],
+        "infoLinks": [
+          {"name": "Open Topped", "id": "d3a7-fe96-96aa-07b0", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"},
+          {"name": "Recce", "id": "5782-2f87-6524-9e68", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}
+        ],
         "modifiers": [
           {
             "field": "cf06-9113-0bb3-480a",
@@ -11122,6 +11756,52 @@
               {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
               {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "e124-ef21-9dc5-d61e",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Turret HMG",
+                "id": "8cd1-5b6d-690f-a2e2",
+                "hidden": false,
+                "import": true,
+                "targetId": "a75a-2f69-376d-fbcd",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "9ab2-027a-8fbf-59d9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                  {"id": "8993-eeb5-0052-4c9f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                ],
+                "infoLinks": [{"name": "Flak", "id": "033b-defc-0369-ed2b", "hidden": false, "targetId": "9c73-bd8d-0be9-fd6f", "type": "rule"}],
+                "modifiers": [
+                  {
+                    "affects": "self.entries.recursive.profiles.Ranged Weapon",
+                    "arg": "Fixed",
+                    "field": "facf-631c-0026-5956",
+                    "join": ", ",
+                    "skipIfPresent": "Fixed",
+                    "type": "append",
+                    "value": "Flak"
+                  }
+                ]
+              },
+              {
+                "name": "Forward Facing MMG",
+                "id": "6a61-5f5d-d593-bb34",
+                "hidden": false,
+                "import": true,
+                "targetId": "aa41-e0a6-1f05-0445",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "e7f7-9675-13b6-a54a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "ccda-4ace-9040-dbcf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "modifiers": [{"field": "name", "type": "prepend", "value": "Hull-mounted"}]
+              }
             ]
           }
         ]
@@ -11203,6 +11883,41 @@
               {"name": "Moral", "$text": "", "typeId": "da9d-5250-9295-6191"},
               {"name": "Transport", "$text": "", "typeId": "724f-91db-8d2d-f080"},
               {"name": "Tow", "$text": "", "typeId": "59e5-7a0d-c94b-aaa4"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapon",
+            "id": "85de-552e-7361-f038",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Pintle-Mounted LMG",
+                "id": "805c-70ce-e86f-3f98",
+                "hidden": false,
+                "import": true,
+                "targetId": "aa48-418e-13ce-cb47",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "73ff-eef0-f3a1-495a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "ba0b-71ba-b565-503a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "infoLinks": [{"name": "360° Arc", "id": "b52a-39f7-93db-4b11", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+              },
+              {
+                "name": "Rear Facing Heavy Automatic Cannon",
+                "id": "78bd-33f7-faa0-8b73",
+                "hidden": false,
+                "import": true,
+                "targetId": "ec8f-9c3b-8c1b-6db4",
+                "type": "selectionEntry",
+                "constraints": [{"id": "4736-2dd9-b6ae-3fa1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 40}],
+                "infoLinks": [{"name": "Flak", "id": "820c-d3c4-07ae-67a8", "hidden": false, "targetId": "9c73-bd8d-0be9-fd6f", "type": "rule"}],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "Flak"}]
+              }
             ]
           }
         ]

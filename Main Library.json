@@ -989,7 +989,7 @@
         "hidden": false,
         "typeId": "2133-190a-94b8-c4f5",
         "typeName": "Abilities",
-        "characteristics": [{"name": "Description", "$text": "The crew can either fire the main gun or the LMG, but not both", "typeId": "855b-a61a-569c-a804"}]
+        "characteristics": [{"name": "Description", "$text": "The crew can either fire the main gun or the **LMG**, but not both", "typeId": "855b-a61a-569c-a804"}]
       },
       {
         "name": "Rail Locked",
@@ -8073,8 +8073,8 @@
         ],
         "infoLinks": [{"name": "360° Arc", "id": "11ca-a4be-28b2-75b8", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
         "modifiers": [
-          {"affects": "self.entries.recursive", "field": "name", "type": "append", "value": "Turret"},
-          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "append", "value": "Pintle-Mounted"},
+          {"affects": "self.entries.recursive", "field": "name", "type": "prepend", "value": "Turret"},
+          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "prepend", "value": "Turret"},
           {
             "affects": "self.entries.recursive.profiles.Ranged Weapon",
             "arg": "Fixed",
@@ -8417,8 +8417,8 @@
         ],
         "infoLinks": [{"name": "360° Arc", "id": "8600-16f4-23fd-2f16", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
         "modifiers": [
-          {"affects": "self.entries.recursive", "field": "name", "type": "append", "value": "Turret"},
-          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "append", "value": "Pintle-Mounted"},
+          {"affects": "self.entries.recursive", "field": "name", "type": "prepend", "value": "Turret"},
+          {"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "name", "type": "prepend", "value": "Turret"},
           {
             "affects": "self.entries.recursive.profiles.Ranged Weapon",
             "arg": "Fixed",
