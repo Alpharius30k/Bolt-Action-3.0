@@ -9010,6 +9010,40 @@
             "value": "Co-axial"
           }
         ]
+      },
+      {
+        "name": "Co-axil LMG",
+        "id": "386a-91fa-b6b4-3713",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Light Machine Gun (LMG)",
+            "id": "adb0-8409-a1b7-3850",
+            "hidden": false,
+            "import": true,
+            "targetId": "c23c-072f-ef90-8485",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "1bd4-5ba7-ba90-0fdb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "4847-f1c7-65bd-0300", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [{"name": "Co-axial", "id": "275a-7278-dd9e-5b8b", "hidden": false, "targetId": "5183-5187-25d8-8529", "type": "rule"}],
+        "modifiers": [
+          {"affects": "entries.recursive", "field": "name", "join": " ", "type": "prepend", "value": "Co-axial"},
+          {"affects": "entries.recursive.profiles.Ranged Weapon", "field": "name", "join": " ", "type": "prepend", "value": "Co-axial"},
+          {
+            "affects": "entries.recursive.profiles.Ranged Weapon",
+            "field": "facf-631c-0026-5956",
+            "join": " , ",
+            "skipIfPresent": "Co-axial",
+            "type": "append",
+            "value": "Co-axial"
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
