@@ -115,7 +115,9 @@
       {"name": "Mule Team", "id": "d6e7-5a3a-4ffb-a319", "hidden": false},
       {"name": "Dorchester Command Truck", "id": "7809-0fb2-3ac2-adde", "hidden": false},
       {"name": "Landing Craft, Assault", "id": "695b-33d4-20b8-244b", "hidden": false},
-      {"name": "Landing Craft, Mechanised", "id": "d385-490d-d4cc-0412", "hidden": false}
+      {"name": "Landing Craft, Mechanised", "id": "d385-490d-d4cc-0412", "hidden": false},
+      {"name": "Infantry Tank MK III Valentine XI", "id": "5005-d823-537a-f942", "hidden": false},
+      {"name": "Morris Light Reconnaissance Car", "id": "d601-0dff-d5aa-d92f", "hidden": false}
     ],
     "entryLinks": [
       {"name": "Chaplin", "id": "7d04-8cc4-e814-e607", "hidden": false, "import": true, "targetId": "77b9-fb0e-7e86-b046", "type": "selectionEntry"},
@@ -707,7 +709,17 @@
                 "constraints": [{"id": "0429-fb6b-e434-d7df", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
               }
             ],
-            "infoLinks": [{"name": "Come on, Lads!", "id": "331b-107a-3e62-2a90", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "infoLinks": [
+              {"name": "Come on, Lads!", "id": "331b-107a-3e62-2a90", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"},
+              {
+                "name": "Company Commander",
+                "id": "8c8c-19db-db56-fd0e",
+                "hidden": false,
+                "targetId": "ff37-2df7-e375-4549",
+                "type": "profile",
+                "modifiers": [{"arg": "+4", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+5"}]
+              }
+            ],
             "modifiers": [
               {
                 "field": "cf06-9113-0bb3-480a",
@@ -736,21 +748,6 @@
                 "typeId": "e518-6709-d65b-ba02",
                 "typeName": "Unit",
                 "characteristics": [{"name": "Movement", "$text": "6\"", "typeId": "8546-1869-9a5b-f048"}, {"name": "Moral", "$text": "", "typeId": "2252-0273-4abc-9576"}]
-              },
-              {
-                "name": "Officer Bonus",
-                "id": "c96a-afb3-39af-1f04",
-                "hidden": false,
-                "typeId": "2133-190a-94b8-c4f5",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "This **Officer** give +4 to **moral rolls** to friendly units withing 12\". When you give this models unit any **order** you can give up to 4 other **units** any **order**.",
-                    "typeId": "855b-a61a-569c-a804"
-                  }
-                ],
-                "modifiers": [{"arg": "+4", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+5"}]
               }
             ],
             "selectionEntryGroups": [
@@ -1148,7 +1145,17 @@
                 "constraints": [{"id": "64f4-156d-b365-b4cf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
               }
             ],
-            "infoLinks": [{"name": "Come on, Lads!", "id": "77d4-64d6-3f46-ac25", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "infoLinks": [
+              {"name": "Come on, Lads!", "id": "77d4-64d6-3f46-ac25", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"},
+              {
+                "name": "Platoon Commander",
+                "id": "a272-ff85-334b-ba98",
+                "hidden": false,
+                "targetId": "b943-3b0d-93fe-b776",
+                "type": "profile",
+                "modifiers": [{"arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
+              }
+            ],
             "modifiers": [
               {
                 "field": "cf06-9113-0bb3-480a",
@@ -1177,21 +1184,6 @@
                 "typeId": "e518-6709-d65b-ba02",
                 "typeName": "Unit",
                 "characteristics": [{"name": "Movement", "$text": "6\"", "typeId": "8546-1869-9a5b-f048"}, {"name": "Moral", "$text": "", "typeId": "2252-0273-4abc-9576"}]
-              },
-              {
-                "name": "Officer Bonus",
-                "id": "a30f-5bc9-823c-99e5",
-                "hidden": false,
-                "typeId": "2133-190a-94b8-c4f5",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "This **Officer** give +4 to **moral rolls** to friendly units withing 12\". When you give this models unit any **order** you can give up to 4 other **units** any **order**.",
-                    "typeId": "855b-a61a-569c-a804"
-                  }
-                ],
-                "modifiers": [{"arg": "+4", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+5"}]
               }
             ],
             "selectionEntryGroups": [
@@ -2955,31 +2947,19 @@
             "type": "model",
             "constraints": [{"id": "2776-340c-7636-3cbd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 30}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 0}],
-            "infoLinks": [{"name": "Come on, Lads!", "id": "97f9-38c5-b0e7-350f", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
-            "profiles": [
+            "infoLinks": [
+              {"name": "Come on, Lads!", "id": "97f9-38c5-b0e7-350f", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"},
               {
-                "name": "Commando Lieutenant",
-                "id": "6e49-2ba3-d3d9-6106",
+                "name": "Liutenient Commander",
+                "id": "8b11-1557-92a3-d13d",
                 "hidden": false,
-                "typeId": "e518-6709-d65b-ba02",
-                "typeName": "Unit",
-                "characteristics": [{"name": "Movement", "$text": "6\"", "typeId": "8546-1869-9a5b-f048"}, {"name": "Moral", "$text": "", "typeId": "2252-0273-4abc-9576"}]
-              },
-              {
-                "name": "Officer Bonus",
-                "id": "6fae-aae0-21be-3824",
-                "hidden": false,
-                "typeId": "2133-190a-94b8-c4f5",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "This **Officer** give +1 to **moral rolls** to friendly units withing 6\". When you give this models unit any **order** you can give up to 1 other **units** any **order**.",
-                    "typeId": "855b-a61a-569c-a804"
-                  }
-                ],
+                "targetId": "1d65-cd75-281d-2458",
+                "type": "profile",
                 "modifiers": [{"arg": "+1", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+2"}]
               },
+              {"name": "Commando Lieutenant", "id": "2adf-c401-e3e7-c84e", "hidden": false, "targetId": "cdb7-37fa-92d3-2707", "type": "profile"}
+            ],
+            "profiles": [
               {
                 "name": "Commando Lieutenant",
                 "id": "e739-de2f-57ee-f8d2",
@@ -3264,7 +3244,18 @@
             "type": "model",
             "constraints": [{"id": "64af-8789-fb5d-c948", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 30}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 0}],
-            "infoLinks": [{"name": "Come on, Lads!", "id": "550a-ebcd-6c14-cb67", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "infoLinks": [
+              {"name": "Come on, Lads!", "id": "550a-ebcd-6c14-cb67", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"},
+              {
+                "name": "Lieutenant Commander",
+                "id": "931a-9e5e-2abe-5bd1",
+                "hidden": false,
+                "targetId": "1d65-cd75-281d-2458",
+                "type": "profile",
+                "modifiers": [{"arg": "+1", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+2"}]
+              },
+              {"name": "Commando Lieutenant", "id": "822a-a29f-481c-6549", "hidden": false, "targetId": "cdb7-37fa-92d3-2707", "type": "profile"}
+            ],
             "profiles": [
               {
                 "name": "Commando Lieutenant",
@@ -3273,29 +3264,6 @@
                 "typeId": "e518-6709-d65b-ba02",
                 "typeName": "Unit",
                 "characteristics": [{"name": "Movement", "$text": "6\"", "typeId": "8546-1869-9a5b-f048"}, {"name": "Moral", "$text": "", "typeId": "2252-0273-4abc-9576"}]
-              },
-              {
-                "name": "Officer Bonus",
-                "id": "0101-512d-0e4b-1f59",
-                "hidden": false,
-                "typeId": "2133-190a-94b8-c4f5",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "This **Officer** give +1 to **moral rolls** to friendly units withing 6\". When you give this models unit any **order** you can give up to 1 other **units** any **order**.",
-                    "typeId": "855b-a61a-569c-a804"
-                  }
-                ],
-                "modifiers": [{"arg": "+1", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+2"}]
-              },
-              {
-                "name": "Commando Lieutenant",
-                "id": "cdb7-37fa-92d3-2707",
-                "hidden": false,
-                "typeId": "2133-190a-94b8-c4f5",
-                "typeName": "Abilities",
-                "characteristics": [{"name": "Description", "$text": "This model counts as an **NCO** for the purposes of this units **moral**", "typeId": "855b-a61a-569c-a804"}]
               }
             ],
             "selectionEntryGroups": [
@@ -3464,7 +3432,8 @@
         "infoLinks": [
           {"name": "Tough Fighters", "id": "6e41-9ec8-bdbc-c869", "hidden": false, "targetId": "564a-934a-ce95-ce41", "type": "profile"},
           {"name": "Independent", "id": "f2ea-2500-af27-db9e", "hidden": false, "targetId": "97c3-6f2a-9726-7a59", "type": "profile"},
-          {"name": "Behind Enemy Lines", "id": "3313-aefa-c0cf-662b", "hidden": false, "targetId": "ce4d-3c27-24fa-6bec", "type": "profile"}
+          {"name": "Behind Enemy Lines", "id": "3313-aefa-c0cf-662b", "hidden": false, "targetId": "ce4d-3c27-24fa-6bec", "type": "profile"},
+          {"name": "Fix Bayonets", "id": "1d16-24d5-dbfc-7274", "hidden": false, "targetId": "1a9c-1cde-877c-1dd4", "type": "rule"}
         ],
         "selectionEntries": [
           {
@@ -3613,7 +3582,8 @@
         "infoLinks": [
           {"name": "Who Dares Wins!", "id": "7827-8840-7bc7-f085", "hidden": false, "targetId": "d14e-3501-5a15-d741", "type": "profile"},
           {"name": "Tough Fighters", "id": "6a19-3fd0-3a08-d9b8", "hidden": false, "targetId": "564a-934a-ce95-ce41", "type": "profile"},
-          {"name": "Behind Enemy Lines", "id": "4391-3eed-ae6d-2051", "hidden": false, "targetId": "ce4d-3c27-24fa-6bec", "type": "profile"}
+          {"name": "Behind Enemy Lines", "id": "4391-3eed-ae6d-2051", "hidden": false, "targetId": "ce4d-3c27-24fa-6bec", "type": "profile"},
+          {"name": "Fix Bayonets", "id": "6339-1584-a3c1-4f8a", "hidden": false, "targetId": "1a9c-1cde-877c-1dd4", "type": "rule"}
         ],
         "selectionEntries": [
           {
@@ -3838,6 +3808,7 @@
             ]
           }
         ],
+        "infoLinks": [{"name": "Fix Bayonets", "id": "ce2b-0dae-307e-3b5f", "hidden": false, "targetId": "1a9c-1cde-877c-1dd4", "type": "rule"}],
         "profiles": [
           {
             "name": "Traffic Direction",
@@ -4641,6 +4612,7 @@
             "type": "selectionEntryGroup"
           }
         ],
+        "infoLinks": [{"name": "Fix Bayonets", "id": "62e1-87f6-d4f0-d333", "hidden": false, "targetId": "1a9c-1cde-877c-1dd4", "type": "rule"}],
         "modifiers": [
           {
             "field": "cf06-9113-0bb3-480a",
@@ -4930,7 +4902,10 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "infoLinks": [{"name": "Sniper", "id": "f5b5-4b21-ee90-8315", "hidden": false, "targetId": "94dd-19df-1804-b24a", "type": "profile"}],
+        "infoLinks": [
+          {"name": "Sniper", "id": "f5b5-4b21-ee90-8315", "hidden": false, "targetId": "94dd-19df-1804-b24a", "type": "profile"},
+          {"name": "Fix Bayonets", "id": "1e1c-34de-3d36-9659", "hidden": false, "targetId": "1a9c-1cde-877c-1dd4", "type": "rule"}
+        ],
         "selectionEntries": [
           {
             "name": "Soldiers",
@@ -6248,7 +6223,23 @@
           {"name": "Artillery", "id": "2b17-b5b0-b3c1-87b5", "hidden": false, "primary": true, "targetId": "95e0-99a4-f616-19b8"},
           {"name": "Infantry", "id": "acb3-8f54-8d79-fbcd", "hidden": false, "primary": false, "targetId": "6e1f-0001-8995-dbac"}
         ],
-        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}]
+        "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Expirence",
+            "id": "655b-0d2b-bec2-159c",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "2ba1-b6c8-a30e-89b0",
+            "type": "selectionEntryGroup",
+            "modifiers": [
+              {"affects": "8066-4eb9-90e7-203a", "field": "hidden", "type": "set", "value": true},
+              {"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}
+            ]
+          }
+        ],
+        "infoLinks": [{"name": "Fix Bayonets", "id": "fa10-f412-6587-e8b4", "hidden": false, "targetId": "1a9c-1cde-877c-1dd4", "type": "rule"}]
       },
       {
         "name": "QF 2-PDR",
@@ -7089,6 +7080,16 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "8f59-77d9-6f1b-9395",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "aab6-4b3d-ed64-33b4", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "modifiers": [
@@ -7200,6 +7201,16 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "b972-286d-cbb3-f8be",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "f362-e189-9d17-90f2", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "modifiers": [
@@ -7311,6 +7322,16 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "c812-392c-69ad-8e38",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "e64d-e80a-c027-3228", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "modifiers": [
@@ -7485,6 +7506,16 @@
               {"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true},
               {"affects": "7d03-bd00-3f70-aece", "field": "hidden", "type": "set", "value": true}
             ]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "77fb-c965-3662-7caf",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "34ba-4a2b-cc94-dca1", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "profiles": [
@@ -7560,6 +7591,16 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "aef6-a2a2-580e-99e6",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "3c4d-44f3-9195-2b31", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "modifiers": [
@@ -7773,6 +7814,16 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "e8f9-4a37-bbf5-54e0",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "1807-6858-a3c3-7357", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "modifiers": [
@@ -7941,6 +7992,16 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "984e-d6d4-c5c1-702d",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "78c7-d4de-4f9c-cd79", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "modifiers": [
@@ -8059,6 +8120,16 @@
               {"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true},
               {"affects": "8066-4eb9-90e7-203a", "field": "hidden", "type": "set", "value": true}
             ]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "245e-8160-8bb0-6d3c",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "de75-a705-8401-80f0", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "profiles": [
@@ -8137,6 +8208,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "7fe7-ba7a-bc71-9c50",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "81c1-8a3e-553b-4b61", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "modifiers": [
@@ -8248,6 +8329,16 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "2baf-ae8f-035c-d58e",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "9e83-6ce0-a921-5a6f", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "modifiers": [
@@ -8362,6 +8453,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "a725-2af8-60d7-82d4",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "f7b5-bb4b-d5f3-13be", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "modifiers": [
@@ -8460,6 +8561,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "5de4-ab4b-1811-9f20",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "8053-a1df-2151-8b63", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "modifiers": [
@@ -8554,6 +8665,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "0711-e513-4890-fb17",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "f2e7-aa40-14bc-1d09", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Fast", "id": "3f98-28c5-ae99-de2b", "hidden": false, "targetId": "9e65-e8fe-388d-c7da", "type": "rule"}],
@@ -8710,6 +8831,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "c466-832b-1c85-be04",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "2148-df95-dab1-fc66", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "modifiers": [
@@ -8788,6 +8919,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "921a-2b02-4919-cb66",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "dca3-9a0f-154c-97b4", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "modifiers": [
@@ -8868,6 +9009,16 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "7d03-bd00-3f70-aece", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "5d9a-2535-e2ce-4210",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "bcb7-6872-73d9-4432", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [
@@ -8996,6 +9147,16 @@
               {"id": "b80f-4903-a42a-7d86", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "baae-3eff-cdb5-3774", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "8217-65db-ffa3-22b0",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "3bd0-c3b9-a666-afd5", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Slow", "id": "6203-feac-ef6a-16b5", "hidden": false, "targetId": "6383-df3d-fef2-e594", "type": "rule"}],
@@ -9052,6 +9213,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "637a-a3bb-0e9f-8657",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "4c75-2468-f793-836b", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Slow", "id": "32b2-d31a-095a-109b", "hidden": false, "targetId": "6383-df3d-fef2-e594", "type": "rule"}],
@@ -9168,6 +9339,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "3ba0-3c8b-f81d-d10c",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "afa0-a947-cc41-7438", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Slow", "id": "4a44-bc92-d31f-c2f8", "hidden": false, "targetId": "6383-df3d-fef2-e594", "type": "rule"}],
@@ -9263,6 +9444,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "57c5-1f0a-4db9-4a01",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "e8d7-b938-c881-5547", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Slow", "id": "c41f-c018-dd39-2915", "hidden": false, "targetId": "6383-df3d-fef2-e594", "type": "rule"}],
@@ -9340,7 +9531,12 @@
         "hidden": false,
         "import": true,
         "type": "model",
-        "categoryLinks": [{"name": "Vehicles", "id": "482b-b965-e6a0-d1e7", "hidden": false, "primary": true, "targetId": "a827-3f5a-6588-bf47"}],
+        "categoryLinks": [
+          {"name": "Vehicles", "id": "482b-b965-e6a0-d1e7", "hidden": false, "primary": true, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Track Vehicle", "id": "7714-4c1f-9de4-1d6d", "hidden": false, "primary": false, "targetId": "20b9-afcb-dc06-90bd"},
+          {"name": "Medium Tank", "id": "c16a-0ee6-d6be-2896", "hidden": false, "primary": false, "targetId": "6aaf-3503-eafe-ea2e"},
+          {"name": "Infantry Tank MK III Valentine XI", "id": "0128-9de6-0c5d-3033", "hidden": false, "primary": false, "targetId": "5005-d823-537a-f942"}
+        ],
         "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
         "entryLinks": [
           {
@@ -9351,6 +9547,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "ae8a-f6ba-5b1a-2c3b",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "41ad-a023-693e-80d4", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Slow", "id": "e925-bc59-5b3c-3bd4", "hidden": false, "targetId": "6383-df3d-fef2-e594", "type": "rule"}],
@@ -9441,6 +9647,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "a556-c2ee-a405-555c",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "11d8-4b97-39a9-cd58", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Slow", "id": "4e0e-3448-4f3d-895b", "hidden": false, "targetId": "6383-df3d-fef2-e594", "type": "rule"}],
@@ -9654,6 +9870,17 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "6025-c53d-5970-9eb4",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "0eea-eacf-8dd7-83bb", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "modifiers": [
@@ -9786,6 +10013,16 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "80a7-1f97-f122-d964",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "bdf6-b99b-33b6-1817", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "modifiers": [
@@ -9937,6 +10174,16 @@
               {"id": "dc6a-4255-59aa-b884", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "20f9-a69d-d183-ef9b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "c50e-b379-55a3-b604",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "93c8-c514-1b23-87e6", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "modifiers": [
@@ -10032,6 +10279,16 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "1d70-51cb-69ce-85d9",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "6441-3441-ff75-ea24", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Open Topped", "id": "6215-8366-c31a-db7d", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}],
@@ -10163,6 +10420,16 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "4848-b462-1bff-6963",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "b4c7-be81-12a1-29a0", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Open Topped", "id": "a978-9457-39ba-260c", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}],
@@ -10289,6 +10556,16 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "5efc-37cd-6a3e-3644",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "b5ce-fc67-ad4d-ffde", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Open Topped", "id": "c2b6-19ad-9b17-40b9", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}],
@@ -10413,6 +10690,16 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "5354-40ef-605f-0932",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "44b1-12d3-2214-32db", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Open Topped", "id": "06a4-7eda-5024-270e", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}],
@@ -10763,6 +11050,16 @@
               {"id": "167f-af1d-4869-8ff9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "bedf-6cd9-9af5-5565", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "a2c5-d9f6-0895-04aa",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "8748-56df-30f6-bae1", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [
@@ -10840,6 +11137,16 @@
               {"affects": "self.entries.recursive", "arg": "Turret", "field": "name", "type": "replace", "value": ""},
               {"affects": "self.entries.recursive.profiles.Ranged Weapon", "arg": "Turret", "field": "name", "type": "replace", "value": ""}
             ]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "9cce-148e-a298-9ca0",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "b2a3-513a-d7f4-c1ba", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [
@@ -10906,6 +11213,17 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "3e20-2b98-b5c2-3717",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "dabd-24da-ee25-e14d", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Slow", "id": "f610-48fd-dbe8-508c", "hidden": false, "targetId": "6383-df3d-fef2-e594", "type": "rule"}],
@@ -11095,6 +11413,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "bb53-9e45-f11b-eaa9",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "21e7-12e7-4962-20ae", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Open Topped", "id": "4624-1c20-2f38-8c8c", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}],
@@ -11222,6 +11550,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "ba7a-94f6-963e-6c17",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "8e9e-cb97-186c-de43", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [
@@ -11425,6 +11763,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "4aea-a5e6-f67a-c187",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "54f9-44f8-d4ef-021a", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Stationary Firing Platform", "id": "976b-8e5c-b2e2-23f3", "hidden": false, "targetId": "a7a9-b6eb-05df-257e", "type": "profile"}],
@@ -11619,6 +11967,16 @@
                 "value": "Flak"
               }
             ]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "bf57-74c1-e20a-9033",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "dd12-845b-2772-e098", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Stationary Firing Platform", "id": "2ae7-b812-ee80-1370", "hidden": false, "targetId": "a7a9-b6eb-05df-257e", "type": "profile"}],
@@ -11705,6 +12063,16 @@
                 "value": "Flak"
               }
             ]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "cd68-3094-761e-0a76",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "f44d-a4d4-54d5-900a", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Open Topped", "id": "72f9-58fe-3fe7-8862", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}],
@@ -11767,6 +12135,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "8083-612d-96e7-eb38",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "bc31-3730-817b-71ac", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [
@@ -11875,9 +12253,20 @@
             "id": "bc1d-2f66-ac63-1f3e",
             "hidden": false,
             "import": true,
+            "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "82fd-c568-f192-4e50",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "f317-cf10-457c-e543", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [
@@ -11994,6 +12383,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "fe19-c30d-8076-0c40",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "fc2a-514e-ce14-e33a", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Recce", "id": "3689-562e-7b69-daae", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}],
@@ -12215,6 +12614,16 @@
               {"id": "5c21-c7c9-0c6f-2ae5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
               {"id": "2533-ecb2-bbc5-16d4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
             ]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "0cd8-a3f4-134e-5f1a",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "6123-4136-0348-736e", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Recce", "id": "f7e1-487b-89cf-bcba", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}],
@@ -12310,6 +12719,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "b55f-fc31-a464-4b60",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "aebf-2ebd-978b-b701", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Recce", "id": "57e4-f953-d89c-8767", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}],
@@ -12430,6 +12849,16 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "a529-fba6-c1d2-e13d",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "c19e-280e-c18c-a28b", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Recce", "id": "4f9e-9e1e-ada5-5f17", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}],
@@ -12586,6 +13015,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "c64a-d8a6-4dce-74c1",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "a373-07d8-efd4-9384", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Recce", "id": "2924-f6ae-ba2f-1aa3", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}],
@@ -12682,6 +13121,16 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "11e9-6d49-3140-031d",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "87cd-281d-2282-ceab", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [
@@ -12815,7 +13264,12 @@
         "hidden": false,
         "import": true,
         "type": "model",
-        "categoryLinks": [{"name": "Vehicles", "id": "37c8-c2de-ad14-d81c", "hidden": false, "primary": true, "targetId": "a827-3f5a-6588-bf47"}],
+        "categoryLinks": [
+          {"name": "Vehicles", "id": "37c8-c2de-ad14-d81c", "hidden": false, "primary": true, "targetId": "a827-3f5a-6588-bf47"},
+          {"name": "Wheeled Vehicle", "id": "40ee-88ad-028e-2090", "hidden": false, "primary": false, "targetId": "64fb-3b58-38d2-b495"},
+          {"name": "Armoured Car", "id": "5f79-8b2a-5b8f-70c0", "hidden": false, "primary": false, "targetId": "22de-78ae-5389-f4e8"},
+          {"name": "Morris Light Reconnaissance Car", "id": "5433-d12d-3ad0-5222", "hidden": false, "primary": false, "targetId": "d601-0dff-d5aa-d92f"}
+        ],
         "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 0}, {"name": "Dice", "typeId": "bc13-1fcd-379a-6b9c", "value": 1}],
         "entryLinks": [
           {
@@ -12826,6 +13280,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "410a-179b-b274-b92c",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "2b44-d862-d789-1e31", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [
@@ -12924,6 +13388,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "69ec-7b21-00a3-86b9",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "9707-8171-3ef1-53a8", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [
@@ -13059,6 +13533,16 @@
               {"id": "248c-107e-a6cc-d210", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "c9ad-de37-b11d-43d5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "6015-50b6-a0f1-a54c",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "a378-1f12-5e0f-b109", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [
@@ -13135,6 +13619,16 @@
             "type": "selectionEntry",
             "infoLinks": [{"name": "360° Arc", "id": "f290-efd4-29b1-918b", "hidden": false, "targetId": "5cb5-d617-6c0f-f9e4", "type": "rule"}],
             "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "360° Arc"}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "dae4-9960-c267-cb0f",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "3e9a-2408-dbff-73f6", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Recce", "id": "b2e4-225f-ea75-94a3", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}],
@@ -13231,6 +13725,16 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "0ddc-fa96-93c8-6117",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "d244-108d-41e4-8042", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Recce", "id": "b309-62f8-944d-4a7e", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}],
@@ -13408,6 +13912,16 @@
               {"id": "f280-511b-bfc5-3e42", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "3fff-d72b-6f79-2cb6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "5ff3-e484-5575-54c4",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "6ac7-3ec5-d122-57c0", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Open Topped", "id": "edd4-aa11-2fa2-e288", "hidden": false, "targetId": "7e19-e7b3-7cb7-4460", "type": "rule"}],
@@ -13464,6 +13978,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "ac04-8846-9b87-f341",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "b977-850a-ec9f-6f04", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Recce", "id": "b344-fcee-fb88-a593", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}],
@@ -13565,6 +14089,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "d2a4-25a4-015e-2f22",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "ec6b-f0cb-3eb0-3fff", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [
@@ -13669,6 +14203,16 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "7d03-bd00-3f70-aece", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "e154-295b-38dd-fe66",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "a52a-685c-3185-fe9d", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Recce", "id": "9c2a-f026-51de-fad2", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}],
@@ -13899,6 +14443,16 @@
               {"affects": "7d03-bd00-3f70-aece", "field": "hidden", "type": "set", "value": true},
               {"affects": "8066-4eb9-90e7-203a", "field": "hidden", "type": "set", "value": true}
             ]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "1e12-60a1-2236-7088",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "f2b8-1496-0103-7c5b", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Recce", "id": "ef5c-e912-dd76-cc50", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}],
@@ -14099,6 +14653,16 @@
             "targetId": "6da7-296a-0672-9e2f",
             "type": "selectionEntry",
             "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 10}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "746a-0773-85d5-fcd0",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "dc02-264d-df79-02e2", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Recce", "id": "cbc0-fc81-57c0-b8fe", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}],
@@ -14260,6 +14824,16 @@
             "costs": [{"name": "Points", "typeId": "cf06-9113-0bb3-480a", "value": 10}],
             "infoLinks": [{"name": "Front Arc", "id": "2872-9301-9ce3-0d9f", "hidden": false, "targetId": "4d50-0edf-8a60-3af8", "type": "rule"}],
             "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapon", "field": "facf-631c-0026-5956", "join": ", ", "type": "append", "value": "Front Arc"}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "8611-286f-d751-a94a",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "efdb-1a47-9248-0ed6", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Recce", "id": "3e4d-ea25-d5bf-e903", "hidden": false, "targetId": "1332-278c-5579-62e6", "type": "rule"}],
@@ -14302,6 +14876,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "f516-1a22-0062-ff5b",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "cbae-fa2e-737d-6659", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [
@@ -14414,6 +14998,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "f398-e9d0-d2ea-e2d9",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "89c6-8282-2049-4b37", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [
@@ -14807,6 +15401,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "5e67-342e-5595-c7d4",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "6cd3-0e09-3ca8-7e3d", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Slow", "id": "a9b7-ef00-a897-4bbe", "hidden": false, "targetId": "6383-df3d-fef2-e594", "type": "rule"}],
@@ -14954,6 +15558,16 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "7d03-bd00-3f70-aece", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "3280-2df7-9650-6446",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "ca6e-f88c-8c04-8eda", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Slow", "id": "af2d-93e3-8c5b-5738", "hidden": false, "targetId": "6383-df3d-fef2-e594", "type": "rule"}],
@@ -15069,6 +15683,16 @@
             "sortIndex": 1,
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Command Vehicle",
+            "id": "4cc1-878f-fe1b-6c28",
+            "hidden": false,
+            "import": true,
+            "targetId": "cbc8-0f8c-b378-c247",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Come on, Lads!", "id": "4825-183f-032a-5450", "hidden": false, "targetId": "3fa4-4638-39a5-88e5", "type": "rule"}],
+            "modifiers": [{"affects": "profiles.Abilities", "arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
           }
         ],
         "infoLinks": [{"name": "Slow", "id": "a369-f923-bb76-5a51", "hidden": false, "targetId": "6383-df3d-fef2-e594", "type": "rule"}],
@@ -16593,6 +17217,61 @@
             "targetId": "2ba1-b6c8-a30e-89b0",
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "a930-4c61-71a3-c8f5", "field": "hidden", "type": "set", "value": true}]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Platoon Commander",
+            "id": "b21a-8132-9294-dff0",
+            "hidden": false,
+            "targetId": "b943-3b0d-93fe-b776",
+            "type": "profile",
+            "modifiers": [
+              {"arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"},
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "8241-3c0a-694a-d525",
+                    "childName": "Armoured Platoon",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Come on, Lads!",
+            "id": "f430-82ad-768d-8fba",
+            "hidden": false,
+            "targetId": "3fa4-4638-39a5-88e5",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "8241-3c0a-694a-d525",
+                    "childName": "Armoured Platoon",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifiers": [

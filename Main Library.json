@@ -748,6 +748,16 @@
         "categoryLinks": [{"name": "Lord of War", "id": "3872-0426-23be-001f", "hidden": false, "targetId": "367d-3c92-fe6c-db3e"}]
       }
     ],
+    "infoLinks": [
+      {
+        "name": "Platoon Commander",
+        "id": "9d42-8362-ce8a-19be",
+        "hidden": false,
+        "targetId": "b943-3b0d-93fe-b776",
+        "type": "profile",
+        "modifiers": [{"arg": "+2", "field": "855b-a61a-569c-a804", "type": "replace", "value": "+3"}]
+      }
+    ],
     "profileTypes": [
       {
         "name": "Ranged Weapon",
@@ -1030,6 +1040,170 @@
         "typeId": "2133-190a-94b8-c4f5",
         "typeName": "Abilities",
         "characteristics": [{"name": "Description", "$text": "This model can only move in deep/shallow water.", "typeId": "855b-a61a-569c-a804"}]
+      },
+      {
+        "name": "Platoon Commander",
+        "id": "b943-3b0d-93fe-b776",
+        "hidden": false,
+        "typeId": "2133-190a-94b8-c4f5",
+        "typeName": "Abilities",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "The **Officer** in this unit gives +2 to all **moral tests** by **friendly TYPE units** withing 6\" of this **officer** and you can give **orders** to up to 2 **friendly TYPE units** withing 6\".",
+            "typeId": "855b-a61a-569c-a804"
+          }
+        ],
+        "modifiers": [
+          {
+            "arg": "TYPE",
+            "field": "855b-a61a-569c-a804",
+            "type": "replace",
+            "value": "Infantry",
+            "conditions": [
+              {
+                "childId": "6e1f-0001-8995-dbac",
+                "childName": "Infantry",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "arg": "TYPE",
+            "field": "855b-a61a-569c-a804",
+            "type": "replace",
+            "value": "Vehicle",
+            "conditions": [
+              {
+                "childId": "a827-3f5a-6588-bf47",
+                "childName": "Vehicles",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Company Commander",
+        "id": "ff37-2df7-e375-4549",
+        "hidden": false,
+        "typeId": "2133-190a-94b8-c4f5",
+        "typeName": "Abilities",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "The **Officer** in this unit gives +4 to all **moral tests** by **friendly TYPE units** withing 12\" of this **officer** and you can give **orders** to up to 4 **friendly TYPE units** withing 12\".",
+            "typeId": "855b-a61a-569c-a804"
+          }
+        ],
+        "modifiers": [
+          {
+            "arg": "TYPE",
+            "field": "855b-a61a-569c-a804",
+            "type": "replace",
+            "value": "Infantry",
+            "conditions": [
+              {
+                "childId": "6e1f-0001-8995-dbac",
+                "childName": "Infantry",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "arg": "TYPE",
+            "field": "855b-a61a-569c-a804",
+            "type": "replace",
+            "value": "Vehicle",
+            "conditions": [
+              {
+                "childId": "a827-3f5a-6588-bf47",
+                "childName": "Vehicles",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lieutenant Commander",
+        "id": "1d65-cd75-281d-2458",
+        "hidden": false,
+        "typeId": "2133-190a-94b8-c4f5",
+        "typeName": "Abilities",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "The **Commando Lieutenant** in this unit gives +1 to all **moral tests** by **friendly TYPE units** withing 6\" of this **Commando Lieutenant** and you can give **orders** to up to 1 **friendly TYPE units** withing 6\".",
+            "typeId": "855b-a61a-569c-a804"
+          }
+        ],
+        "modifiers": [
+          {
+            "arg": "TYPE",
+            "field": "855b-a61a-569c-a804",
+            "type": "replace",
+            "value": "Infantry",
+            "conditions": [
+              {
+                "childId": "6e1f-0001-8995-dbac",
+                "childName": "Infantry",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "arg": "TYPE",
+            "field": "855b-a61a-569c-a804",
+            "type": "replace",
+            "value": "Vehicle",
+            "conditions": [
+              {
+                "childId": "a827-3f5a-6588-bf47",
+                "childName": "Vehicles",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Commando Lieutenant",
+        "id": "cdb7-37fa-92d3-2707",
+        "hidden": false,
+        "typeId": "2133-190a-94b8-c4f5",
+        "typeName": "Abilities",
+        "characteristics": [{"name": "Description", "$text": "This model counts as an **NCO** for the purposes of this units **moral**", "typeId": "855b-a61a-569c-a804"}]
       }
     ],
     "sharedRules": [
@@ -9060,6 +9234,30 @@
         "import": true,
         "type": "upgrade",
         "constraints": [{"id": "5067-ad5a-0557-d227", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
+      },
+      {
+        "name": "Command Vehicle",
+        "id": "cbc8-0f8c-b378-c247",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "3c48-7fd7-b477-1784",
+            "field": "selections",
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "traverseAssociationGroup": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "infoLinks": [{"name": "Platoon Commander", "id": "f204-302b-5c0b-9343", "hidden": false, "targetId": "b943-3b0d-93fe-b776", "type": "profile"}],
+        "modifiers": [{"affects": "self.entries.recursive", "field": "category", "scope": "parent", "type": "set-primary", "value": "3a73-eadc-f42e-fe2c"}],
+        "rules": [
+          {"name": "Command Vehicle", "id": "b89c-aea9-f979-268b", "description": "Adds morale bonus of +1 to itself and friendly vehicles within 12” ", "hidden": false}
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
