@@ -17870,6 +17870,66 @@
                             "shared": true,
                             "type": "notInstanceOf",
                             "value": 1
+                          },
+                          {
+                            "childId": "2f5b-d961-43e4-7f00",
+                            "childName": "Anti-Tank Team",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "ancestor",
+                            "shared": true,
+                            "type": "notInstanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "e844-ef36-c388-c130",
+                            "childName": "Machine Gun Team",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "ancestor",
+                            "shared": true,
+                            "type": "notInstanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "9dde-4b82-cb29-ce20",
+                            "childName": "Mortar Team",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "ancestor",
+                            "shared": true,
+                            "type": "notInstanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "cafc-f9b9-d784-2d2c",
+                            "childName": "Flamethrower Team",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "ancestor",
+                            "shared": true,
+                            "type": "notInstanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "78c6-fc4a-528d-667a",
+                            "childName": "Platoon Commander",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "ancestor",
+                            "shared": true,
+                            "type": "notInstanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "d506-9093-593b-e691",
+                            "childName": "Sniper Team",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "ancestor",
+                            "shared": true,
+                            "type": "notInstanceOf",
+                            "value": 1
                           }
                         ]
                       }

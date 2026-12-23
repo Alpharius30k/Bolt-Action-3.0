@@ -9138,7 +9138,9 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "constraints": [{"id": "68f4-e320-28e6-83ad", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
+        "constraints": [{"id": "68f4-e320-28e6-83ad", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "infoLinks": [{"name": "Bicycle", "id": "5026-4111-1a51-b410", "hidden": false, "targetId": "54cf-b92e-965b-54ff", "type": "profile"}],
+        "modifiers": [{"affects": "self.entries", "field": "category", "scope": "parent", "type": "add", "value": "default-category"}]
       },
       {
         "name": "Motorcycle",
